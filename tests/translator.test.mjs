@@ -83,12 +83,12 @@ test('kratke funkcijske riječi ne ulaze u imeničke paradigme', () => {
   assert.equal(translator.translate('do kuće', 'standard', 'chakavian'), 'do kuće');
 });
 
-test('pridjevi se ne sklanjaju kao imenice', () => {
+test('pridjev se slaže s rodom prijevoda imenice', () => {
   assert.equal(
     translator.translate('Na velikom stolu.', 'standard', 'chakavian'),
-    'Na velikon tavoli.',
+    'Na veloj tavoli.',
   );
-  assert.equal(translator.translate('malu uvalu', 'standard', 'chakavian'), 'malu uvalu');
+  assert.equal(translator.translate('malu uvalu', 'standard', 'chakavian'), 'miću uvalu');
 });
 
 test('cijeli korisnikov primjer čuva prijedlog i prevodi oblike', () => {
@@ -111,8 +111,10 @@ test('sinonimi ne stvaraju lažne imeničke oblike', () => {
   assert.ok(!output.includes('čudom'));
 });
 
-test('dalmatinski infinitivni fallback ne krati pridjev siti', () => {
+test('nepoznata riječ se ne krati na temelju završetka', () => {
   assert.equal(translator.translate('siti', 'standard', 'dalmatian'), 'siti');
+  assert.equal(translator.translate('Amsterdam Indonezija radio.', 'standard', 'chakavian'), 'Amsterdam Indonezija radio.');
+  assert.equal(translator.translate('Amsterdam Indonezija radio.', 'standard', 'dalmatian'), 'Amsterdam Indonezija radio.');
 });
 
 test('prijevod u dalmatinsku ikavicu traži točne parove', () => {
@@ -142,8 +144,8 @@ test('segmenti pokrivaju izlaz, a razdjelnici nisu označeni', () => {
 test('rječnik se može pregledavati za tri jezika', () => {
   assert.ok(translator.getLexicon('chakavian').some((entry) => entry.source === 'torba' && entry.target === 'borša'));
   assert.ok(translator.getLexicon('dalmatian').some((entry) => entry.source === 'riječ' && entry.target === 'rič'));
-  assert.ok(translator.getLexicon('standard').some((entry) => entry.profile === 'Čakavski'));
-  assert.ok(translator.getLexicon('standard').some((entry) => entry.profile === 'Dalmatinska ikavica'));
+  assert.ok(translator.getLexicon('standard').some((entry) => entry.profile === 'Čakavski (Kvarner)'));
+  assert.ok(translator.getLexicon('standard').some((entry) => entry.profile === 'Splitski'));
 });
 
 test('standalone particle se prevodi samo kao zaseban iskaz', () => {
@@ -166,4 +168,99 @@ test('dvosmislen izbor ostaje stabilan za sesiju i mijenja se početnim nasumič
   assert.equal(first.translate('test', 'standard', 'chakavian'), 'prvi');
   assert.equal(last.translate('test', 'standard', 'chakavian'), 'drugi');
   assert.equal(last.translate('test', 'standard', 'chakavian'), 'drugi');
+});
+
+test('kurirani padeži čuvaju odvojeni dativ i lokativ te rod imenice i zamjenice', () => {
+  const cases = [
+    ['Bez velikog stola.', 'Bez vele tavole.'],
+    ['Na velikom stolu.', 'Na veloj tavoli.'],
+    ['Na najljepšim stolovima.', 'Na najlepših tavolah.'],
+    ['O ovoj knjizi.', 'O oven libri.'],
+    ['Vidim staroga susjeda.', 'Vidin staroga suseda.'],
+    ['O riječima.', 'O besedah.'],
+  ];
+  for (const [standard, chak] of cases) {
+    assert.equal(translator.translate(standard, 'standard', 'chakavian'), chak);
+    assert.equal(translator.translate(chak, 'chakavian', 'standard'), standard);
+  }
+  assert.equal(translator.translate('Djetetu priča.', 'standard', 'chakavian').split(' ')[0], 'Ditetu');
+  assert.match(translator.translate('O djetetu.', 'standard', 'chakavian'), /\bditeti\b/u);
+});
+
+test('obrađuje prezent, perfekt, imperativ, povratni glagol i homonimne oblike', () => {
+  const cases = [
+    ['Stavio sam veliku knjigu na ovaj stol.', 'Stavil san veli libar na ovu tavolu.'],
+    ['Razljutite se!', 'Razjadite se!'],
+    ['Ona se razljutila.', 'Ona se razjadila.'],
+    ['Prošetao sam se.', 'Špašižal san se.'],
+    ['Radi! Radite!', 'Delaj! Delajte!'],
+    ['Idem s mladim čovjekom.', 'Gren s mladin čovikon.'],
+    ['Radio sam.', 'Delal san.'],
+    ['Na radio.', 'Na radio.'],
+  ];
+  for (const [standard, chak] of cases) {
+    assert.equal(translator.translate(standard, 'standard', 'chakavian'), chak);
+    assert.equal(translator.translate(chak, 'chakavian', 'standard'), standard);
+  }
+  assert.equal(translator.translate('San.', 'chakavian', 'standard'), 'San.');
+});
+
+test('alternative su stabilne, odabir kruži i neće se nuditi duplikati', () => {
+  const testTranslator = createTranslator({
+    profiles: {
+      fixture: { label: 'Test', entries: [
+        { standard: 'prvi izbor', dialect: 'jedan' },
+        { standard: 'prvi izbor', dialect: 'neki drugi' },
+        { standard: 'prvi izbor', dialect: 'NEKI DRUGI' },
+        { standard: 'zadnji', dialect: 'posljednji' },
+      ] },
+    },
+  });
+  const primary = testTranslator.inspect('Prvi izbor?', 'standard', 'fixture');
+  assert.equal(primary.text, 'Jedan?');
+  assert.equal(primary.hasAlternatives, true);
+  assert.equal(testTranslator.translate('Prvi izbor?', 'standard', 'fixture', { alternativeOffset: 1 }), 'Neki drugi?');
+  assert.equal(testTranslator.translate('Prvi izbor?', 'standard', 'fixture', { alternativeOffset: 2 }), 'Jedan?');
+  assert.equal(testTranslator.inspect('Zadnji', 'standard', 'fixture').hasAlternatives, false);
+  assert.equal(testTranslator.inspect('Prvi izbOR?', 'standard', 'standard').hasAlternatives, false);
+});
+
+test('fraza s promjenom broja riječi zadržava razmake izvan fraze kroz oba smjera i pivot', () => {
+  const testTranslator = createTranslator({
+    profiles: {
+      first: { entries: [{ standard: 'pisat ću', dialect: 'pisaću' }] },
+      second: { entries: [{ standard: 'pisat ću', dialect: 'ja ću pisati' }] },
+    },
+  });
+  const contracted = testTranslator.inspect('Sutra,  pisat \t ću!  ', 'standard', 'first');
+  assert.equal(contracted.text, 'Sutra,  pisaću!  ');
+  assert.equal(contracted.changed, 2);
+  assert.equal(testTranslator.translate('PISAĆU!', 'first', 'standard'), 'PISAT ĆU!');
+  assert.equal(testTranslator.translate('pisat\nću?', 'standard', 'first'), 'pisat\nću?');
+
+  const pivot = testTranslator.inspect('Sutra  pisaću!', 'first', 'second');
+  assert.equal(pivot.text, 'Sutra  ja ću pisati!');
+  assert.equal(pivot.changed, 1);
+  assert.equal(pivot.segments.map((segment) => segment.text).join(''), pivot.text);
+  assert.deepEqual(pivot.segments.filter((segment) => segment.changed).map(({ text }) => text), ['ja', 'ću', 'pisati']);
+  assert.ok(pivot.segments.some(({ text, changed }) => text === 'Sutra' && !changed));
+});
+
+test('dopunjene svakodnevne paradigme rade kroz više surečenica', () => {
+  const cases = [
+    ['Došao sam i donio novu knjigu.', 'Prišal san i prnesal novi libar.'],
+    ['Prije posla sam otvorio prozor.', 'Prej posla san otprl barkun.'],
+    ['S bijelom torbom i mokrim ručnicima.', 'S belon boršon i mokrimi šugamani.'],
+    ['Može raditi.', 'More delat.'],
+    ['U prozoru.', 'Va barkuni.'],
+    ['U PROZORU.', 'VA BARKUNI.'],
+    ['Ona se smijala.', 'Ona se smejala.'],
+  ];
+  for (const [standard, chak] of cases) {
+    assert.equal(translator.translate(standard, 'standard', 'chakavian'), chak);
+    assert.equal(translator.translate(chak, 'chakavian', 'standard'), standard);
+  }
+  assert.equal(translator.translate('More.', 'chakavian', 'standard'), 'More.');
+  assert.equal(translator.translate('Ona se razjadila.', 'standard', 'chakavian'), 'Ona se razjadila.');
+  assert.equal(translator.translate('Razjaditi se.', 'standard', 'chakavian'), 'Razjaditi se.');
 });

@@ -1,8 +1,15 @@
-export const ALPHABETS = ['latin', 'glagolitic', 'cyrillic', 'arebica', 'hebrew', 'georgian', 'hieroglyphs', 'linear-b'];
+export const ALPHABETS = Object.freeze(['latin', 'glagolitic', 'cyrillic', 'arebica']);
+
+export const ALPHABET_LABELS = Object.freeze({
+  latin: 'Latinica',
+  glagolitic: 'Glagoljica',
+  cyrillic: 'Ćirilica',
+  arebica: 'Arebica',
+});
 
 const CROATIAN_GRAPHEMES = [
-  'dž', 'lj', 'nj', 'a', 'b', 'c', 'č', 'ć', 'd', 'đ', 'e', 'f', 'g', 'h',
-  'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 'š', 't', 'u', 'v', 'z', 'ž',
+  'a', 'b', 'c', 'č', 'ć', 'd', 'dž', 'đ', 'e', 'f', 'g', 'h', 'i', 'j', 'k',
+  'l', 'lj', 'm', 'n', 'nj', 'o', 'p', 'r', 's', 'š', 't', 'u', 'v', 'z', 'ž',
 ];
 
 const CYRILLIC = {
@@ -28,43 +35,13 @@ const GLAGOLITIC_MAP = {
 };
 
 const AREBICA = {
-  'dž': 'ج', lj: 'ڵ', nj: 'ݩ',
-  a: 'آ', b: 'ب', c: 'ڄ', č: 'چ', ć: 'ڃ', d: 'د', đ: 'ݗ', e: 'ە',
-  f: 'ف', g: 'غ', h: 'ح', i: 'اى', j: 'ي', k: 'ق', l: 'ل', m: 'م',
+  'dž': 'ج', lj: 'ڵ', nj: 'ࢉ',
+  a: 'آ', b: 'ب', c: 'ڄ', č: 'چ', ć: 'ࢊ', d: 'د', đ: 'ڠ', e: 'ە',
+  f: 'ف', g: 'غ', h: 'ح', i: 'اٖى', j: 'ي', k: 'ق', l: 'ل', m: 'م',
   n: 'ن', o: 'ۉ', p: 'پ', r: 'ر', s: 'س', š: 'ش', t: 'ت', u: 'ۆ',
   v: 'و', z: 'ز', ž: 'ژ',
 };
 
-const HEBREW = {
-  'dž': 'ג׳', lj: 'ל׳', nj: 'נ׳',
-  a: 'אַ', b: 'ב', c: 'צ', č: 'צ׳', ć: 'ט׳', d: 'ד', đ: 'ד׳', e: 'אֶ',
-  f: 'פ', g: 'ג', h: 'ה', i: 'אִ', j: 'י', k: 'כ', l: 'ל', m: 'מ',
-  n: 'נ', o: 'אֹ', p: 'פּ', r: 'ר', s: 'ס', š: 'ש', t: 'ת', u: 'אֻ',
-  v: 'ו', z: 'ז', ž: 'ז׳',
-};
-
-const GEORGIAN = {
-  'dž': 'ჯ', lj: 'ლჲ', nj: 'ნჲ',
-  a: 'ა', b: 'ბ', c: 'ც', č: 'ჩ', ć: 'ჭ', d: 'დ', đ: 'ძ', e: 'ე',
-  f: 'ფ', g: 'გ', h: 'ჰ', i: 'ი', j: 'ჲ', k: 'კ', l: 'ლ', m: 'მ',
-  n: 'ნ', o: 'ო', p: 'პ', r: 'რ', s: 'ს', š: 'შ', t: 'ტ', u: 'უ',
-  v: 'ვ', z: 'ზ', ž: 'ჟ',
-};
-
-const HIEROGLYPH_SYMBOLS = [
-  '𓀀', '𓀁', '𓀂', '𓀃', '𓀄', '𓀅', '𓀆', '𓀇', '𓀈', '𓀉',
-  '𓀊', '𓀋', '𓀌', '𓀍', '𓀎', '𓀏', '𓀐', '𓀑', '𓀒', '𓀓',
-  '𓀔', '𓀕', '𓀖', '𓀗', '𓀘', '𓀙', '𓀚', '𓀛', '𓀜', '𓀝',
-];
-
-const LINEAR_B_SYMBOLS = [
-  '𐀀', '𐀁', '𐀂', '𐀃', '𐀄', '𐀅', '𐀆', '𐀇', '𐀈', '𐀉',
-  '𐀊', '𐀋', '𐀍', '𐀎', '𐀏', '𐀐', '𐀑', '𐀒', '𐀓', '𐀔',
-  '𐀕', '𐀖', '𐀗', '𐀘', '𐀙', '𐀚', '𐀛', '𐀜', '𐀝', '𐀞',
-];
-
-const HIEROGLYPHS = Object.fromEntries(CROATIAN_GRAPHEMES.map((grapheme, index) => [grapheme, HIEROGLYPH_SYMBOLS[index]]));
-const LINEAR_B = Object.fromEntries(CROATIAN_GRAPHEMES.map((grapheme, index) => [grapheme, LINEAR_B_SYMBOLS[index]]));
 const LATIN = Object.fromEntries(CROATIAN_GRAPHEMES.map((grapheme) => [grapheme, grapheme]));
 
 const MAPS = Object.freeze({
@@ -72,27 +49,18 @@ const MAPS = Object.freeze({
   glagolitic: Object.freeze(GLAGOLITIC_MAP),
   cyrillic: Object.freeze(CYRILLIC),
   arebica: Object.freeze(AREBICA),
-  hebrew: Object.freeze(HEBREW),
-  georgian: Object.freeze(GEORGIAN),
-  hieroglyphs: Object.freeze(HIEROGLYPHS),
-  'linear-b': Object.freeze(LINEAR_B),
 });
 
-const DIRECTIONS = Object.freeze({ arebica: 'rtl', hebrew: 'rtl' });
-
-function makeReverseMap(mapping) {
-  const reverse = new Map();
-  const encodings = Object.entries(mapping)
-    .map(([grapheme, encoded]) => ({ grapheme, encoded, length: [...encoded].length }))
-    .sort((left, right) => right.length - left.length);
-  for (const { grapheme, encoded } of encodings) {
-    if (!reverse.has(encoded)) reverse.set(encoded, grapheme);
-  }
-  return reverse;
-}
+const AREBICA_INPUT_ALIASES = [['ڃ', 'ć'], ['ݩ', 'nj'], ['ݗ', 'đ'], ['اى', 'i']];
+// In these stems, adjacent Latin letters represent two consonants.
+const SPLIT_DIGRAPH_STEM = /^(?:nad(?=živ)|pod(?=žanr)|in(?=jek)|kon(?=ju[gkn])|tan(?=jug))/iu;
 
 const REVERSE_MAPS = Object.freeze(Object.fromEntries(
-  Object.entries(MAPS).map(([id, mapping]) => [id, makeReverseMap(mapping)]),
+  Object.entries(MAPS).map(([id, mapping]) => {
+    const entries = Object.entries(mapping).map(([grapheme, encoded]) => [encoded.toLowerCase(), grapheme]);
+    if (id === 'arebica') entries.push(...AREBICA_INPUT_ALIASES);
+    return [id, new Map(entries)];
+  }),
 ));
 
 const ALPHABET_ENTRIES = Object.freeze(Object.fromEntries(
@@ -109,6 +77,7 @@ function hasUpperCase(character) {
 function preserveCyrillicCase(grapheme, points, index) {
   const first = points[index];
   if (!hasUpperCase(first)) return grapheme;
+  if (grapheme.length === 1) return grapheme.toUpperCase();
   let end = index;
   let allUpper = true;
   while (end < points.length && /\p{L}/u.test(points[end])) {
@@ -120,53 +89,49 @@ function preserveCyrillicCase(grapheme, points, index) {
 }
 
 function findLatinGrapheme(points, index) {
-  for (const grapheme of CROATIAN_GRAPHEMES) {
-    const size = [...grapheme].length;
-    const candidate = points.slice(index, index + size).join('').toLocaleLowerCase('hr');
-    if (candidate === grapheme) return grapheme;
-  }
-  return null;
+  const letter = points[index].toLowerCase();
+  const pair = letter + (points[index + 1]?.toLowerCase() ?? '');
+  if (pair.length === 2 && Object.hasOwn(LATIN, pair)) return pair;
+  return Object.hasOwn(LATIN, letter) ? letter : null;
 }
 
 function latinToAlphabet(text, alphabet) {
   if (alphabet === 'latin') return text;
-  const mapping = MAPS[alphabet];
+  const mapping = ALPHABETS.includes(alphabet) ? MAPS[alphabet] : null;
   if (!mapping) return text;
-  const points = [...text];
-  let output = '';
-  for (let index = 0; index < points.length;) {
-    const grapheme = findLatinGrapheme(points, index);
-    if (!grapheme) {
-      output += points[index];
-      index += 1;
-      continue;
+  return text.normalize('NFC').replace(/\p{L}+/gu, (word) => {
+    const points = [...word];
+    const stem = word.match(SPLIT_DIGRAPH_STEM)?.[0];
+    const splitIndex = stem ? stem.length - 1 : -1;
+    let output = '';
+    for (let index = 0; index < points.length;) {
+      const grapheme = index === splitIndex ? points[index].toLowerCase() : findLatinGrapheme(points, index);
+      if (!grapheme) {
+        output += points[index];
+        index += 1;
+        continue;
+      }
+      const encoded = mapping[grapheme];
+      output += alphabet === 'cyrillic' && hasUpperCase(points[index]) ? encoded.toUpperCase() : encoded;
+      index += grapheme.length;
     }
-    const size = [...grapheme].length;
-    const encoded = mapping[grapheme];
-    output += alphabet === 'cyrillic' && hasUpperCase(points[index]) ? encoded.toLocaleUpperCase('hr') : encoded;
-    index += size;
-  }
-  return output;
+    return output;
+  });
 }
 
 function alphabetToLatin(text, alphabet) {
   if (alphabet === 'latin') return text;
-  const reverse = REVERSE_MAPS[alphabet];
+  const reverse = ALPHABETS.includes(alphabet) ? REVERSE_MAPS[alphabet] : null;
   if (!reverse) return text;
-  const points = [...text];
+  const points = [...text.normalize('NFC')];
   let output = '';
   for (let index = 0; index < points.length;) {
-    let match = null;
-    let encodedLength = 0;
-    for (const [encoded, grapheme] of reverse) {
-      const length = [...encoded].length;
-      const candidate = points.slice(index, index + length).join('');
-      const comparable = alphabet === 'cyrillic' ? candidate.toLocaleLowerCase('hr') : candidate;
-      if (comparable === encoded) {
-        match = grapheme;
-        encodedLength = length;
-        break;
-      }
+    let encodedLength = Math.min(3, points.length - index);
+    let match;
+    for (; encodedLength > 0; encodedLength -= 1) {
+      const candidate = points.slice(index, index + encodedLength).join('').toLowerCase();
+      match = reverse.get(candidate);
+      if (match) break;
     }
     if (!match) {
       output += points[index];
@@ -180,11 +145,11 @@ function alphabetToLatin(text, alphabet) {
 }
 
 export function getAlphabetEntries(id) {
-  return ALPHABET_ENTRIES[id] ?? [];
+  return ALPHABETS.includes(id) ? ALPHABET_ENTRIES[id] : [];
 }
 
 export function getAlphabetDirection(id) {
-  return DIRECTIONS[id] ?? 'ltr';
+  return id === 'arebica' ? 'rtl' : 'ltr';
 }
 
 export function transliterate(text, from, to) {

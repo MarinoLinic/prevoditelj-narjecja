@@ -1,0 +1,9 @@
+export const PROFILES = Object.freeze({
+  standard: { label: 'Standardni hrvatski', lang: 'hr' },
+  chakavian: { label: 'Čakavski (Kvarner)', lang: 'hr' },
+  dalmatian: { label: 'Splitski', lang: 'hr', note: 'Tradicionalni govor Splita.' },
+  kajkavian: { label: 'Kajkavski (Zagreb)', lang: 'hr' },
+  serbian: { label: 'Srpski (ekavski)', lang: 'sr' },
+});
+
+export const LANGUAGES = Object.freeze(Object.keys(PROFILES));

@@ -1,359 +1,3208 @@
 [
   {
-    "dialect": "šta",
+    "dialect": "ča",
     "standard": "što",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "di",
-    "standard": "gdje",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "ovdi",
-    "standard": "ovdje",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "lip",
-    "standard": "lijep",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "lipa",
-    "standard": "lijepa",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "lipo",
-    "standard": "lijepo",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "vrime",
-    "standard": "vrijeme",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "dite",
-    "standard": "dijete",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "dica",
-    "standard": "djeca",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "dicu",
-    "standard": "djecu",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "čovik",
-    "standard": "čovjek",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "mliko",
-    "standard": "mlijeko",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "rič",
-    "standard": "riječ",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "riči",
-    "standard": "riječi",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "dvi",
-    "standard": "dvije",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "cili",
-    "standard": "cijeli",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "cila",
-    "standard": "cijela",
-    "note": "",
-    "type": "",
+    "note": "Upitna i odnosna zamjenica.",
+    "type": "pronoun",
     "origin": "synthetic"
   },
   {
     "dialect": "uvik",
     "standard": "uvijek",
     "note": "",
-    "type": "",
+    "type": "adverb",
     "origin": "synthetic"
   },
   {
-    "dialect": "nedilja",
-    "standard": "nedjelja",
+    "dialect": "ovod",
+    "standard": "ovdje",
     "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "lito",
-    "standard": "ljeto",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "svit",
-    "standard": "svijet",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "cvit",
-    "standard": "cvijet",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "pazar",
-    "standard": "tržnica",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "pazaru",
-    "standard": "tržnici",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "pomidora",
-    "standard": "rajčica",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "pomidore",
-    "standard": "rajčice",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "šugaman",
-    "standard": "ručnik",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "katriga",
-    "standard": "stolac",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "katriga",
-    "standard": "stolica",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "šoldi",
-    "standard": "novac",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "spiza",
-    "standard": "hrana",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "spiza",
-    "standard": "kupovina",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "borša",
-    "standard": "torba",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "škartoc",
-    "standard": "vrećica",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "prika",
-    "standard": "prijatelj",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "prike",
-    "standard": "prijatelja",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "cura",
-    "standard": "djevojka",
-    "note": "",
-    "type": "",
-    "origin": "synthetic"
-  },
-  {
-    "dialect": "mulac",
-    "standard": "dječak",
-    "note": "",
-    "type": "",
+    "type": "adverb",
     "origin": "synthetic"
   },
   {
     "dialect": "odma",
     "standard": "odmah",
     "note": "",
-    "type": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "proliće",
+    "standard": "proljeće",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bokun",
+    "standard": "komad",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pomidor",
+    "standard": "rajčica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "likar",
+    "standard": "liječnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lik",
+    "standard": "lijek",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nedija",
+    "standard": "nedjelja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "porat",
+    "standard": "luka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lipji",
+    "standard": "ljepši",
+    "note": "Tradicionalni oblik.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pazar",
+    "standard": "tržnica",
+    "note": "Otvorena gradska tržnica.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "katriga",
+    "standard": "stolac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prijatej",
+    "standard": "prijatelj",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vazest",
+    "standard": "uzeti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "di",
+    "standard": "gdje",
+    "note": "Za mjesto i smjer.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "posli",
+    "standard": "poslije",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poslin",
+    "standard": "poslije",
+    "note": "Inačica.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "doli",
+    "standard": "dolje",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ode",
+    "standard": "ovdje",
+    "note": "Inačica.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "onod",
+    "standard": "ondje",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tot",
+    "standard": "tu",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prama",
+    "standard": "prema",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "praska",
+    "standard": "breskva",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pramaliće",
+    "standard": "proljeće",
+    "note": "Stariji oblik.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "butiga",
+    "standard": "trgovina",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lešan",
+    "standard": "kuhan",
+    "note": "Kuhan u vodi.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "sedan",
+    "standard": "sedam",
+    "note": "",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "štraca",
+    "standard": "krpa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "juva",
+    "standard": "juha",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "perun",
+    "standard": "vilica za jelo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šugaman",
+    "standard": "ručnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škartoc",
+    "standard": "papirnata vrećica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škina",
+    "standard": "leđa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kus",
+    "standard": "komad",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tovar",
+    "standard": "magarac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vlasi",
+    "standard": "kosa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "posteja",
+    "standard": "krevet",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "žigerica",
+    "standard": "jetra",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "sic",
+    "standard": "sjedalo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "špaker",
+    "standard": "štednjak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "balanca",
+    "standard": "vaga",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bandira",
+    "standard": "zastava",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bićerin",
+    "standard": "čašica",
+    "note": "Za žestoko piće.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bikarija",
+    "standard": "mesnica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "borša",
+    "standard": "torba",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "britvela",
+    "standard": "šarka",
+    "note": "Na vratima ili prozoru.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "brontulavat",
+    "standard": "gunđati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ćikara",
+    "standard": "šalica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ferata",
+    "standard": "vlak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "gradele",
+    "standard": "roštilj",
+    "note": "Rešetka za pečenje.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "imbotida",
+    "standard": "pokrivač",
+    "note": "Krevetni pokrivač.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kacavida",
+    "standard": "odvijač",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kapatoj",
+    "standard": "kućni ogrtač",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kapelin",
+    "standard": "šeširić",
+    "note": "Ženski.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kondut",
+    "standard": "zahod",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kukumar",
+    "standard": "krastavac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kvarat",
+    "standard": "četvrtina",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lumbrela",
+    "standard": "kišobran",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "munita",
+    "standard": "sitniš",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "natantat",
+    "standard": "nagovoriti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ofendit se",
+    "standard": "uvrijediti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ošervat se",
+    "standard": "osvrnuti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pašabrod",
+    "standard": "cjedilo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pašaman",
+    "standard": "rukohvat",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "peškarija",
+    "standard": "ribarnica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "skonšumat se",
+    "standard": "zbuniti se",
+    "note": "U značenju zbuniti se ili smesti se.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šetemana",
+    "standard": "tjedan",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škura",
+    "standard": "prozorski kapak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "špalina",
+    "standard": "naramenica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "špjegat",
+    "standard": "objasniti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šudarić",
+    "standard": "rupčić",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "takujin",
+    "standard": "novčanik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "verdura",
+    "standard": "povrće",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bikar",
+    "standard": "mesar",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "udunit",
+    "standard": "ugasiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "banda",
+    "standard": "strana",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kuntenat",
+    "standard": "zadovoljan",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škovacin",
+    "standard": "smetlar",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "maknit se",
+    "standard": "maknuti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prikinit",
+    "standard": "prekinuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "umisto",
+    "standard": "umjesto",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "spiza",
+    "standard": "hrana",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jopet",
+    "standard": "opet",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "profešur",
+    "standard": "profesor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kužina",
+    "standard": "kuhinja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "košuja",
+    "standard": "košulja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "žep",
+    "standard": "džep",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šta",
+    "standard": "što",
+    "note": "Raširena novija inačica.",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ko",
+    "standard": "tko",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "česa",
+    "standard": "čega",
+    "note": "Upitna i odnosna zamjenica.",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čigov",
+    "standard": "čiji",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vavik",
+    "standard": "uvijek",
+    "note": "Stariji oblik.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lip",
+    "standard": "lijep",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tilo",
+    "standard": "tijelo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "živit",
+    "standard": "živjeti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zvizda",
+    "standard": "zvijezda",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "priko",
+    "standard": "preko",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prilipit",
+    "standard": "prilijepiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kolino",
+    "standard": "koljeno",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lin",
+    "standard": "lijen",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lito",
+    "standard": "ljeto",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zamišat",
+    "standard": "zamiješati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "donit",
+    "standard": "donijeti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vrime",
+    "standard": "vrijeme",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "virovat",
+    "standard": "vjerovati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tirat",
+    "standard": "tjerati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "razumit",
+    "standard": "razumjeti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bolit",
+    "standard": "boljeti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dvi",
+    "standard": "dvije",
+    "note": "",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lani",
+    "standard": "prošle godine",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "naprid",
+    "standard": "naprijed",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nidir",
+    "standard": "nigdje",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "svudir",
+    "standard": "svugdje",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oklen",
+    "standard": "odakle",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pokle",
+    "standard": "nakon",
+    "note": "Stariji oblik.",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "koren",
+    "standard": "korijen",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obedvi",
+    "standard": "obje",
+    "note": "Za ženski rod.",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "gnjizdo",
+    "standard": "gnijezdo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ustat",
+    "standard": "ustati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "usrid",
+    "standard": "usred",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vazimat",
+    "standard": "uzimati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jemat",
+    "standard": "imati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jist",
+    "standard": "jesti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dignit",
+    "standard": "dignuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "potegnit",
+    "standard": "potegnuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "opočinit",
+    "standard": "odmoriti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "banit",
+    "standard": "banuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "crikva",
+    "standard": "crkva",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kajiš",
+    "standard": "remen",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lapiš",
+    "standard": "olovka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kjuč",
+    "standard": "ključ",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šenica",
+    "standard": "pšenica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "užežin",
+    "standard": "uoči",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obnoć",
+    "standard": "noću",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šempre",
+    "standard": "uvijek",
+    "note": "Stariji romanizam.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "drugovačije",
+    "standard": "drukčije",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dekapoto",
+    "standard": "posve",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "izmeju",
+    "standard": "između",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zaraj",
+    "standard": "zbog",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "brez",
+    "standard": "bez",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prez",
+    "standard": "bez",
+    "note": "Inačica.",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jerbo",
+    "standard": "jer",
+    "note": "",
+    "type": "conjunction",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vengo",
+    "standard": "nego",
+    "note": "",
+    "type": "conjunction",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ven",
+    "standard": "nego",
+    "note": "Inačica.",
+    "type": "conjunction",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oganj",
+    "standard": "vatra",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "besida",
+    "standard": "besjeda",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "daž",
+    "standard": "kiša",
+    "note": "Stariji oblik.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "studen",
+    "standard": "hladnoća",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zivka",
+    "standard": "kolijevka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šteker",
+    "standard": "utičnica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mukte",
+    "standard": "besplatno",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "gingolavat se",
+    "standard": "ljuljati se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bava",
+    "standard": "lahor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bul",
+    "standard": "poštanska marka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dešvan",
+    "standard": "raskliman",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dišperat se",
+    "standard": "pasti u očaj",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "diretur",
+    "standard": "direktor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "feratjer",
+    "standard": "željezničar",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fikat se",
+    "standard": "zavući se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fotat",
+    "standard": "naljutiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fregula",
+    "standard": "mrvica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "furešt",
+    "standard": "stranac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "garbun",
+    "standard": "ugljen",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "izventat",
+    "standard": "izmisliti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kartun",
+    "standard": "karton",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kurjožitad",
+    "standard": "znatiželja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "largo",
+    "standard": "daleko",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lavandin",
+    "standard": "umivaonik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "marendavat",
+    "standard": "užinati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mudante",
+    "standard": "gaće",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prežun",
+    "standard": "zatvor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "rekuperat se",
+    "standard": "oporaviti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "saket",
+    "standard": "manja vreća",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šentada",
+    "standard": "klupa",
+    "note": "Javna klupa.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škancija",
+    "standard": "polica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škapulat",
+    "standard": "spasiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "španjulet",
+    "standard": "cigareta",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "štufavat",
+    "standard": "dodijavati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "švogat se",
+    "standard": "iskaliti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vapor",
+    "standard": "parobrod",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "veštit",
+    "standard": "odijelo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vijađ",
+    "standard": "putovanje",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "snig",
+    "standard": "snijeg",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vitar",
+    "standard": "vjetar",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kruv",
+    "standard": "kruh",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dite",
+    "standard": "dijete",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dica",
+    "standard": "djeca",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "maslo",
+    "standard": "maslac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "svit",
+    "standard": "svijet",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ditinjstvo",
+    "standard": "djetinjstvo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "misto",
+    "standard": "mjesto",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "rič",
+    "standard": "riječ",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "srića",
+    "standard": "sreća",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pri",
+    "standard": "prije",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prin",
+    "standard": "prije",
+    "note": "Inačica.",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šporko",
+    "standard": "prljavo",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šporak",
+    "standard": "prljav",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čovik",
+    "standard": "čovjek",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bidan",
+    "standard": "bijedan",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "crjen",
+    "standard": "crven",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bičve",
+    "standard": "čarape",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ma",
+    "standard": "ali",
+    "note": "",
+    "type": "conjunction",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oli",
+    "standard": "ili",
+    "note": "",
+    "type": "conjunction",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "odmar",
+    "standard": "odmah",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tote",
+    "standard": "tu",
+    "note": "Inačica.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šoto",
+    "standard": "ispod",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poza",
+    "standard": "nakon",
+    "note": "",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vešta",
+    "standard": "haljina",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šudar",
+    "standard": "rubac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pjaca",
+    "standard": "trg",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kanpanel",
+    "standard": "zvonik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kala",
+    "standard": "uska ulica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tinel",
+    "standard": "blagovaonica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kamara",
+    "standard": "soba",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "balatura",
+    "standard": "",
+    "note": "Vanjske stube s odmorištem pred kućnim ulazom.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kaič",
+    "standard": "čamac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bičikleta",
+    "standard": "bicikl",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "karoca",
+    "standard": "kočija",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "barbir",
+    "standard": "brijač",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kolonelo",
+    "standard": "pukovnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "soldat",
+    "standard": "vojnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prešidente",
+    "standard": "predsjednik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "švora",
+    "standard": "časna sestra",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pašticer",
+    "standard": "slastičar",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "marangun",
+    "standard": "stolar",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dotur",
+    "standard": "liječnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ankora",
+    "standard": "sidro",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "aštut",
+    "standard": "domišljat",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "avaricija",
+    "standard": "škrtost",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "avizat",
+    "standard": "obavijestiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "azardat se",
+    "standard": "usuditi se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "barufa",
+    "standard": "svađa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "branče",
+    "standard": "škrge",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bumbak",
+    "standard": "pamuk",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "depožit",
+    "standard": "skladište",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "điga",
+    "standard": "lukobran",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "incerada",
+    "standard": "cerada",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kalamita",
+    "standard": "gromobran",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kažerma",
+    "standard": "vojarna",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "konat",
+    "standard": "račun",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "korteđavat se",
+    "standard": "udvarati se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kotula",
+    "standard": "suknja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "krejanca",
+    "standard": "pristojnost",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "makakada",
+    "standard": "nepodopština",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "malatija",
+    "standard": "bolest",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oštarija",
+    "standard": "gostionica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pegula",
+    "standard": "balkon",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "portada",
+    "standard": "poslužavnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pulastar",
+    "standard": "pile",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "puntamenat",
+    "standard": "sastanak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "rusula",
+    "standard": "ruža",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šigureca",
+    "standard": "sigurnosna igla",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škritorij",
+    "standard": "pisaći stol",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škuža",
+    "standard": "izlika",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šotana",
+    "standard": "podsuknja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "špala",
+    "standard": "rame",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "špedit",
+    "standard": "otpremiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "špožalicij",
+    "standard": "vjenčanje",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šuferin",
+    "standard": "šibica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šuprakuperta",
+    "standard": "omotnica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "uficij",
+    "standard": "ured",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "umideca",
+    "standard": "vlaga",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vargula",
+    "standard": "slivnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vinetan",
+    "standard": "pripit",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poma",
+    "standard": "rajčica",
+    "note": "Inačica.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "katriga",
+    "standard": "stolica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mliko",
+    "standard": "mlijeko",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "cvit",
+    "standard": "cvijet",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "cili",
+    "standard": "cijeli",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "cila",
+    "standard": "cijela",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lipa",
+    "standard": "lijepa",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lipo",
+    "standard": "lijepo",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pazaru",
+    "standard": "tržnici",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dicu",
+    "standard": "djecu",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "riči",
+    "standard": "riječi",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šoldi",
+    "standard": "novac",
+    "note": "",
+    "type": "noun",
     "origin": "synthetic"
   },
   {
     "dialect": "san",
     "standard": "sam",
-    "note": "",
-    "type": "",
+    "note": "Nenaglašeni oblik glagola biti.",
+    "type": "auxiliary",
     "origin": "synthetic"
   },
   {
     "dialect": "nisan",
     "standard": "nisam",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "synthetic"
   },
   {
     "dialect": "reka",
     "standard": "rekao",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "vidija",
     "standard": "vidio",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "stavija",
     "standard": "stavio",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "popija",
     "standard": "popio",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "tija",
     "standard": "htio",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "bija",
     "standard": "bio",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "iša",
     "standard": "išao",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "doša",
     "standard": "došao",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "otiša",
     "standard": "otišao",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "synthetic"
   },
   {
     "dialect": "moga",
     "standard": "mogao",
     "note": "",
-    "type": "",
+    "type": "participle",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ponistra",
+    "standard": "prozor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lad",
+    "standard": "hlad",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kuvat",
+    "standard": "kuhati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pivat",
+    "standard": "pjevati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mišat",
+    "standard": "miješati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "smij",
+    "standard": "smijeh",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "straj",
+    "standard": "strah",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mijur",
+    "standard": "mjehur",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "muva",
+    "standard": "muha",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "puvat",
+    "standard": "puhati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "odat",
+    "standard": "hodati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ajde",
+    "standard": "hajde",
+    "note": "",
+    "type": "interjection",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ijada",
+    "standard": "tisuća",
+    "note": "",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "itnit",
+    "standard": "baciti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čakulat",
+    "standard": "čavrljati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "napravit đir",
+    "standard": "prošetati se",
+    "note": "U značenju otići u kratku šetnju.",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ić u đir",
+    "standard": "ići u šetnju",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kumplir",
+    "standard": "krumpir",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kapula",
+    "standard": "luk",
+    "note": "Crveni luk.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "petrusimul",
+    "standard": "peršin",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "teća",
+    "standard": "lonac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lancun",
+    "standard": "plahta",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "skale",
+    "standard": "stube",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kantun",
+    "standard": "ugao",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "portun",
+    "standard": "ulaz",
+    "note": "U zgradu.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "feral",
+    "standard": "svjetiljka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kaleta",
+    "standard": "uličica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "balun",
+    "standard": "lopta",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "igrat na balun",
+    "standard": "igrati nogomet",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "marenda",
+    "standard": "užina",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obid",
+    "standard": "ručak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obidvat",
+    "standard": "ručati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "feta",
+    "standard": "kriška",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bevanda",
+    "standard": "",
+    "note": "Vino razrijeđeno vodom.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pivac",
+    "standard": "pijetao",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pašticada",
+    "standard": "",
+    "note": "Jelo od pirjane govedine u umaku.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fritula",
+    "standard": "uštipak",
+    "note": "Mali okrugli slatki uštipak.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kroštula",
+    "standard": "",
+    "note": "Slatko prženo tijesto.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škafetin",
+    "standard": "ladica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "libar",
+    "standard": "knjiga",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šjora",
+    "standard": "gospođa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šjor",
+    "standard": "gospodin",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dida",
+    "standard": "djed",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mater",
+    "standard": "majka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ćaća",
+    "standard": "otac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "cukar",
+    "standard": "šećer",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kafa",
+    "standard": "kava",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "vanka",
+    "standard": "vani",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "triba",
+    "standard": "treba",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ča ima",
+    "standard": "što ima",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fala",
+    "standard": "hvala",
+    "note": "",
+    "type": "interjection",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "cata",
+    "standard": "dinja",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dočin",
+    "standard": "dok",
+    "note": "",
+    "type": "conjunction",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "frigat",
+    "standard": "pržiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "frut",
+    "standard": "voće",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "gušt",
+    "standard": "užitak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "guštoz",
+    "standard": "ukusan",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "izutra",
+    "standard": "izjutra",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kasne",
+    "standard": "kasnije",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kavor",
+    "standard": "cvjetača",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lumer",
+    "standard": "broj",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "liso",
+    "standard": "glatko",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nase",
+    "standard": "natrag",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "omar",
+    "standard": "odmah",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pandespane",
+    "standard": "biskvit",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "parit se",
+    "standard": "činiti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prisvadit",
+    "standard": "pridobiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pofrig",
+    "standard": "zaprška",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "sofaj",
+    "standard": "sofa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "strukat",
+    "standard": "zgnječiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šijun",
+    "standard": "vihor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škopac",
+    "standard": "pljusak",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šušur",
+    "standard": "žamor",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "uščinut",
+    "standard": "uštipnuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "užgat",
+    "standard": "upaliti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zlamenovat se",
+    "standard": "prekrižiti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "granzoli",
+    "standard": "mekinje",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "iskat",
+    "standard": "tražiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "izasebice",
+    "standard": "zaredom",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jematva",
+    "standard": "berba grožđa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "koludrica",
+    "standard": "redovnica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nigdir",
+    "standard": "nigdje",
+    "note": "Inačica.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zatopit",
+    "standard": "potopiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "divojka",
+    "standard": "djevojka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "maška",
+    "standard": "mačka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "karota",
+    "standard": "mrkva",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "postol",
+    "standard": "cipela",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pitar",
+    "standard": "lonac za cvijeće",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kokolavat se",
+    "standard": "maziti se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "forca",
+    "standard": "snaga",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fundać",
+    "standard": "talog kave",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šumprešavat",
+    "standard": "glačati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "učinit",
+    "standard": "učiniti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bit",
+    "standard": "biti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "imat",
+    "standard": "imati",
+    "note": "Inačica.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ić",
+    "standard": "ići",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "suv",
+    "standard": "suh",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šesan",
+    "standard": "zgodan",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "najlipji",
+    "standard": "najljepši",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čagod",
+    "standard": "što god",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "menon",
+    "standard": "mnom",
+    "note": "S prijedlogom s ili sa.",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "namon",
+    "standard": "mnom",
+    "note": "Starija inačica.",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tebon",
+    "standard": "tobom",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "sebon",
+    "standard": "sobom",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ditinstvo",
+    "standard": "djetinjstvo",
+    "note": "Inačica.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dil",
+    "standard": "dio",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "misec",
+    "standard": "mjesec",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "trbuj",
+    "standard": "trbuh",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tice",
+    "standard": "ptice",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kadena",
+    "standard": "lanac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "unija",
+    "standard": "unio",
+    "note": "",
+    "type": "participle",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "reful",
+    "standard": "nalet",
+    "note": "Nalet vjetra.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "veltrina",
+    "standard": "izlog",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šerjasto",
+    "standard": "ozbiljno",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pripovidat",
+    "standard": "pripovijedati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tukac",
+    "standard": "puran",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kalmo",
+    "standard": "mirno",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škula",
+    "standard": "škola",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "posal",
+    "standard": "posao",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "divojčica",
+    "standard": "djevojčica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dvi ure",
+    "standard": "dva sata",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ura",
+    "standard": "sat",
+    "note": "Za trajanje ili doba dana.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "guštat",
+    "standard": "uživati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "piva",
+    "standard": "pivo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pijat",
+    "standard": "tanjur",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pitat",
+    "standard": "pitati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pričekat",
+    "standard": "pričekati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poć",
+    "standard": "poći",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "reć",
+    "standard": "reći",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "peć",
+    "standard": "peći",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "odit",
+    "standard": "hodati",
+    "note": "Starija inačica.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pobignit",
+    "standard": "pobjeći",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "leć",
+    "standard": "leći",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "počinit",
+    "standard": "počinuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dva pomidora",
+    "standard": "dvije rajčice",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tri pomidora",
+    "standard": "tri rajčice",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "četiri pomidora",
+    "standard": "četiri rajčice",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kupit pomidore",
+    "standard": "kupiti rajčice",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kupit",
+    "standard": "kupiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kupovat",
+    "standard": "kupovati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bižat",
+    "standard": "bježati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "proć",
+    "standard": "proći",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zgrijat",
+    "standard": "zagrijati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "liti",
+    "standard": "ljeti",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šćap",
+    "standard": "štap",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "suvica",
+    "standard": "grožđica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dentijera",
+    "standard": "zubna proteza",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "deboto",
+    "standard": "zamalo",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "judi",
+    "standard": "ljudi",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "osan",
+    "standard": "osam",
+    "note": "",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oću",
+    "standard": "hoću",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oćeš",
+    "standard": "hoćeš",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oće",
+    "standard": "hoće",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "rebac",
+    "standard": "vrabac",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "štađun",
+    "standard": "sezona",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kurađ",
+    "standard": "hrabrost",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "botilja",
+    "standard": "boca",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "biljet",
+    "standard": "ulaznica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "minut",
+    "standard": "minuta",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bili kruv",
+    "standard": "bijeli kruh",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bilo vino",
+    "standard": "bijelo vino",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bila boja",
+    "standard": "bijela boja",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prijatejica",
+    "standard": "prijateljica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "škovace",
+    "standard": "smeće",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "otvorit",
+    "standard": "otvoriti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oprat",
+    "standard": "oprati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "gledat",
+    "standard": "gledati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "doć",
+    "standard": "doći",
+    "note": "",
+    "type": "verb",
     "origin": "synthetic"
   }
 ]

@@ -1,138 +1,71 @@
 # Prevoditelj narječja
 
-Statička aplikacija za prijevod između standardnog hrvatskog, čakavskog govora Kvarnera i dalmatinske ikavice. Dalmatinski je mali mješoviti beta profil, a ne prikaz jednog autentičnog mjesnog govora. Prijevod je vođen rječnikom i pravilima, pa rezultat služi kao prijedlog za doradu.
+[Otvori prevoditelj](https://marinolinic.github.io/prevoditelj-narjecja/)
 
-## Pokretanje
+Prevoditelj obrađuje standardni hrvatski, kvarnerski čakavski, tradicionalni splitski, zagrebački kajkavski i ekavski srpski. Odaberite govor i pismo za svaku stranu. Pokriveni izrazi i gramatički oblici prevode se u oba smjera. Ako prevoditelj ne prepozna riječ, ona ostaje u tekstu.
 
-```bash
+| Splitski prijevod | Glagoljica na telefonu |
+| --- | --- |
+| ![Prijevod na splitski s označenim promjenama](docs/screenshots/splitski.png) | ![Splitski prijevod preslovljen glagoljicom na užem zaslonu](docs/screenshots/glagoljica-mobitel.png) |
+
+## Pokretanje i provjera
+
+Potreban je Node.js za testove i Python 3 za lokalni poslužitelj. Aplikacija se objavljuje kao statička stranica na GitHub Pagesu i nema npm ovisnosti.
+
+```sh
 npm test
 npm run serve
 ```
 
-Poslužitelj otvara stranicu na `http://localhost:4173`. Potreban je statički poslužitelj jer se podaci dohvaćaju kao JSON. Aplikacija nema vanjskih biblioteka ni mrežnih zahtjeva za fontove.
+Otvorite [http://127.0.0.1:4173/](http://127.0.0.1:4173/). Lokalni poslužitelj se gasi nakon dva sata od pokretanja. Za ranije gašenje pritisnite `Ctrl+C`. Prilagođeno trajanje ili port zadaju se naredbom `npm run serve -- --seconds 3600 --port 4174`.
 
-## Aktivne datoteke
-
-| Putanja | Uloga |
-| --- | --- |
-| `index.html`, `styles.css` | sučelje, teme i responzivni prikaz |
-| `js/app.js` | povezivanje sučelja, URL-a, prijevoda, primjera, modala i kopiranja |
-| `js/translator.js` | rječnički i frazni indeksi, morfologija, pivot i segmenti izlaza |
-| `js/alphabets.js` | transliteracija latinice, glagoljice i ćirilice |
-| `js/url-state.js` | čitanje i zapis trajnog stanja u adresi |
-| `data/chakavian.json` | kanonski čakavski parovi |
-| `data/dalmatian.json` | kanonski dalmatinski parovi beta profila |
-| `data/samples.json` | dvadeset standardnohrvatskih primjera |
-| `tests/*.test.mjs` | testovi kanonskih podataka, prijevoda, URL-a, pisama i primjera |
-
-Oba aktivna rječnika su JSON nizovi istog kanonskog oblika. Svaki red ima točno pet tekstnih polja ovim redom:
-
-```json
-[
-  { "dialect": "barkun", "standard": "prozor", "note": "", "type": "", "origin": "original" }
-]
-```
-
-`dialect` i `standard` sadrže po jednu natuknicu, a ne niz inačica. Opisi i dodatne napomene ostaju u `note`. `type` je prazan dok se vrsta riječi ne označi; zasad se koristi samo `particle`. `origin` je `original` za izvorni materijal ili `synthetic` za autorski odnosno kurirani redak. Kad nema sigurnog kratkog standardnog ekvivalenta, `standard` je prazan. Takav redak ostaje vidljiv u rječniku, ali se ne indeksira za prijevod. Aktivni JSON nizovi služe kao kanonski izvori aplikacije.
-
-## Izvori i čišćenje podataka
-
-Čakavski izvor je spremljena kopija stranice [Čakavski rječnik Kvarnera](https://lokalpatrioti-rijeka.com/cakavski-rjecnik/). Uvozna kopija imala je 2080 redaka popisa, od kojih je jedan imao praznu natuknicu. Uključeno je 2079 natuknica; 175 redaka iz četiri fiumanska i talijanska bloka isključeno je, a dodane su 22 stare glave koje ne postoje na novoj stranici. Stari sirovi JSON čuva se zasebno radi podrijetla.
-
-Jednokratne skripte `graveyard/scripts/import-chakavian-html.mjs`, `graveyard/scripts/normalize-dictionary.mjs` i `graveyard/scripts/build-clean-dictionaries.mjs`, izvori `graveyard/data/source-chakavian.json` i `graveyard/data/source-chakavian-legacy.json` te stari test `graveyard/tests/normalize.test.mjs` nalaze se u arhivi. `graveyard/` služi za podrijetlo i provjeru; njegove datoteke nisu dio runtimea. Aktivni skup sadrži 2330 čakavskih redaka, od kojih 290 nema sažet standardni ekvivalent, te 51 dalmatinski redak.
-
-Čišćenje radi NFC normalizaciju, uklanja doslovne `rn` prijelomne artefakte, poveznice i adrese e-pošte, izdvaja uravnotežene zagrade u bilješke te razlaže opise na kratke standardne ekvivalente. Standardne natuknice imaju najviše tri riječi. Ako početni dio tumačenja opisuje predmet ili pojavu umjesto da daje ekvivalent, ni kasniji dijelovi popisa ne postaju prijevodni parovi; cijeli opis ostaje bilješka, a natuknica se prikazuje samo u rječniku. Od čakavskih redaka, 290 nema sažet standardni ekvivalent, 488 imaju bilješku, a najdulja bilješka ima 318 znakova. Duplikata parova nema. Od 2330 čakavskih redaka, 2323 su izvorni, a 7 su kurirane sintetičke dopune. Jedini redak vrste `particle` jest `ši` / `da`. Svih 51 dalmatinskih redaka imaju `origin: "synthetic"`.
-
-Čakavski redci koje je izvor naveo bez strojno čitljive licence ostaju uz navođenje izvora. Dalmatinski beta popis sadrži točno 51 unaprijed naveden par i tri istraživačka izvora navedena u njegovoj povijesti razvoja:
-
-- https://hrcak.srce.hr/file/226040
-- https://hrcak.srce.hr/file/51943
-- https://testmorepress.unizd.hr/journals/index.php/csi/en/article/view/638
-
-Jezične napomene:
-
-- https://enciklopedija.hr/clanak/cakavsko-narjecje
-- https://hrcak.srce.hr/161752
+Sve se prevodi u pregledniku. Tekst i odabrani primjer ostaju u otvorenoj stranici. Jezik i pismo mogu se podijeliti adresom, dok se tema i prikaz promjena pamte u pregledniku. Stare adrese s uklonjenim pismom prebacuju se na latinicu. Stari parametar teme preuzima se pri otvaranju i uklanja iz adrese.
 
 ## Prijevod
 
-Jezici su označeni kao `standard`, `chakavian` i `dalmatian`. Prijevod između regionalnih profila prolazi kroz standardni hrvatski. Za dvosmislene čakavske i dalmatinske točne natuknice te fraze indeks pri pokretanju izabire jednu od različitih mogućnosti nasumično. Izbor je stabilan tijekom te sesije, ali se može promijeniti nakon ponovnog učitavanja. Isti ciljni oblik ne bira se dvaput.
+- Prevoditelj traži najdulji podudarni izraz, zatim bira gramatički oblik ili natuknicu. Padež se bira prema dostupnim oblicima i okolnim riječima. Pridjev, pokazna zamjenica i imenica mogu promijeniti rod zajedno.
+- Uvršteni glagoli imaju pregledane oblike infinitiva, prezenta, imperativa i glagolskoga pridjeva radnog. Prisutnost povratne čestice i pomoćnog glagola može promijeniti izbor. Najpoznatije nepravilnosti bilježe se zasebno.
+- Prijevod između dvaju nestandardnih profila prolazi kroz standardni hrvatski. Ostaju sačuvani razmaci i interpunkcija izvan zamijenjenih izraza. U izrazima s drukčijim brojem riječi razmaci unutar izraza slijede izlaz.
+- Gumb **Druga varijanta** prikazuje se kada postoje različiti prijevodi za prepoznati oblik. Prvi odabir je stabilan, a klik prolazi kroz dostupne mogućnosti. Značenja i poznate mjesne oznake vidljive su u pretraživom rječniku uz izbornik jezika.
 
-Oznaka `type: "particle"` zasad se koristi za afirmativnu česticu `ši` uz standardno `da`. Ona se prevodi samo kada je cijeli unos jedna riječ okružena razmacima ili interpunkcijom. Tako se `da` u rečenici `Mislim da dolazi.` ne prevodi kao čestica.
-
-Čakavski smjer koristi najdulje frazno podudaranje, točne natuknice, ograničene padežne i glagolske paradigme te nekoliko rezervnih nastavaka. Morfologija stvara samo privremene oblike u pregledniku; ne dodaje sintetičke retke u JSON. Gradi se samo za jednočlane zapise bez opisa ili s točnom oznakom kurirane dopune. Kada ista čakavska natuknica ima više standardnih ekvivalenata, njihovi nekurirani oblici ne stvaraju paradigme jer se vrsta riječi i značenje mogu razlikovati. Zatvorene gramatičke riječi, očiti pridjevski parovi i vrlo kratke osnove također se izostavljaju iz imeničkih indeksa. Pravila pokrivaju samo dio pravilnih oblika; glagoli poput `razjaditi se` zasad nedostaju. Buduće dopune mogu poboljšati pravila ili dodati pregledane sintetičke paradigme. Bulk generiranje sintetičkih oblika nije rađeno.
-
-Dalmatinski smjer daje prednost točnim parovima. Ako ih nema, standardno-dalmatinski smjer primjenjuje ograničena pravila za `ije`, `io`, `ao`, `am` i duže infinitive na `-ti`. Kratki oblici na `-ti` ostaju nepromijenjeni kako se česti pridjevi ne bi zamijenili infinitivima. Dalmatinski povratni smjer koristi samo točne parove. Pravila ne razrješavaju u potpunosti padežnu višeznačnost, sintaksu, mjesni izbor riječi ni naglasak. Skupovi nisu akademski validirani.
-
-`inspect` vraća tekst, broj promijenjenih riječi, broj podudaranja i niz segmenata koji pokrivaju cijeli rezultat. Sučelje označuje promijenjene segmente i kopira običan tekst. Rječnički prozori daju pretraživ popis izabranog profila; standardni popis spaja natuknice obaju profila.
+Prijevod predstavlja izbor leksičkih i gramatičkih oblika. Narječja obuhvaćaju različite mjesne govore. Naglasci, sintaksa izvan obrađenih izraza i potpuna razdioba značenja ostaju ograničeni dostupnim podacima.
 
 ## Pisma
 
-Latinica, ćirilica, glagoljica, arebica, hebrejsko i gruzijsko pismo, hijeroglifi te Linear B biraju se neovisno na obje strane. Ulaz se prije prijevoda svodi na latinicu, a izlaz se zatim transliterira u odabrano pismo. Arebica i hebrejsko pismo prikazuju se zdesna nalijevo. Ćirilica čuva velika i mala slova; ostala nelatinična pisma pri povratnoj transliteraciji daju mala latinična slova. Arebica koristi bosansku mapu prilagođenu hrvatskim grafemima. Hebrejsko i gruzijsko pismo su reverzibilne projektne mape, ne izvorni pravopisi tih jezika. Hijeroglifi i Linear B su dekorativne reverzibilne zamjene znakova jer ta pisma ne zapisuju izravno hrvatsku fonologiju i abecedu. Digrafi `dž`, `lj` i `nj` imaju namjenska slova ili jedinstvene nizove kako bi povratna transliteracija ostala jednoznačna. Podrška fontova za povijesne znakove ovisi o uređaju.
+| Pismo | Pravila |
+| --- | --- |
+| Latinica | Tekst za rječničku obradu. |
+| Ćirilica | Suvremeno preslovljavanje s velikim i malim slovima i posebnim slovima za `dž`, `lj` i `nj`. Prepoznaje česte iznimke poput `injekcija` i `nadživjeti`. |
+| Glagoljica | Preslovljavanje suvremene latinice glagoljskim znakovima. `dž`, `lj` i `nj` pišu se kao nizovi. Povrat daje mala slova. [Staroslavenski institut](https://stin.hr/glagoljica/), [NSK, *Croatian Glagolitic Script*](https://www.nsk.hr/wp-content/uploads/2023/10/Kroatu-glagolica-Croatian-Glagolitic-script.pdf). |
+| Arebica | Preslovljavanje po uzoru na bosansku arebicu, s posebnim znakovima za `ć` i `nj`. Za `đ` rabi se novija potvrđena inačica `ڠ`. Prikazuje se zdesna nalijevo. Povrat daje mala slova. [Institut za jezik u Sarajevu](https://www.e-bosanski.ba/konverter-pisama/bosanska-arebica/), [Unicodeov prijedlog i povijesni primjeri](https://unicode.org/L2/L2019/19339-bosnian-arabic.pdf). |
 
-- Arebica: https://unicode.org/L2/L2019/19339-bosnian-arabic.pdf
-- Unicode hijeroglifa: https://www.unicode.org/Public/18.0.0/charts/nameslist/13000/
-- Unicode Linear B: https://www.unicode.org/charts/nameslist/n_10000.html
+Uklonjeni su Linear B, hijeroglifi te projektne hebrejska i gruzijska zamjena znakova. Linear B je slogovno pismo, a hijeroglifi imaju glasovne i značenjske funkcije koje se razlikuju od hrvatske abecede. Kinesko pismo nema odgovarajuću abecednu tablicu za ovaj način preslovljavanja. [Unicodeov opis pisma Linear B](https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf), [Unicodeova baza egipatskih hijeroglifa](https://www.unicode.org/standard/reports/tr57/), [Unicodeov opis hanskih znakova](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/).
 
-## Adresa i postavke
+Noto Sans Glagolitic i Noto Naskh Arabic učitavaju se iz `assets/fonts/`. Tamo su i pripadne OFL licence. Fontovi su preuzeti iz [Google Fonts repozitorija na reviziji ea38d57](https://github.com/google/fonts/tree/ea38d571f5afd617cab890d5e86377c75ced3e99/ofl).
 
-Stanje prevoditelja uvijek je zapisano u adresi ovim redom:
+## Izvori i podaci
 
-```text
-?from=standard&to=chakavian&fromAlphabet=latin&toAlphabet=latin&theme=dark
+- [Kvarnerski čakavski](docs/kvarner.md) obuhvaća kvarnerski rječnik, kastavske dopune i gramatičke izvore.
+- [Splitski](docs/dalmatian.md) sadrži opis profila, opseg, frekvencijski presjek i izvore.
+- [Zagrebačka kajkavština i ekavski srpski](docs/additional-profiles.md) sadrži izvore i uvjete uporabe morfoloških podataka.
+- [Arhiv](graveyard/) sadrži uvezene izvore kvarnerskog rječnika i jednokratne skripte kojima su očišćeni.
+
+Rječnički redak ima pet polja.
+
+```json
+{ "dialect": "barkun", "standard": "prozor", "note": "", "type": "noun", "origin": "original" }
 ```
 
-Valjani jezici su `standard`, `chakavian` i `dalmatian`; valjana pisma su `latin`, `glagolitic`, `cyrillic`, `arebica`, `hebrew`, `georgian`, `hieroglyphs` i `linear-b`; tema je `dark` ili `light`. Nedostajuće ili nevaljane vrijednosti zamjenjuju se zadanim vrijednostima, a pri učitavanju se adresa kanonizira bez promjene putanje ili sidra. Valjana tema u adresi ima prednost pred `localStorage`; bez nje se koriste spremljena tema, postavka sustava, a zatim tamna tema. Povijest preglednika vraća prijašnji odabir jezika, pisma i teme. Tekst i primjer ne spremaju se u adresu.
+`dialect` i `standard` su po jedan oblik ili izraz. Uz zapise bez sigurnog ekvivalenta `standard` ostaje prazan, a objašnjenje ide u `note`. `type` označuje utvrđenu vrstu, a prazna oznaka zadržava neodređene zapise. `origin` razlikuje naslijeđeni izvorni uvoz (`original`) od projektno sastavljenih parova (`synthetic`). Mjesne oznake i značenjska ograničenja idu u bilješku. Popise zamjena po potrebi razdvojite u više redaka i prvi upišite preferirani oblik.
 
-Postavka označavanja promijenjenih riječi sprema se u `localStorage` pod `prevoditelj-narjecja-highlight` kao `true` ili `false`. Ona se zadržava pri promjeni teksta, jezika, pisma, primjera, teme ili pri kretanju kroz povijest. Ako se trenutno ne mijenja nijedna riječ, gumb se skriva, ali postavka ostaje sačuvana.
+## Održavanje
 
-## Sučelje, SEO i pristupačnost
+| Putanja | Uloga |
+| --- | --- |
+| `index.html`, `styles.css`, `js/app.js` | Sučelje, dohvat podataka i prikaz rezultata |
+| `js/profiles.js`, `js/url-state.js`, `js/alphabets.js` | Jezični profili, adresa i preslovljavanje |
+| `js/translator.js`, `js/morphology.js` | Frazni i rječnički indeksi, gramatički odabir, pivot i segmenti izlaza |
+| `data/*.json`, `js/chakavian-grammar.js` | Natuknice, primjeri i paradigme |
+| `tests/*.test.mjs` | Provjere rječnika, dvosmjernih prijevoda, morfologije, pisama i adrese |
 
-Primjeri se biraju jednim središnjim izbornikom ispod naslova. Dva panela dijele glavni prostor; izbornici pisama i jezika otvaraju pristupačan modal. Tema poštuje smanjeno kretanje, a fokusni obrubi su suptilni, ali vidljivi. Broj promijenjenih riječi i oznake rezultata koriste istu boju naglaska.
-
-Stranica ima `lang="hr"`, naslov, opis, Open Graph metapodatke, plavu ikonu, preskočnu poveznicu, oznake obrazaca i `aria-live` status. Kanonski URL namjerno je izostavljen dok domena nije poznata. Statički HTML, CSS i JavaScript izbjegavaju alatni lanac i runtime ovisnosti za malu aplikaciju.
-
-## TODO
-
-### Ručna provjera podataka
-
-- [ ] Ručno pregledati svih 2330 čakavskih redaka. Automatizirano čišćenje provjerava oblik zapisa, ali ne potvrđuje jezičnu točnost svake natuknice.
-- [ ] Iz bilješki ukloniti preostale izvorne rečenice i primjere, skratiti preduga objašnjenja i sve opise držati samo u `note`.
-- [ ] Ispraviti pravopisne pogreške, ukloniti značenjske fragmente, spojiti slučajne duplikate i sačuvati mjesne oznake uz natuknice.
-- [ ] Oznakama `type` razvrstati obje zbirke na imenice, glagole, pridjeve, priloge, zamjenice, prijedloge, veznike, čestice, fraze i druge potrebne skupine.
-- [ ] Dodavati regiju, rod, glagolski vid i sklonidbeni ili sprezidbeni obrazac tek nakon provjere natuknice.
-
-### Morfologija
-
-- [ ] Proširiti glagolska pravila na infinitive, povratne glagole, vid, sprezidbene razrede, prezent, imperativ, aktivni glagolski pridjev radni i nepravilne glagole. `razjaditi se` je jedan od oblika koji sada nedostaje.
-- [ ] Proširiti imenice na rod, živo i neživo, promjene osnove, sve padeže jednine i množine, nepravilne množine i padežni sinkretizam.
-- [ ] Dodati slaganje pridjeva i zamjenica s imenicama te komparaciju.
-- [ ] Prednost dati pravilima koja iz pregledanih oznaka `type`, roda i obrasca privremeno grade pravilne oblike u runtimeu. Sintetičke retke ručno unositi samo za iznimke ili oblike koje pravila ne mogu sigurno izvesti. Ne spremati masovno predvidive oblike.
-- [ ] Za svaki morfološki obrazac napraviti evaluacijske rečenice prije širenja generatora.
-
-### Dalmatinski podaci
-
-- [ ] Pronaći pravno uporabljiv hrvatski popis lema ili morfološki rječnik kao standardnu osnovu. Prvo obraditi 1000 najčešćih lema, zatim proširiti na 5000.
-- [ ] Zasebno prikupiti licencirane ili odobrene izvore za Zadar, Split, otoke i Zagoru. Ne spajati ih bez oznake regije.
-- [ ] Pronaći opsežnije tekstove ili korpuse dalmatinskih govora.
-- [ ] Koristiti pravila kao što su završno `m → n`, ikavsko `ije/je → i` i česte promjene infinitiva i participa samo za stvaranje kandidata.
-- [ ] AI-jem uspoređivati standardne leme s korpusnim oblicima te predlagati nedostajuće parove, vrste riječi i obrasce. Svaki prijedlog ručno pregledati prije unosa u kanonski JSON. AI prijedloge nikad ne označavati kao izvorne podatke.
-- [ ] Sačuvati citat izvora, regiju, pouzdanost, vrstu riječi i podrijetlo svake buduće natuknice.
-- [ ] Istražiti poravnate standardne i dalmatinske rečenice te izvještaje o nepokrivenim čestim riječima.
-
-### Kvaliteta i pisma
-
-- [ ] Ručno pregledati nasumične alternative i kasnije ih razvrstati prema učestalosti umjesto da se uvijek biraju nasumično.
-- [ ] Arebicu provjeriti s izvornim ili stručnim bosanskim izvorima. Hebrejska, gruzijska, hijeroglifska i Linear B preslikavanja su projektna i treba ih potvrditi kao takva.
-- [ ] Dodati provjeru podrške fonta i kratku obavijest kada uređaj ne može prikazati povijesne znakove.
-- [ ] Proširiti regresijski korpus i zatražiti pregled izvornih govornika.
-
-### Dodao korisnik
-
-- [ ] Kasnije, kada se ispune podaci za čakavski (imenice, itd), mogu se informacije brže i lakše aplicirati na riječi za ostale naglaske.
-- [ ] U konačnici se treba dodati neki kajkavski naglasak i još kasnije srpski jezik
-- [ ] Kada se napišu algoritmi za određivanje oblika imenica i glagola, vjerojatno će dolaziti trenutci kada će više riječi odjednom biti kandidati za prijevod. U tom slučaju ili možemo odabrati random, ili ponuditi frazu "pokušaj opet?" koja se samo pojavi u tom slučaju I U SLUČAJU kad ima više riječi za neku riječ. Recimo, to bi već sada mogli implementirati, no nije potrebno dok pravilno ne napišemo algoritme za gramatiku.
-- [ ] Dodati kineski alfabet nakon gruzijskog.
-- [ ] Maknuti light/dark mode iz URL parametara.
-
-<img width="783" height="673" alt="image" src="https://github.com/user-attachments/assets/3eb40e0c-ddf3-40f4-b727-78bd4062efd1" />
+Mijenjajte rječnik kad se ispravlja natuknica ili fraza. Za predvidive oblike upotrijebite postojeći obrazac i navedite potrebne iznimke. U paradigmi se s obje strane uparuju ista gramatička mjesta, primjerice `gen_sg`, `pres_1sg`, `past_m` i `imp_2sg`. Uz novi obrazac dodajte izvor i rečenicu za provjeru u oba smjera. Nakon izmjene pokrenite `npm test` te provjerite unos, izbor pisma i zamjenu smjera na lokalnoj stranici.

@@ -1,0 +1,2666 @@
+[
+  {
+    "type": "noun",
+    "source": "GT21, str. 64–66, 77",
+    "standard": {
+      "lemma": "prozor",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "prozora",
+        "dat_sg": "prozoru",
+        "acc_sg": "prozor",
+        "loc_sg": "prozoru",
+        "ins_sg": "prozorom",
+        "nom_pl": "prozori",
+        "dat_pl": "prozorima",
+        "acc_pl": "prozore",
+        "loc_pl": "prozorima",
+        "ins_pl": "prozorima"
+      }
+    },
+    "dialect": {
+      "lemma": "ponistra",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 64, 79",
+    "standard": {
+      "lemma": "torba",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "borša",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 54; G15, str. 84; M17, str. 67",
+    "standard": {
+      "lemma": "ručnik",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "ručnika",
+        "dat_sg": "ručniku",
+        "acc_sg": "ručnik",
+        "loc_sg": "ručniku",
+        "ins_sg": "ručnikom",
+        "nom_pl": "ručnici",
+        "gen_pl": "ručnika",
+        "dat_pl": "ručnicima",
+        "acc_pl": "ručnike",
+        "loc_pl": "ručnicima",
+        "ins_pl": "ručnicima"
+      }
+    },
+    "dialect": {
+      "lemma": "šugaman",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "šugamana",
+        "dat_sg": "šugamanu",
+        "acc_sg": "šugaman",
+        "loc_sg": "šugamanu",
+        "ins_sg": "šugamanon",
+        "nom_pl": "šugamani",
+        "gen_pl": "šugamani",
+        "dat_pl": "šugamanima",
+        "acc_pl": "šugamane",
+        "loc_pl": "šugamanima",
+        "ins_pl": "šugamanima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 79; T00, str. 113",
+    "standard": {
+      "lemma": "kuhinja",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "kužina",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 79; G23, str. 12",
+    "standard": {
+      "lemma": "krevet",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "kreveta",
+        "dat_sg": "krevetu",
+        "acc_sg": "krevet",
+        "loc_sg": "krevetu",
+        "ins_sg": "krevetom",
+        "nom_pl": "kreveti",
+        "dat_pl": "krevetima",
+        "acc_pl": "krevete",
+        "loc_pl": "krevetima",
+        "ins_pl": "krevetima"
+      }
+    },
+    "dialect": {
+      "lemma": "posteja",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 54, 79; G23, str. 38",
+    "standard": {
+      "lemma": "tržnica",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "pazar",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "pazara",
+        "dat_sg": "pazaru",
+        "acc_sg": "pazar",
+        "loc_sg": "pazaru",
+        "ins_sg": "pazaron"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "T00, str. 114; IR18, str. 90–91",
+    "standard": {
+      "lemma": "rajčica",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "pomidor",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "pomidora",
+        "dat_sg": "pomidoru",
+        "acc_sg": "pomidor",
+        "loc_sg": "pomidoru",
+        "ins_sg": "pomidoron",
+        "nom_pl": "pomidori",
+        "gen_pl": "pomidora",
+        "dat_pl": "pomidorima",
+        "acc_pl": "pomidore",
+        "loc_pl": "pomidorima",
+        "ins_pl": "pomidorima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 54; G23, str. 14",
+    "standard": {
+      "lemma": "čovjek",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "čovjeka",
+        "dat_sg": "čovjeku",
+        "acc_sg": "čovjeka",
+        "voc_sg": "čovječe",
+        "loc_sg": "čovjeku",
+        "ins_sg": "čovjekom",
+        "nom_pl": "ljudi",
+        "gen_pl": "ljudi",
+        "dat_pl": "ljudima",
+        "acc_pl": "ljude",
+        "voc_pl": "ljudi",
+        "loc_pl": "ljudima",
+        "ins_pl": "ljudima"
+      }
+    },
+    "dialect": {
+      "lemma": "čovik",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "čovika",
+        "dat_sg": "čoviku",
+        "acc_sg": "čovika",
+        "voc_sg": "čoviče",
+        "loc_sg": "čoviku",
+        "ins_sg": "čovikon",
+        "nom_pl": "judi",
+        "gen_pl": "judi",
+        "dat_pl": "judima",
+        "acc_pl": "jude",
+        "voc_pl": "judi",
+        "loc_pl": "judima",
+        "ins_pl": "judima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15, str. 90; G23, str. 12",
+    "standard": {
+      "lemma": "dijete",
+      "gender": "n",
+      "animate": true,
+      "forms": {
+        "gen_sg": "djeteta",
+        "dat_sg": "djetetu",
+        "acc_sg": "dijete",
+        "voc_sg": "dijete",
+        "loc_sg": "djetetu",
+        "ins_sg": "djetetom"
+      }
+    },
+    "dialect": {
+      "lemma": "dite",
+      "gender": "n",
+      "animate": true,
+      "forms": {
+        "gen_sg": "diteta",
+        "dat_sg": "ditetu",
+        "acc_sg": "dite",
+        "voc_sg": "dite",
+        "loc_sg": "ditetu",
+        "ins_sg": "diteton"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 55–56; G23, str. 11",
+    "standard": {
+      "lemma": "djeca",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "gen_sg": "djece",
+        "dat_sg": "djeci",
+        "acc_sg": "djecu",
+        "voc_sg": "djeco",
+        "loc_sg": "djeci",
+        "ins_sg": "djecom"
+      }
+    },
+    "dialect": {
+      "lemma": "dica",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "gen_sg": "dice",
+        "dat_sg": "dici",
+        "acc_sg": "dicu",
+        "voc_sg": "dico",
+        "loc_sg": "dici",
+        "ins_sg": "dicon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 33, 55; G23, str. 13",
+    "standard": {
+      "lemma": "vrijeme",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "vremena",
+        "dat_sg": "vremenu",
+        "acc_sg": "vrijeme",
+        "loc_sg": "vremenu",
+        "ins_sg": "vremenom",
+        "nom_pl": "vremena",
+        "gen_pl": "vremena",
+        "dat_pl": "vremenima",
+        "acc_pl": "vremena",
+        "loc_pl": "vremenima",
+        "ins_pl": "vremenima"
+      }
+    },
+    "dialect": {
+      "lemma": "vrime",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "vrimena",
+        "dat_sg": "vrimenu",
+        "acc_sg": "vrime",
+        "loc_sg": "vrimenu",
+        "ins_sg": "vrimenon",
+        "nom_pl": "vrimena",
+        "gen_pl": "vrimen",
+        "dat_pl": "vrimenima",
+        "acc_pl": "vrimena",
+        "loc_pl": "vrimenima",
+        "ins_pl": "vrimenima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 53, 78; G23, str. 20",
+    "standard": {
+      "lemma": "mlijeko",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mlijeka",
+        "dat_sg": "mlijeku",
+        "acc_sg": "mlijeko",
+        "loc_sg": "mlijeku",
+        "ins_sg": "mlijekom"
+      }
+    },
+    "dialect": {
+      "lemma": "mliko",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mlika",
+        "dat_sg": "mliku",
+        "acc_sg": "mliko",
+        "loc_sg": "mliku",
+        "ins_sg": "mlikon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 53–54; GJ21, str. 52",
+    "standard": {
+      "lemma": "cvijet",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "cvijeta",
+        "dat_sg": "cvijetu",
+        "acc_sg": "cvijet",
+        "loc_sg": "cvijetu",
+        "ins_sg": "cvijetom",
+        "nom_pl": "cvjetovi",
+        "dat_pl": "cvjetovima",
+        "acc_pl": "cvjetove",
+        "loc_pl": "cvjetovima",
+        "ins_pl": "cvjetovima"
+      }
+    },
+    "dialect": {
+      "lemma": "cvit",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "cvita",
+        "dat_sg": "cvitu",
+        "acc_sg": "cvit",
+        "loc_sg": "cvitu",
+        "ins_sg": "cviton",
+        "nom_pl": "cviti",
+        "dat_pl": "cvitima",
+        "acc_pl": "cvite",
+        "loc_pl": "cvitima",
+        "ins_pl": "cvitima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 36, 38",
+    "standard": {
+      "lemma": "kruh",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "kruha",
+        "dat_sg": "kruhu",
+        "acc_sg": "kruh",
+        "loc_sg": "kruhu",
+        "ins_sg": "kruhom"
+      }
+    },
+    "dialect": {
+      "lemma": "kruv",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "kruva",
+        "dat_sg": "kruvu",
+        "acc_sg": "kruv",
+        "loc_sg": "kruvu",
+        "ins_sg": "kruvon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 35; GT21, str. 54; G23, str. 13",
+    "standard": {
+      "lemma": "pas",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "psa",
+        "dat_sg": "psu",
+        "acc_sg": "psa",
+        "voc_sg": "psu",
+        "loc_sg": "psu",
+        "ins_sg": "psom",
+        "nom_pl": "psi",
+        "gen_pl": "pasa",
+        "dat_pl": "psima",
+        "acc_pl": "pse",
+        "voc_pl": "psi",
+        "loc_pl": "psima",
+        "ins_pl": "psima"
+      }
+    },
+    "dialect": {
+      "lemma": "pas",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "pasa",
+        "dat_sg": "pasu",
+        "acc_sg": "pasa",
+        "voc_sg": "pase",
+        "loc_sg": "pasu",
+        "ins_sg": "pason",
+        "nom_pl": "pasi",
+        "gen_pl": "pasa",
+        "dat_pl": "pasima",
+        "acc_pl": "pase",
+        "voc_pl": "pasi",
+        "loc_pl": "pasima",
+        "ins_pl": "pasima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G14, str. 67; GJ21, str. 56",
+    "standard": {
+      "lemma": "trg",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "trga",
+        "dat_sg": "trgu",
+        "acc_sg": "trg",
+        "loc_sg": "trgu",
+        "ins_sg": "trgom",
+        "nom_pl": "trgovi",
+        "dat_pl": "trgovima",
+        "acc_pl": "trgove",
+        "loc_pl": "trgovima",
+        "ins_pl": "trgovima"
+      }
+    },
+    "dialect": {
+      "lemma": "pjaca",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 13, 37; GT21, str. 81",
+    "standard": {
+      "lemma": "riječ",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "riječi",
+        "dat_sg": "riječi",
+        "acc_sg": "riječ",
+        "loc_sg": "riječi",
+        "ins_sg": "riječju",
+        "nom_pl": "riječi",
+        "gen_pl": "riječi",
+        "dat_pl": "riječima",
+        "acc_pl": "riječi",
+        "loc_pl": "riječima",
+        "ins_pl": "riječima"
+      }
+    },
+    "dialect": {
+      "lemma": "rič",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "riči",
+        "dat_sg": "riči",
+        "acc_sg": "rič",
+        "loc_sg": "riči",
+        "ins_sg": "ričon",
+        "nom_pl": "riči",
+        "gen_pl": "riči",
+        "dat_pl": "ričima",
+        "acc_pl": "riči",
+        "loc_pl": "ričima",
+        "ins_pl": "ričima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 12; G15, str. 84",
+    "standard": {
+      "lemma": "prijatelj",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "prijatelja",
+        "dat_sg": "prijatelju",
+        "acc_sg": "prijatelja",
+        "voc_sg": "prijatelju",
+        "loc_sg": "prijatelju",
+        "ins_sg": "prijateljem",
+        "nom_pl": "prijatelji",
+        "gen_pl": "prijatelja",
+        "dat_pl": "prijateljima",
+        "acc_pl": "prijatelje",
+        "voc_pl": "prijatelji",
+        "loc_pl": "prijateljima",
+        "ins_pl": "prijateljima"
+      }
+    },
+    "dialect": {
+      "lemma": "prijatej",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "prijateja",
+        "dat_sg": "prijateju",
+        "acc_sg": "prijateja",
+        "voc_sg": "prijateju",
+        "loc_sg": "prijateju",
+        "ins_sg": "prijatejen",
+        "nom_pl": "prijateji",
+        "gen_pl": "prijateja",
+        "dat_pl": "prijatejima",
+        "acc_pl": "prijateje",
+        "voc_pl": "prijateji",
+        "loc_pl": "prijatejima",
+        "ins_pl": "prijatejima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 14",
+    "standard": {
+      "lemma": "knjiga",
+      "gender": "f",
+      "forms": {
+        "dat_sg": "knjizi",
+        "loc_sg": "knjizi"
+      },
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "libar",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "libra",
+        "dat_sg": "libru",
+        "acc_sg": "libar",
+        "loc_sg": "libru",
+        "ins_sg": "libron",
+        "nom_pl": "libri",
+        "gen_pl": "libar",
+        "dat_pl": "librima",
+        "acc_pl": "libre",
+        "loc_pl": "librima",
+        "ins_pl": "librima"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.22; G23, str. 19, 35",
+    "standard": {
+      "lemma": "ići",
+      "forms": {
+        "pres_1sg": "idem",
+        "pres_2sg": "ideš",
+        "pres_3sg": "ide",
+        "pres_1pl": "idemo",
+        "pres_2pl": "idete",
+        "pres_3pl": "idu",
+        "past_m": "išao",
+        "past_f": "išla",
+        "past_n": "išlo",
+        "past_mpl": "išli",
+        "past_fpl": "išle",
+        "past_npl": "išla"
+      }
+    },
+    "dialect": {
+      "lemma": "ić",
+      "forms": {
+        "pres_1sg": "gren",
+        "pres_2sg": "greš",
+        "pres_3sg": "gre",
+        "pres_1pl": "gremo",
+        "pres_2pl": "grete",
+        "pres_3pl": "gredu",
+        "past_m": "iša",
+        "past_f": "išla",
+        "past_n": "išlo",
+        "past_mpl": "išli",
+        "past_fpl": "išle",
+        "past_npl": "išla"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.22; GT21, str. 75",
+    "standard": {
+      "lemma": "jesti",
+      "forms": {
+        "pres_1sg": "jedem",
+        "pres_2sg": "jedeš",
+        "pres_3sg": "jede",
+        "pres_1pl": "jedemo",
+        "pres_2pl": "jedete",
+        "pres_3pl": "jedu",
+        "past_m": "jeo",
+        "past_f": "jela",
+        "past_n": "jelo",
+        "past_mpl": "jeli",
+        "past_fpl": "jele",
+        "past_npl": "jela",
+        "imp_2sg": "jedi",
+        "imp_1pl": "jedimo",
+        "imp_2pl": "jedite"
+      }
+    },
+    "dialect": {
+      "lemma": "jist",
+      "forms": {
+        "pres_1sg": "jin",
+        "pres_2sg": "jiš",
+        "pres_3sg": "ji",
+        "pres_1pl": "jimo",
+        "pres_2pl": "jite",
+        "pres_3pl": "jidu",
+        "past_m": "ija",
+        "past_f": "ila",
+        "past_n": "ilo",
+        "past_mpl": "ili",
+        "past_fpl": "ile",
+        "past_npl": "ila",
+        "imp_2sg": "ji",
+        "imp_1pl": "jimo",
+        "imp_2pl": "jite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 54–55; G15, str. 80",
+    "standard": {
+      "lemma": "uzeti",
+      "forms": {
+        "pres_1sg": "uzmem",
+        "pres_2sg": "uzmeš",
+        "pres_3sg": "uzme",
+        "pres_1pl": "uzmemo",
+        "pres_2pl": "uzmete",
+        "pres_3pl": "uzmu",
+        "past_m": "uzeo",
+        "past_f": "uzela",
+        "past_n": "uzelo",
+        "past_mpl": "uzeli",
+        "past_fpl": "uzele",
+        "past_npl": "uzela",
+        "imp_2sg": "uzmi",
+        "imp_1pl": "uzmimo",
+        "imp_2pl": "uzmite"
+      }
+    },
+    "dialect": {
+      "lemma": "vazest",
+      "forms": {
+        "pres_1sg": "vazmen",
+        "pres_2sg": "vazmeš",
+        "pres_3sg": "vazme",
+        "pres_1pl": "vazmemo",
+        "pres_2pl": "vazmete",
+        "past_m": "vazeja",
+        "past_f": "vazela",
+        "past_n": "vazelo",
+        "past_mpl": "vazeli",
+        "past_fpl": "vazele",
+        "past_npl": "vazela",
+        "imp_2sg": "vazmi",
+        "imp_1pl": "vazmimo",
+        "imp_2pl": "vazmite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.21; GT21, str. 74–75",
+    "standard": {
+      "lemma": "govoriti",
+      "forms": {
+        "pres_1sg": "govorim",
+        "pres_2sg": "govoriš",
+        "pres_3sg": "govori",
+        "pres_1pl": "govorimo",
+        "pres_2pl": "govorite",
+        "pres_3pl": "govore",
+        "past_m": "govorio",
+        "past_f": "govorila",
+        "past_n": "govorilo",
+        "past_mpl": "govorili",
+        "past_fpl": "govorile",
+        "past_npl": "govorila",
+        "imp_2sg": "govori",
+        "imp_1pl": "govorimo",
+        "imp_2pl": "govorite"
+      }
+    },
+    "dialect": {
+      "lemma": "govorit",
+      "forms": {
+        "pres_1sg": "govorin",
+        "pres_2sg": "govoriš",
+        "pres_3sg": "govori",
+        "pres_1pl": "govorimo",
+        "pres_2pl": "govorite",
+        "pres_3pl": [
+          "govoru",
+          "govoridu"
+        ],
+        "past_m": "govorija",
+        "past_f": "govorila",
+        "past_n": "govorilo",
+        "past_mpl": "govorili",
+        "past_fpl": "govorile",
+        "past_npl": "govorila",
+        "imp_2sg": "govori",
+        "imp_1pl": "govorimo",
+        "imp_2pl": "govorite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 57, 75–76; G23, str. 31; T00, str. 90",
+    "standard": {
+      "lemma": "pjevati",
+      "forms": {
+        "pres_1sg": "pjevam",
+        "pres_2sg": "pjevaš",
+        "pres_3sg": "pjeva",
+        "pres_1pl": "pjevamo",
+        "pres_2pl": "pjevate",
+        "pres_3pl": "pjevaju",
+        "past_m": "pjevao",
+        "past_f": "pjevala",
+        "past_n": "pjevalo",
+        "past_mpl": "pjevali",
+        "past_fpl": "pjevale",
+        "past_npl": "pjevala",
+        "imp_2sg": "pjevaj",
+        "imp_1pl": "pjevajmo",
+        "imp_2pl": "pjevajte"
+      }
+    },
+    "dialect": {
+      "lemma": "pivat",
+      "forms": {
+        "pres_1sg": "pivan",
+        "pres_2sg": "pivaš",
+        "pres_3sg": "piva",
+        "pres_1pl": "pivamo",
+        "pres_2pl": "pivate",
+        "pres_3pl": "pivadu",
+        "past_m": "piva",
+        "past_f": "pivala",
+        "past_n": "pivalo",
+        "past_mpl": "pivali",
+        "past_fpl": "pivale",
+        "past_npl": "pivala",
+        "imp_2sg": "pivaj",
+        "imp_1pl": "pivajmo",
+        "imp_2pl": "pivajte"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17, str. 53; GT21, str. 79",
+    "standard": {
+      "lemma": "kuhati",
+      "forms": {
+        "pres_1sg": "kuham",
+        "pres_2sg": "kuhaš",
+        "pres_3sg": "kuha",
+        "pres_1pl": "kuhamo",
+        "pres_2pl": "kuhate",
+        "pres_3pl": "kuhaju",
+        "past_m": "kuhao",
+        "past_f": "kuhala",
+        "past_n": "kuhalo",
+        "past_mpl": "kuhali",
+        "past_fpl": "kuhale",
+        "past_npl": "kuhala",
+        "imp_2sg": "kuhaj",
+        "imp_1pl": "kuhajmo",
+        "imp_2pl": "kuhajte"
+      }
+    },
+    "dialect": {
+      "lemma": "kuvat",
+      "forms": {
+        "pres_1sg": "kuvan",
+        "pres_2sg": "kuvaš",
+        "pres_3sg": "kuva",
+        "pres_1pl": "kuvamo",
+        "pres_2pl": "kuvate",
+        "pres_3pl": "kuvadu",
+        "past_m": "kuva",
+        "past_f": "kuvala",
+        "past_n": "kuvalo",
+        "past_mpl": "kuvali",
+        "past_fpl": "kuvale",
+        "past_npl": "kuvala",
+        "imp_2sg": "kuvaj",
+        "imp_1pl": "kuvajmo",
+        "imp_2pl": "kuvajte"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.22; GT21, str. 75; T00, str. 112",
+    "standard": {
+      "lemma": "imati",
+      "forms": {
+        "pres_1sg": "imam",
+        "pres_2sg": "imaš",
+        "pres_3sg": "ima",
+        "pres_1pl": "imamo",
+        "pres_2pl": "imate",
+        "pres_3pl": "imaju",
+        "past_m": "imao",
+        "past_f": "imala",
+        "past_n": "imalo",
+        "past_mpl": "imali",
+        "past_fpl": "imale",
+        "past_npl": "imala",
+        "imp_2sg": "imaj",
+        "imp_1pl": "imajmo",
+        "imp_2pl": "imajte"
+      }
+    },
+    "dialect": {
+      "lemma": "jemat",
+      "forms": {
+        "pres_1sg": "jeman",
+        "pres_2sg": "jemaš",
+        "pres_3sg": "jema",
+        "pres_1pl": "jemamo",
+        "pres_2pl": "jemate",
+        "pres_3pl": "jemadu",
+        "past_m": "jema",
+        "past_f": "jemala",
+        "past_n": "jemalo",
+        "past_mpl": "jemali",
+        "past_fpl": "jemale",
+        "past_npl": "jemala",
+        "imp_2sg": "jemaj",
+        "imp_1pl": "jemajmo",
+        "imp_2pl": "jemajte"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.22; GT21, str. 76",
+    "standard": {
+      "lemma": "nemati",
+      "forms": {
+        "pres_1sg": "nemam",
+        "pres_2sg": "nemaš",
+        "pres_3sg": "nema",
+        "pres_1pl": "nemamo",
+        "pres_2pl": "nemate",
+        "pres_3pl": "nemaju"
+      }
+    },
+    "dialect": {
+      "lemma": "nimat",
+      "forms": {
+        "pres_1sg": "niman",
+        "pres_2sg": "nimaš",
+        "pres_3sg": "nima",
+        "pres_1pl": "nimamo",
+        "pres_2pl": "nimate",
+        "pres_3pl": [
+          "nimadu",
+          "nimaju"
+        ]
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.25; G15, str. 86; G23, str. 36; GT21, str. 58–59",
+    "standard": {
+      "lemma": "doći",
+      "forms": {
+        "pres_1sg": "dođem",
+        "pres_2sg": "dođeš",
+        "pres_3sg": "dođe",
+        "pres_1pl": "dođemo",
+        "pres_2pl": "dođete",
+        "pres_3pl": "dođu",
+        "past_m": "došao",
+        "past_f": "došla",
+        "past_n": "došlo",
+        "past_mpl": "došli",
+        "past_fpl": "došle",
+        "past_npl": "došla",
+        "imp_2sg": "dođi",
+        "imp_1pl": "dođimo",
+        "imp_2pl": "dođite"
+      }
+    },
+    "dialect": {
+      "lemma": "doć",
+      "forms": {
+        "pres_1sg": "dojden",
+        "pres_2sg": "dojdeš",
+        "pres_3sg": "dojde",
+        "pres_1pl": "dojdemo",
+        "pres_2pl": "dojdete",
+        "pres_3pl": [
+          "dojdu",
+          "dojdedu"
+        ],
+        "past_m": "doša",
+        "past_f": "došla",
+        "past_n": "došlo",
+        "past_mpl": "došli",
+        "past_fpl": "došle",
+        "past_npl": "došla",
+        "imp_2sg": "dojdi",
+        "imp_1pl": "dojdimo",
+        "imp_2pl": "dojdite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 30, 34",
+    "standard": {
+      "lemma": "otići",
+      "forms": {
+        "past_m": "otišao",
+        "past_f": "otišla",
+        "past_n": "otišlo",
+        "past_mpl": "otišli",
+        "past_fpl": "otišle",
+        "past_npl": "otišla"
+      }
+    },
+    "dialect": {
+      "lemma": "otić",
+      "forms": {
+        "past_m": "otiša",
+        "past_f": "otišla",
+        "past_n": "otišlo",
+        "past_mpl": "otišli",
+        "past_fpl": "otišle",
+        "past_npl": "otišla"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.25; GT21, str. 76; G23, str. 36",
+    "standard": {
+      "lemma": "htjeti",
+      "forms": {
+        "past_m": "htio",
+        "past_f": "htjela",
+        "past_n": "htjelo",
+        "past_mpl": "htjeli",
+        "past_fpl": "htjele",
+        "past_npl": "htjela"
+      }
+    },
+    "dialect": {
+      "lemma": "tit",
+      "forms": {
+        "past_m": "tija",
+        "past_f": "tila",
+        "past_n": "tilo",
+        "past_mpl": "tili",
+        "past_fpl": "tile",
+        "past_npl": "tila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.21; GT21, str. 76; G23, str. 35",
+    "standard": {
+      "lemma": "vidjeti",
+      "forms": {
+        "pres_1sg": "vidim",
+        "pres_2sg": "vidiš",
+        "pres_3sg": "vidi",
+        "pres_1pl": "vidimo",
+        "pres_2pl": "vidite",
+        "pres_3pl": "vide",
+        "past_m": "vidio",
+        "past_f": "vidjela",
+        "past_n": "vidjelo",
+        "past_mpl": "vidjeli",
+        "past_fpl": "vidjele",
+        "past_npl": "vidjela",
+        "imp_2sg": "vidi",
+        "imp_1pl": "vidimo",
+        "imp_2pl": "vidite"
+      }
+    },
+    "dialect": {
+      "lemma": "vidit",
+      "forms": {
+        "pres_1sg": "vidin",
+        "pres_2sg": "vidiš",
+        "pres_3sg": "vidi",
+        "pres_1pl": "vidimo",
+        "pres_2pl": "vidite",
+        "pres_3pl": "vidu",
+        "past_m": "vidija",
+        "past_f": "vidila",
+        "past_n": "vidilo",
+        "past_mpl": "vidili",
+        "past_fpl": "vidile",
+        "past_npl": "vidila",
+        "imp_2sg": "vidi",
+        "imp_1pl": "vidimo",
+        "imp_2pl": "vidite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 58, 80; G15, str. 101",
+    "standard": {
+      "lemma": "staviti",
+      "forms": {
+        "pres_1sg": "stavim",
+        "pres_2sg": "staviš",
+        "pres_3sg": "stavi",
+        "pres_1pl": "stavimo",
+        "pres_2pl": "stavite",
+        "pres_3pl": "stave",
+        "past_m": "stavio",
+        "past_f": "stavila",
+        "past_n": "stavilo",
+        "past_mpl": "stavili",
+        "past_fpl": "stavile",
+        "past_npl": "stavila",
+        "imp_2sg": "stavi",
+        "imp_1pl": "stavimo",
+        "imp_2pl": "stavite"
+      }
+    },
+    "dialect": {
+      "lemma": "stavit",
+      "forms": {
+        "pres_1sg": "stavin",
+        "pres_2sg": "staviš",
+        "pres_3sg": "stavi",
+        "pres_1pl": "stavimo",
+        "pres_2pl": "stavite",
+        "past_m": "stavija",
+        "past_f": "stavila",
+        "past_n": "stavilo",
+        "past_mpl": "stavili",
+        "past_fpl": "stavile",
+        "past_npl": "stavila",
+        "imp_2sg": "stavi",
+        "imp_1pl": "stavimo",
+        "imp_2pl": "stavite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 53, 79; G15, str. 99",
+    "standard": {
+      "lemma": "popiti",
+      "forms": {
+        "past_m": "popio",
+        "past_f": "popila",
+        "past_n": "popilo",
+        "past_mpl": "popili",
+        "past_fpl": "popile",
+        "past_npl": "popila",
+        "imp_2sg": "popij",
+        "imp_1pl": "popijmo",
+        "imp_2pl": "popijte"
+      }
+    },
+    "dialect": {
+      "lemma": "popit",
+      "forms": {
+        "past_m": "popija",
+        "past_f": "popila",
+        "past_n": "popilo",
+        "past_mpl": "popili",
+        "past_fpl": "popile",
+        "past_npl": "popila",
+        "imp_2sg": "popij",
+        "imp_1pl": "popijmo",
+        "imp_2pl": "popijte"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, str. 33; G23, str. 30",
+    "standard": {
+      "lemma": "razumjeti",
+      "forms": {
+        "pres_1sg": "razumijem",
+        "pres_2sg": "razumiješ",
+        "pres_3sg": "razumije",
+        "pres_1pl": "razumijemo",
+        "pres_2pl": "razumijete",
+        "pres_3pl": "razumiju",
+        "past_m": "razumio",
+        "past_f": "razumjela",
+        "past_n": "razumjelo",
+        "past_mpl": "razumjeli",
+        "past_fpl": "razumjele",
+        "past_npl": "razumjela"
+      }
+    },
+    "dialect": {
+      "lemma": "razumit",
+      "forms": {
+        "pres_1sg": "razumin",
+        "pres_2sg": "razumiš",
+        "pres_3sg": "razumi",
+        "pres_1pl": "razumimo",
+        "pres_2pl": "razumite",
+        "past_m": "razumija",
+        "past_f": "razumila",
+        "past_n": "razumilo",
+        "past_mpl": "razumili",
+        "past_fpl": "razumile",
+        "past_npl": "razumila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.22; G23, str. 31",
+    "standard": {
+      "lemma": "živjeti",
+      "forms": {
+        "pres_1sg": "živim",
+        "pres_2sg": "živiš",
+        "pres_3sg": "živi",
+        "pres_1pl": "živimo",
+        "pres_2pl": "živite",
+        "pres_3pl": "žive",
+        "past_m": "živio",
+        "past_f": "živjela",
+        "past_n": "živjelo",
+        "past_mpl": "živjeli",
+        "past_fpl": "živjele",
+        "past_npl": "živjela",
+        "imp_2sg": "živi",
+        "imp_1pl": "živimo",
+        "imp_2pl": "živite"
+      }
+    },
+    "dialect": {
+      "lemma": "živit",
+      "forms": {
+        "pres_1sg": "živen",
+        "pres_2sg": "živeš",
+        "pres_3sg": "žive",
+        "pres_1pl": "živemo",
+        "pres_2pl": "živete",
+        "past_m": "živija",
+        "past_f": "živila",
+        "past_n": "živilo",
+        "past_mpl": "živili",
+        "past_fpl": "živile",
+        "past_npl": "živila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.27; G23, str. 35",
+    "standard": {
+      "lemma": "reći",
+      "forms": {
+        "pres_1sg": [
+          "reknem",
+          "rečem"
+        ],
+        "pres_2sg": [
+          "rekneš",
+          "rečeš"
+        ],
+        "pres_3sg": [
+          "rekne",
+          "reče"
+        ],
+        "pres_1pl": [
+          "reknemo",
+          "rečemo"
+        ],
+        "pres_2pl": [
+          "reknete",
+          "rečete"
+        ],
+        "pres_3pl": "reknu",
+        "past_m": "rekao",
+        "past_f": "rekla",
+        "past_n": "reklo",
+        "past_mpl": "rekli",
+        "past_fpl": "rekle",
+        "past_npl": "rekla",
+        "imp_2sg": "reci",
+        "imp_1pl": "recimo",
+        "imp_2pl": "recite"
+      }
+    },
+    "dialect": {
+      "lemma": "reć",
+      "forms": {
+        "pres_1sg": "rečen",
+        "pres_2sg": "rečeš",
+        "pres_3sg": "reče",
+        "pres_1pl": "rečemo",
+        "pres_2pl": "rečete",
+        "past_m": "reka",
+        "past_f": "rekla",
+        "past_n": "reklo",
+        "past_mpl": "rekli",
+        "past_fpl": "rekle",
+        "past_npl": "rekla",
+        "imp_2sg": "reci",
+        "imp_1pl": "recimo",
+        "imp_2pl": "recite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 53; G15, str. 77",
+    "standard": {
+      "lemma": "sjesti",
+      "forms": {
+        "past_m": "sjeo",
+        "imp_2sg": "sjedni",
+        "imp_1pl": "sjednimo",
+        "imp_2pl": "sjednite"
+      }
+    },
+    "dialect": {
+      "lemma": "sest",
+      "forms": {
+        "past_m": "seja",
+        "imp_2sg": "sedi",
+        "imp_1pl": "sedimo",
+        "imp_2pl": "sedite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 53; G23, str. 32",
+    "standard": {
+      "lemma": "sjediti",
+      "forms": {
+        "pres_1sg": "sjedim",
+        "pres_2sg": "sjediš",
+        "pres_3sg": "sjedi",
+        "pres_1pl": "sjedimo",
+        "pres_2pl": "sjedite",
+        "pres_3pl": "sjede",
+        "past_m": "sjedio",
+        "past_f": "sjedila",
+        "past_n": "sjedilo",
+        "past_mpl": "sjedili",
+        "past_fpl": "sjedile",
+        "past_npl": "sjedila"
+      }
+    },
+    "dialect": {
+      "lemma": "sidit",
+      "forms": {
+        "pres_1sg": "sidin",
+        "pres_2sg": "sidiš",
+        "pres_3sg": "sidi",
+        "pres_1pl": "sidimo",
+        "pres_2pl": "sidite",
+        "pres_3pl": "sididu",
+        "past_m": "sidija",
+        "past_f": "sidila",
+        "past_n": "sidilo",
+        "past_mpl": "sidili",
+        "past_fpl": "sidile",
+        "past_npl": "sidila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 73–75, 79; G23, str. 13, 29",
+    "standard": {
+      "lemma": "moći",
+      "forms": {
+        "pres_1sg": "mogu",
+        "pres_2sg": "možeš",
+        "pres_3sg": "može",
+        "pres_1pl": "možemo",
+        "pres_2pl": "možete",
+        "pres_3pl": "mogu",
+        "past_m": "mogao",
+        "past_f": "mogla",
+        "past_n": "moglo",
+        "past_mpl": "mogli",
+        "past_fpl": "mogle",
+        "past_npl": "mogla"
+      }
+    },
+    "dialect": {
+      "lemma": "moć",
+      "forms": {
+        "pres_1sg": [
+          "moren",
+          "mogu"
+        ],
+        "pres_2sg": "moreš",
+        "pres_3sg": "more",
+        "pres_1pl": "moremo",
+        "pres_2pl": "morete",
+        "past_m": "moga",
+        "past_f": "mogla",
+        "past_n": "moglo",
+        "past_mpl": "mogli",
+        "past_fpl": "mogle",
+        "past_npl": "mogla"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.23",
+    "standard": {
+      "lemma": "pokazivati",
+      "forms": {
+        "pres_1sg": "pokazujem"
+      }
+    },
+    "dialect": {
+      "lemma": "pokazivat",
+      "forms": {
+        "pres_1sg": "pokažijen"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 80; G15, str. 100",
+    "reflexive": true,
+    "standard": {
+      "lemma": "uvrijediti se",
+      "forms": {
+        "pres_1sg": "uvrijedim",
+        "pres_2sg": "uvrijediš",
+        "pres_3sg": "uvrijedi",
+        "pres_1pl": "uvrijedimo",
+        "pres_2pl": "uvrijedite",
+        "pres_3pl": "uvrijede",
+        "past_m": "uvrijedio",
+        "past_f": "uvrijedila",
+        "past_n": "uvrijedilo",
+        "past_mpl": "uvrijedili",
+        "past_fpl": "uvrijedile",
+        "past_npl": "uvrijedila",
+        "imp_2sg": "uvrijedi",
+        "imp_1pl": "uvrijedimo",
+        "imp_2pl": "uvrijedite"
+      }
+    },
+    "dialect": {
+      "lemma": "ofendit se",
+      "forms": {
+        "pres_1sg": "ofendin",
+        "pres_2sg": "ofendiš",
+        "pres_3sg": "ofendi",
+        "pres_1pl": "ofendimo",
+        "pres_2pl": "ofendite",
+        "past_m": "ofendija",
+        "past_f": "ofendila",
+        "past_n": "ofendilo",
+        "past_mpl": "ofendili",
+        "past_fpl": "ofendile",
+        "past_npl": "ofendila",
+        "imp_2sg": "ofendi",
+        "imp_1pl": "ofendimo",
+        "imp_2pl": "ofendite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 80",
+    "reflexive": true,
+    "standard": {
+      "lemma": "zbuniti se",
+      "forms": {
+        "past_m": "zbunio",
+        "past_f": "zbunila",
+        "past_n": "zbunilo",
+        "past_mpl": "zbunili",
+        "past_fpl": "zbunile",
+        "past_npl": "zbunila"
+      }
+    },
+    "dialect": {
+      "lemma": "skonšumat se",
+      "forms": {
+        "past_m": "skonšuma",
+        "past_f": "skonšumala",
+        "past_n": "skonšumalo",
+        "past_mpl": "skonšumali",
+        "past_fpl": "skonšumale",
+        "past_npl": "skonšumala"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.20; GT21, str. 73",
+    "reflexive": true,
+    "standard": {
+      "lemma": "maknuti se",
+      "forms": {
+        "past_m": "maknuo",
+        "past_f": "maknula",
+        "past_n": "maknulo",
+        "past_mpl": "maknuli",
+        "past_fpl": "maknule",
+        "past_npl": "maknula",
+        "imp_2sg": "makni",
+        "imp_1pl": "maknimo",
+        "imp_2pl": "maknite"
+      }
+    },
+    "dialect": {
+      "lemma": "maknit se",
+      "forms": {
+        "past_m": "maknija",
+        "past_f": "maknila",
+        "past_n": "maknilo",
+        "past_mpl": "maknili",
+        "past_fpl": "maknile",
+        "past_npl": "maknila",
+        "imp_2sg": "makni",
+        "imp_1pl": "maknimo",
+        "imp_2pl": "maknite"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, §§ 5.10–5.11; GT21, str. 64–69",
+    "standard": {
+      "lemma": "lijep",
+      "forms": {
+        "m_nom_sg": [
+          "lijep",
+          "lijepi"
+        ],
+        "m_gen_sg": [
+          "lijepog",
+          "lijepoga"
+        ],
+        "m_dat_sg": [
+          "lijepom",
+          "lijepomu"
+        ],
+        "m_acc_sg": [
+          "lijep",
+          "lijepi"
+        ],
+        "m_voc_sg": "lijepi",
+        "m_loc_sg": "lijepom",
+        "m_ins_sg": "lijepim",
+        "m_nom_pl": "lijepi",
+        "m_gen_pl": "lijepih",
+        "m_dat_pl": "lijepim",
+        "m_acc_pl": "lijepe",
+        "m_voc_pl": "lijepi",
+        "m_loc_pl": "lijepim",
+        "m_ins_pl": "lijepim",
+        "f_nom_sg": "lijepa",
+        "f_gen_sg": "lijepe",
+        "f_dat_sg": "lijepoj",
+        "f_acc_sg": "lijepu",
+        "f_voc_sg": "lijepa",
+        "f_loc_sg": "lijepoj",
+        "f_ins_sg": "lijepom",
+        "f_nom_pl": "lijepe",
+        "f_gen_pl": "lijepih",
+        "f_dat_pl": "lijepim",
+        "f_acc_pl": "lijepe",
+        "f_voc_pl": "lijepe",
+        "f_loc_pl": "lijepim",
+        "f_ins_pl": "lijepim",
+        "n_nom_sg": "lijepo",
+        "n_gen_sg": [
+          "lijepog",
+          "lijepoga"
+        ],
+        "n_dat_sg": [
+          "lijepom",
+          "lijepomu"
+        ],
+        "n_acc_sg": "lijepo",
+        "n_voc_sg": "lijepo",
+        "n_loc_sg": "lijepom",
+        "n_ins_sg": "lijepim",
+        "n_nom_pl": "lijepa",
+        "n_gen_pl": "lijepih",
+        "n_dat_pl": "lijepim",
+        "n_acc_pl": "lijepa",
+        "n_voc_pl": "lijepa",
+        "n_loc_pl": "lijepim",
+        "n_ins_pl": "lijepim",
+        "cmp_m_nom_sg": "ljepši",
+        "cmp_m_gen_sg": "ljepšeg",
+        "cmp_m_dat_sg": "ljepšem",
+        "cmp_m_acc_sg": "ljepši",
+        "cmp_m_loc_sg": "ljepšem",
+        "cmp_m_ins_sg": "ljepšim",
+        "cmp_m_nom_pl": "ljepši",
+        "cmp_m_gen_pl": "ljepših",
+        "cmp_m_dat_pl": "ljepšim",
+        "cmp_m_acc_pl": "ljepše",
+        "cmp_m_loc_pl": "ljepšim",
+        "cmp_m_ins_pl": "ljepšim",
+        "cmp_f_nom_sg": "ljepša",
+        "cmp_f_gen_sg": "ljepše",
+        "cmp_f_dat_sg": "ljepšoj",
+        "cmp_f_acc_sg": "ljepšu",
+        "cmp_f_loc_sg": "ljepšoj",
+        "cmp_f_ins_sg": "ljepšom",
+        "cmp_f_nom_pl": "ljepše",
+        "cmp_f_gen_pl": "ljepših",
+        "cmp_f_dat_pl": "ljepšim",
+        "cmp_f_acc_pl": "ljepše",
+        "cmp_f_loc_pl": "ljepšim",
+        "cmp_f_ins_pl": "ljepšim",
+        "cmp_n_nom_sg": "ljepše",
+        "cmp_n_gen_sg": "ljepšeg",
+        "cmp_n_dat_sg": "ljepšem",
+        "cmp_n_acc_sg": "ljepše",
+        "cmp_n_loc_sg": "ljepšem",
+        "cmp_n_ins_sg": "ljepšim",
+        "cmp_n_nom_pl": "ljepša",
+        "cmp_n_gen_pl": "ljepših",
+        "cmp_n_dat_pl": "ljepšim",
+        "cmp_n_acc_pl": "ljepša",
+        "cmp_n_loc_pl": "ljepšim",
+        "cmp_n_ins_pl": "ljepšim",
+        "m_acc_sg_live": [
+          "lijepog",
+          "lijepoga"
+        ],
+        "cmp_m_acc_sg_live": "ljepšeg",
+        "sup_m_nom_sg": "najljepši",
+        "sup_m_gen_sg": "najljepšeg",
+        "sup_m_dat_sg": "najljepšem",
+        "sup_m_acc_sg": "najljepši",
+        "sup_m_loc_sg": "najljepšem",
+        "sup_m_ins_sg": "najljepšim",
+        "sup_m_nom_pl": "najljepši",
+        "sup_m_gen_pl": "najljepših",
+        "sup_m_dat_pl": "najljepšim",
+        "sup_m_acc_pl": "najljepše",
+        "sup_m_loc_pl": "najljepšim",
+        "sup_m_ins_pl": "najljepšim",
+        "sup_f_nom_sg": "najljepša",
+        "sup_f_gen_sg": "najljepše",
+        "sup_f_dat_sg": "najljepšoj",
+        "sup_f_acc_sg": "najljepšu",
+        "sup_f_loc_sg": "najljepšoj",
+        "sup_f_ins_sg": "najljepšom",
+        "sup_f_nom_pl": "najljepše",
+        "sup_f_gen_pl": "najljepših",
+        "sup_f_dat_pl": "najljepšim",
+        "sup_f_acc_pl": "najljepše",
+        "sup_f_loc_pl": "najljepšim",
+        "sup_f_ins_pl": "najljepšim",
+        "sup_n_nom_sg": "najljepše",
+        "sup_n_gen_sg": "najljepšeg",
+        "sup_n_dat_sg": "najljepšem",
+        "sup_n_acc_sg": "najljepše",
+        "sup_n_loc_sg": "najljepšem",
+        "sup_n_ins_sg": "najljepšim",
+        "sup_n_nom_pl": "najljepša",
+        "sup_n_gen_pl": "najljepših",
+        "sup_n_dat_pl": "najljepšim",
+        "sup_n_acc_pl": "najljepša",
+        "sup_n_loc_pl": "najljepšim",
+        "sup_n_ins_pl": "najljepšim",
+        "sup_m_acc_sg_live": "najljepšeg"
+      }
+    },
+    "dialect": {
+      "lemma": "lip",
+      "forms": {
+        "m_nom_sg": [
+          "lip",
+          "lipi"
+        ],
+        "m_gen_sg": [
+          "lipoga",
+          "lipega"
+        ],
+        "m_dat_sg": "lipomen",
+        "m_acc_sg": [
+          "lip",
+          "lipi"
+        ],
+        "m_voc_sg": "lipi",
+        "m_loc_sg": [
+          "lipomen",
+          "lipen"
+        ],
+        "m_ins_sg": "lipin",
+        "m_nom_pl": "lipi",
+        "m_gen_pl": "lipih",
+        "m_dat_pl": "lipin",
+        "m_acc_pl": "lipe",
+        "m_voc_pl": "lipi",
+        "m_loc_pl": "lipin",
+        "m_ins_pl": "lipin",
+        "f_nom_sg": "lipa",
+        "f_gen_sg": "lipe",
+        "f_dat_sg": [
+          "lipon",
+          "lipoj"
+        ],
+        "f_acc_sg": "lipu",
+        "f_voc_sg": "lipa",
+        "f_loc_sg": [
+          "lipon",
+          "lipoj"
+        ],
+        "f_ins_sg": "lipon",
+        "f_nom_pl": "lipe",
+        "f_gen_pl": "lipih",
+        "f_dat_pl": "lipin",
+        "f_acc_pl": "lipe",
+        "f_voc_pl": "lipe",
+        "f_loc_pl": "lipin",
+        "f_ins_pl": "lipin",
+        "n_nom_sg": "lipo",
+        "n_gen_sg": [
+          "lipoga",
+          "lipega"
+        ],
+        "n_dat_sg": "lipomen",
+        "n_acc_sg": "lipo",
+        "n_voc_sg": "lipo",
+        "n_loc_sg": [
+          "lipomen",
+          "lipen"
+        ],
+        "n_ins_sg": "lipin",
+        "n_nom_pl": "lipa",
+        "n_gen_pl": "lipih",
+        "n_dat_pl": "lipin",
+        "n_acc_pl": "lipa",
+        "n_voc_pl": "lipa",
+        "n_loc_pl": "lipin",
+        "n_ins_pl": "lipin",
+        "cmp_m_nom_sg": "lipji",
+        "cmp_m_gen_sg": "lipjega",
+        "cmp_m_dat_sg": "lipjemen",
+        "cmp_m_acc_sg": "lipji",
+        "cmp_m_loc_sg": "lipjemen",
+        "cmp_m_ins_sg": "lipjin",
+        "cmp_m_nom_pl": "lipji",
+        "cmp_m_gen_pl": "lipjih",
+        "cmp_m_dat_pl": "lipjin",
+        "cmp_m_acc_pl": "lipje",
+        "cmp_m_loc_pl": "lipjin",
+        "cmp_m_ins_pl": "lipjin",
+        "cmp_f_nom_sg": "lipja",
+        "cmp_f_gen_sg": "lipje",
+        "cmp_f_dat_sg": "lipjon",
+        "cmp_f_acc_sg": "lipju",
+        "cmp_f_loc_sg": "lipjon",
+        "cmp_f_ins_sg": "lipjon",
+        "cmp_f_nom_pl": "lipje",
+        "cmp_f_gen_pl": "lipjih",
+        "cmp_f_dat_pl": "lipjin",
+        "cmp_f_acc_pl": "lipje",
+        "cmp_f_loc_pl": "lipjin",
+        "cmp_f_ins_pl": "lipjin",
+        "cmp_n_nom_sg": "lipje",
+        "cmp_n_gen_sg": "lipjega",
+        "cmp_n_dat_sg": "lipjemen",
+        "cmp_n_acc_sg": "lipje",
+        "cmp_n_loc_sg": "lipjemen",
+        "cmp_n_ins_sg": "lipjin",
+        "cmp_n_nom_pl": "lipja",
+        "cmp_n_gen_pl": "lipjih",
+        "cmp_n_dat_pl": "lipjin",
+        "cmp_n_acc_pl": "lipja",
+        "cmp_n_loc_pl": "lipjin",
+        "cmp_n_ins_pl": "lipjin",
+        "m_acc_sg_live": [
+          "lipoga",
+          "lipega"
+        ],
+        "cmp_m_acc_sg_live": "lipjega",
+        "sup_m_nom_sg": "najlipji",
+        "sup_m_gen_sg": "najlipjega",
+        "sup_m_dat_sg": "najlipjemen",
+        "sup_m_acc_sg": "najlipji",
+        "sup_m_loc_sg": "najlipjemen",
+        "sup_m_ins_sg": "najlipjin",
+        "sup_m_nom_pl": "najlipji",
+        "sup_m_gen_pl": "najlipjih",
+        "sup_m_dat_pl": "najlipjin",
+        "sup_m_acc_pl": "najlipje",
+        "sup_m_loc_pl": "najlipjin",
+        "sup_m_ins_pl": "najlipjin",
+        "sup_f_nom_sg": "najlipja",
+        "sup_f_gen_sg": "najlipje",
+        "sup_f_dat_sg": "najlipjon",
+        "sup_f_acc_sg": "najlipju",
+        "sup_f_loc_sg": "najlipjon",
+        "sup_f_ins_sg": "najlipjon",
+        "sup_f_nom_pl": "najlipje",
+        "sup_f_gen_pl": "najlipjih",
+        "sup_f_dat_pl": "najlipjin",
+        "sup_f_acc_pl": "najlipje",
+        "sup_f_loc_pl": "najlipjin",
+        "sup_f_ins_pl": "najlipjin",
+        "sup_n_nom_sg": "najlipje",
+        "sup_n_gen_sg": "najlipjega",
+        "sup_n_dat_sg": "najlipjemen",
+        "sup_n_acc_sg": "najlipje",
+        "sup_n_loc_sg": "najlipjemen",
+        "sup_n_ins_sg": "najlipjin",
+        "sup_n_nom_pl": "najlipja",
+        "sup_n_gen_pl": "najlipjih",
+        "sup_n_dat_pl": "najlipjin",
+        "sup_n_acc_pl": "najlipja",
+        "sup_n_loc_pl": "najlipjin",
+        "sup_n_ins_pl": "najlipjin",
+        "sup_m_acc_sg_live": "najlipjega"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; GT21, str. 54, 59",
+    "standard": {
+      "lemma": "cijeli",
+      "forms": {
+        "m_nom_sg": "cijeli",
+        "m_gen_sg": [
+          "cijelog",
+          "cijeloga"
+        ],
+        "m_dat_sg": [
+          "cijelom",
+          "cijelomu"
+        ],
+        "m_acc_sg": "cijeli",
+        "m_voc_sg": "cijeli",
+        "m_loc_sg": "cijelom",
+        "m_ins_sg": "cijelim",
+        "m_nom_pl": "cijeli",
+        "m_gen_pl": "cijelih",
+        "m_dat_pl": "cijelim",
+        "m_acc_pl": "cijele",
+        "m_voc_pl": "cijeli",
+        "m_loc_pl": "cijelim",
+        "m_ins_pl": "cijelim",
+        "f_nom_sg": "cijela",
+        "f_gen_sg": "cijele",
+        "f_dat_sg": "cijeloj",
+        "f_acc_sg": "cijelu",
+        "f_voc_sg": "cijela",
+        "f_loc_sg": "cijeloj",
+        "f_ins_sg": "cijelom",
+        "f_nom_pl": "cijele",
+        "f_gen_pl": "cijelih",
+        "f_dat_pl": "cijelim",
+        "f_acc_pl": "cijele",
+        "f_voc_pl": "cijele",
+        "f_loc_pl": "cijelim",
+        "f_ins_pl": "cijelim",
+        "n_nom_sg": "cijelo",
+        "n_gen_sg": [
+          "cijelog",
+          "cijeloga"
+        ],
+        "n_dat_sg": [
+          "cijelom",
+          "cijelomu"
+        ],
+        "n_acc_sg": "cijelo",
+        "n_voc_sg": "cijelo",
+        "n_loc_sg": "cijelom",
+        "n_ins_sg": "cijelim",
+        "n_nom_pl": "cijela",
+        "n_gen_pl": "cijelih",
+        "n_dat_pl": "cijelim",
+        "n_acc_pl": "cijela",
+        "n_voc_pl": "cijela",
+        "n_loc_pl": "cijelim",
+        "n_ins_pl": "cijelim",
+        "m_acc_sg_live": [
+          "cijelog",
+          "cijeloga"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "cili",
+      "forms": {
+        "m_nom_sg": "cili",
+        "m_gen_sg": "ciloga",
+        "m_dat_sg": "cilomen",
+        "m_acc_sg": "cili",
+        "m_voc_sg": "cili",
+        "m_loc_sg": [
+          "cilon",
+          "cilomen"
+        ],
+        "m_ins_sg": "cilin",
+        "m_nom_pl": "cili",
+        "m_gen_pl": "cilih",
+        "m_dat_pl": "cilin",
+        "m_acc_pl": "cile",
+        "m_voc_pl": "cili",
+        "m_loc_pl": "cilin",
+        "m_ins_pl": "cilin",
+        "f_nom_sg": "cila",
+        "f_gen_sg": "cile",
+        "f_dat_sg": "cilon",
+        "f_acc_sg": "cilu",
+        "f_voc_sg": "cila",
+        "f_loc_sg": "cilon",
+        "f_ins_sg": "cilon",
+        "f_nom_pl": "cile",
+        "f_gen_pl": "cilih",
+        "f_dat_pl": "cilin",
+        "f_acc_pl": "cile",
+        "f_voc_pl": "cile",
+        "f_loc_pl": "cilin",
+        "f_ins_pl": "cilin",
+        "n_nom_sg": "cilo",
+        "n_gen_sg": "ciloga",
+        "n_dat_sg": "cilomen",
+        "n_acc_sg": "cilo",
+        "n_voc_sg": "cilo",
+        "n_loc_sg": [
+          "cilon",
+          "cilomen"
+        ],
+        "n_ins_sg": "cilin",
+        "n_nom_pl": "cila",
+        "n_gen_pl": "cilih",
+        "n_dat_pl": "cilin",
+        "n_acc_pl": "cila",
+        "n_voc_pl": "cila",
+        "n_loc_pl": "cilin",
+        "n_ins_pl": "cilin",
+        "m_acc_sg_live": "ciloga"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, §§ 5.10–5.11; G15, str. 79, 96",
+    "standard": {
+      "lemma": "topao",
+      "forms": {
+        "m_nom_sg": [
+          "topao",
+          "topli"
+        ],
+        "m_gen_sg": "toplog",
+        "m_dat_sg": "toplom",
+        "m_acc_sg": [
+          "topao",
+          "topli"
+        ],
+        "m_loc_sg": "toplom",
+        "m_ins_sg": "toplim",
+        "m_nom_pl": "topli",
+        "m_gen_pl": "toplih",
+        "m_dat_pl": "toplim",
+        "m_acc_pl": "tople",
+        "m_loc_pl": "toplim",
+        "m_ins_pl": "toplim",
+        "f_nom_sg": "topla",
+        "f_gen_sg": "tople",
+        "f_dat_sg": "toploj",
+        "f_acc_sg": "toplu",
+        "f_loc_sg": "toploj",
+        "f_ins_sg": "toplom",
+        "f_nom_pl": "tople",
+        "f_gen_pl": "toplih",
+        "f_dat_pl": "toplim",
+        "f_acc_pl": "tople",
+        "f_loc_pl": "toplim",
+        "f_ins_pl": "toplim",
+        "n_nom_sg": "toplo",
+        "n_gen_sg": "toplog",
+        "n_dat_sg": "toplom",
+        "n_acc_sg": "toplo",
+        "n_loc_sg": "toplom",
+        "n_ins_sg": "toplim",
+        "n_nom_pl": "topla",
+        "n_gen_pl": "toplih",
+        "n_dat_pl": "toplim",
+        "n_acc_pl": "topla",
+        "n_loc_pl": "toplim",
+        "n_ins_pl": "toplim",
+        "m_acc_sg_live": "toplog",
+        "cmp_m_nom_sg": "topliji"
+      }
+    },
+    "dialect": {
+      "lemma": "tepal",
+      "forms": {
+        "m_nom_sg": [
+          "tepal",
+          "tepli"
+        ],
+        "m_gen_sg": "teploga",
+        "m_dat_sg": "teplemen",
+        "m_acc_sg": [
+          "tepal",
+          "tepli"
+        ],
+        "m_loc_sg": "teplen",
+        "m_ins_sg": "teplin",
+        "m_nom_pl": "tepli",
+        "m_gen_pl": "teplih",
+        "m_dat_pl": "teplin",
+        "m_acc_pl": "teple",
+        "m_loc_pl": "teplin",
+        "m_ins_pl": "teplin",
+        "f_nom_sg": "tepla",
+        "f_gen_sg": "teple",
+        "f_dat_sg": "teplon",
+        "f_acc_sg": "teplu",
+        "f_loc_sg": "teplon",
+        "f_ins_sg": "teplon",
+        "f_nom_pl": "teple",
+        "f_gen_pl": "teplih",
+        "f_dat_pl": "teplin",
+        "f_acc_pl": "teple",
+        "f_loc_pl": "teplin",
+        "f_ins_pl": "teplin",
+        "n_nom_sg": "teplo",
+        "n_gen_sg": "teploga",
+        "n_dat_sg": "teplemen",
+        "n_acc_sg": "teplo",
+        "n_loc_sg": "teplen",
+        "n_ins_sg": "teplin",
+        "n_nom_pl": "tepla",
+        "n_gen_pl": "teplih",
+        "n_dat_pl": "teplin",
+        "n_acc_pl": "tepla",
+        "n_loc_pl": "teplin",
+        "n_ins_pl": "teplin",
+        "m_acc_sg_live": "teploga",
+        "cmp_m_nom_sg": "tepliji"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 75–76; G23, str. 31",
+    "standard": {
+      "lemma": "biti",
+      "forms": {
+        "past_m": "bio",
+        "past_f": "bila",
+        "past_n": "bilo",
+        "past_mpl": "bili",
+        "past_fpl": "bile",
+        "past_npl": "bila"
+      }
+    },
+    "dialect": {
+      "lemma": "bit",
+      "forms": {
+        "past_m": "bija",
+        "past_f": "bila",
+        "past_n": "bilo",
+        "past_mpl": "bili",
+        "past_fpl": "bile",
+        "past_npl": "bila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 76, 78; T00, str. 99",
+    "standard": {
+      "lemma": "znati",
+      "forms": {
+        "pres_1sg": "znam",
+        "pres_2sg": "znaš",
+        "pres_3sg": "zna",
+        "pres_1pl": "znamo",
+        "pres_2pl": "znate",
+        "pres_3pl": "znaju",
+        "past_f": "znala",
+        "past_n": "znalo",
+        "past_mpl": "znali",
+        "past_fpl": "znale",
+        "past_npl": "znala",
+        "imp_2sg": "znaj",
+        "imp_1pl": "znajmo",
+        "imp_2pl": "znajte"
+      }
+    },
+    "dialect": {
+      "lemma": "znat",
+      "forms": {
+        "pres_1sg": "znan",
+        "pres_2sg": "znaš",
+        "pres_3sg": "zna",
+        "pres_1pl": "znamo",
+        "pres_2pl": "znate",
+        "pres_3pl": "znaju",
+        "past_f": "znala",
+        "past_n": "znalo",
+        "past_mpl": "znali",
+        "past_fpl": "znale",
+        "past_npl": "znala",
+        "imp_2sg": "znaj",
+        "imp_1pl": "znajmo",
+        "imp_2pl": "znajte"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.11",
+    "standard": {
+      "lemma": "debeo",
+      "forms": {
+        "cmp_m_nom_sg": "deblji"
+      }
+    },
+    "dialect": {
+      "lemma": "debel",
+      "forms": {
+        "cmp_m_nom_sg": "debji"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.11",
+    "standard": {
+      "lemma": "skup",
+      "forms": {
+        "cmp_m_nom_sg": "skuplji"
+      }
+    },
+    "dialect": {
+      "lemma": "skup",
+      "forms": {
+        "cmp_m_nom_sg": "skupji"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.11",
+    "standard": {
+      "lemma": "težak",
+      "forms": {
+        "cmp_m_nom_sg": "teži"
+      }
+    },
+    "dialect": {
+      "lemma": "težak",
+      "forms": {
+        "cmp_m_nom_sg": "težji"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, § 5.17",
+    "standard": {
+      "lemma": "čiji",
+      "forms": {
+        "m_nom_sg": "čiji",
+        "f_nom_sg": "čija",
+        "n_nom_sg": "čije",
+        "f_acc_sg": "čiju",
+        "m_gen_sg": "čijeg"
+      }
+    },
+    "dialect": {
+      "lemma": "čigov",
+      "forms": {
+        "m_nom_sg": "čigov",
+        "f_nom_sg": "čigova",
+        "n_nom_sg": "čigovo",
+        "f_acc_sg": "čigovu",
+        "m_gen_sg": "čigovoga"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 81; redovita sklonidba",
+    "standard": {
+      "lemma": "govor",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "govora",
+        "dat_sg": "govoru",
+        "loc_sg": "govoru",
+        "acc_sg": "govor",
+        "ins_sg": "govorom"
+      }
+    },
+    "dialect": {
+      "lemma": "govor",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "govora",
+        "dat_sg": "govoru",
+        "loc_sg": "govoru",
+        "acc_sg": "govor",
+        "ins_sg": "govoron"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 17, 24; T00, str. 113–116",
+    "standard": {
+      "lemma": "stolac",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "stolca",
+        "dat_sg": "stolcu",
+        "acc_sg": "stolac",
+        "loc_sg": "stolcu",
+        "ins_sg": "stolcem",
+        "nom_pl": "stolci",
+        "gen_pl": "stolaca",
+        "dat_pl": "stolcima",
+        "acc_pl": "stolce",
+        "loc_pl": "stolcima",
+        "ins_pl": "stolcima"
+      }
+    },
+    "dialect": {
+      "lemma": "katriga",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 5.5; GT21, str. 79; G23, str. 37",
+    "standard": {
+      "lemma": "magarac",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "magarca",
+        "dat_sg": "magarcu",
+        "acc_sg": "magarca",
+        "loc_sg": "magarcu",
+        "ins_sg": "magarcem",
+        "nom_pl": "magarci",
+        "gen_pl": "magaraca",
+        "dat_pl": "magarcima",
+        "acc_pl": "magarce",
+        "loc_pl": "magarcima",
+        "ins_pl": "magarcima",
+        "voc_sg": "magarče"
+      }
+    },
+    "dialect": {
+      "lemma": "tovar",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "tovara",
+        "dat_sg": "tovaru",
+        "acc_sg": "tovara",
+        "loc_sg": "tovaru",
+        "ins_sg": "tovaron",
+        "nom_pl": "tovari",
+        "gen_pl": "tovari",
+        "dat_pl": "tovarima",
+        "acc_pl": "tovare",
+        "loc_pl": "tovarima",
+        "ins_pl": "tovarima",
+        "voc_sg": "tovare"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 18; GJ21, §§ 5.2, 5.6",
+    "standard": {
+      "lemma": "boca",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "botilja",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 54",
+    "standard": {
+      "lemma": "lijek",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "lijeka",
+        "dat_sg": "lijeku",
+        "acc_sg": "lijek",
+        "loc_sg": "lijeku",
+        "ins_sg": "lijekom",
+        "nom_pl": "lijekovi",
+        "dat_pl": "lijekovima",
+        "acc_pl": "lijekove",
+        "loc_pl": "lijekovima",
+        "ins_pl": "lijekovima"
+      }
+    },
+    "dialect": {
+      "lemma": "lik",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "lika",
+        "dat_sg": "liku",
+        "acc_sg": "lik",
+        "loc_sg": "liku",
+        "ins_sg": "likon",
+        "nom_pl": "likovi",
+        "dat_pl": "likovima",
+        "acc_pl": "likove",
+        "loc_pl": "likovima",
+        "ins_pl": "likovima"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10",
+    "standard": {
+      "lemma": "star",
+      "stem": "star",
+      "pattern": "standard"
+    },
+    "dialect": {
+      "lemma": "star",
+      "stem": "star",
+      "pattern": "split"
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; GT21, str. 79",
+    "standard": {
+      "lemma": "nov",
+      "stem": "nov",
+      "pattern": "standard"
+    },
+    "dialect": {
+      "lemma": "nov",
+      "stem": "nov",
+      "pattern": "split"
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; GT21, str. 80",
+    "standard": {
+      "lemma": "velik",
+      "stem": "velik",
+      "pattern": "standard"
+    },
+    "dialect": {
+      "lemma": "velik",
+      "stem": "velik",
+      "pattern": "split"
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10",
+    "standard": {
+      "lemma": "mali",
+      "stem": "mal",
+      "pattern": "standard"
+    },
+    "dialect": {
+      "lemma": "mali",
+      "stem": "mal",
+      "pattern": "split"
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; G15, str. 95–96",
+    "standard": {
+      "lemma": "dobar",
+      "stem": "dobr",
+      "pattern": "standard"
+    },
+    "dialect": {
+      "lemma": "dobar",
+      "stem": "dobr",
+      "pattern": "split"
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GT21, str. 57; G23, str. 15",
+    "standard": {
+      "lemma": "hladan",
+      "stem": "hladn",
+      "pattern": "standard"
+    },
+    "dialect": {
+      "lemma": "ladan",
+      "stem": "ladn",
+      "pattern": "split"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 80; GJ21, str. 39",
+    "standard": {
+      "lemma": "kupiti",
+      "forms": {
+        "pres_1sg": "kupim",
+        "pres_2sg": "kupiš",
+        "pres_3sg": "kupi",
+        "pres_1pl": "kupimo",
+        "pres_2pl": "kupite",
+        "pres_3pl": "kupe",
+        "past_m": "kupio",
+        "past_f": "kupila",
+        "past_n": "kupilo",
+        "past_mpl": "kupili",
+        "past_fpl": "kupile",
+        "past_npl": "kupila",
+        "imp_2sg": "kupi",
+        "imp_1pl": "kupimo",
+        "imp_2pl": "kupite"
+      }
+    },
+    "dialect": {
+      "lemma": "kupit",
+      "forms": {
+        "pres_1sg": "kupin",
+        "pres_2sg": "kupiš",
+        "pres_3sg": "kupi",
+        "pres_1pl": "kupimo",
+        "pres_2pl": "kupite",
+        "past_m": "kupija",
+        "past_f": "kupila",
+        "past_n": "kupilo",
+        "past_mpl": "kupili",
+        "past_fpl": "kupile",
+        "past_npl": "kupila",
+        "imp_2sg": "kupi",
+        "imp_1pl": "kupimo",
+        "imp_2pl": "kupite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 77; G23, str. 36",
+    "standard": {
+      "lemma": "kupovati",
+      "forms": {
+        "pres_1sg": "kupujem",
+        "pres_2sg": "kupuješ",
+        "pres_3sg": "kupuje",
+        "pres_1pl": "kupujemo",
+        "pres_2pl": "kupujete",
+        "pres_3pl": "kupuju",
+        "past_m": "kupovao",
+        "past_f": "kupovala",
+        "past_n": "kupovalo",
+        "past_mpl": "kupovali",
+        "past_fpl": "kupovale",
+        "past_npl": "kupovala"
+      }
+    },
+    "dialect": {
+      "lemma": "kupovat",
+      "forms": {
+        "pres_1sg": "kupujen",
+        "pres_2sg": "kupuješ",
+        "pres_3sg": "kupuje",
+        "pres_1pl": "kupujemo",
+        "pres_2pl": "kupujete",
+        "past_m": "kupova",
+        "past_f": "kupovala",
+        "past_n": "kupovalo",
+        "past_mpl": "kupovali",
+        "past_fpl": "kupovale",
+        "past_npl": "kupovala"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, str. 33; G23, str. 26",
+    "standard": {
+      "lemma": "donijeti",
+      "forms": {
+        "pres_1sg": "donesem",
+        "pres_2sg": "doneseš",
+        "pres_3sg": "donese",
+        "pres_1pl": "donesemo",
+        "pres_2pl": "donesete",
+        "pres_3pl": "donesu",
+        "past_m": "donio",
+        "past_f": "donijela",
+        "past_n": "donijelo",
+        "past_mpl": "donijeli",
+        "past_fpl": "donijele",
+        "past_npl": "donijela",
+        "imp_2sg": "donesi",
+        "imp_1pl": "donesimo",
+        "imp_2pl": "donesite"
+      }
+    },
+    "dialect": {
+      "lemma": "donit",
+      "forms": {
+        "pres_1sg": "donesen",
+        "pres_2sg": "doneseš",
+        "pres_3sg": "donese",
+        "pres_1pl": "donesemo",
+        "pres_2pl": "donesete",
+        "past_m": "donija",
+        "past_f": "donila",
+        "past_n": "donilo",
+        "past_mpl": "donili",
+        "past_fpl": "donile",
+        "past_npl": "donila",
+        "imp_2sg": "donesi",
+        "imp_1pl": "donesimo",
+        "imp_2pl": "donesite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.21; GT21, str. 53",
+    "standard": {
+      "lemma": "bježati",
+      "forms": {
+        "pres_1sg": "bježim",
+        "pres_2sg": "bježiš",
+        "pres_3sg": "bježi",
+        "pres_1pl": "bježimo",
+        "pres_2pl": "bježite",
+        "pres_3pl": "bježe",
+        "past_m": "bježao",
+        "past_f": "bježala",
+        "past_n": "bježalo",
+        "past_mpl": "bježali",
+        "past_fpl": "bježale",
+        "past_npl": "bježala",
+        "imp_2sg": "bježi",
+        "imp_1pl": "bježimo",
+        "imp_2pl": "bježite"
+      }
+    },
+    "dialect": {
+      "lemma": "bižat",
+      "forms": {
+        "pres_1sg": "bižin",
+        "pres_2sg": "bižiš",
+        "pres_3sg": "biži",
+        "pres_1pl": "bižimo",
+        "pres_2pl": "bižite",
+        "pres_3pl": "bižidu",
+        "past_m": "biža",
+        "past_f": "bižala",
+        "past_n": "bižalo",
+        "past_mpl": "bižali",
+        "past_fpl": "bižale",
+        "past_npl": "bižala",
+        "imp_2sg": "biži",
+        "imp_1pl": "bižimo",
+        "imp_2pl": "bižite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, §§ 5.21, 5.24; G14, str. 62",
+    "standard": {
+      "lemma": "nositi",
+      "forms": {
+        "pres_1sg": "nosim",
+        "pres_2sg": "nosiš",
+        "pres_3sg": "nosi",
+        "pres_1pl": "nosimo",
+        "pres_2pl": "nosite",
+        "pres_3pl": "nose",
+        "past_m": "nosio",
+        "past_f": "nosila",
+        "past_n": "nosilo",
+        "past_mpl": "nosili",
+        "past_fpl": "nosile",
+        "past_npl": "nosila",
+        "imp_2sg": "nosi",
+        "imp_1pl": "nosimo",
+        "imp_2pl": "nosite"
+      }
+    },
+    "dialect": {
+      "lemma": "nosit",
+      "forms": {
+        "pres_1sg": "nosin",
+        "pres_2sg": "nosiš",
+        "pres_3sg": "nosi",
+        "pres_1pl": "nosimo",
+        "pres_2pl": "nosite",
+        "pres_3pl": "nosu",
+        "past_m": "nosija",
+        "past_f": "nosila",
+        "past_n": "nosilo",
+        "past_mpl": "nosili",
+        "past_fpl": "nosile",
+        "past_npl": "nosila",
+        "imp_2sg": "nosi",
+        "imp_1pl": "nosimo",
+        "imp_2pl": "nosite"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "D08; G23, str. 18, 30, 36",
+    "standard": {
+      "lemma": "otvoriti",
+      "present": {
+        "pattern": "i",
+        "stem": "otvor"
+      },
+      "participle": {
+        "stem": "otvori",
+        "masculine": "otvorio"
+      },
+      "imperative": "otvori"
+    },
+    "dialect": {
+      "lemma": "otvorit",
+      "present": {
+        "pattern": "in",
+        "stem": "otvor"
+      },
+      "participle": {
+        "stem": "otvori",
+        "masculine": "otvorija"
+      },
+      "imperative": "otvori"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 62, 80; G23, str. 34",
+    "standard": {
+      "lemma": "oprati",
+      "present": {
+        "pattern": "e",
+        "stem": "oper"
+      },
+      "participle": {
+        "stem": "opra",
+        "masculine": "oprao"
+      },
+      "imperative": "operi"
+    },
+    "dialect": {
+      "lemma": "oprat",
+      "present": {
+        "pattern": "en",
+        "stem": "oper"
+      },
+      "participle": {
+        "stem": "opra",
+        "masculine": "opra"
+      },
+      "imperative": "operi"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 58, 60, 67, 75; G15, str. 83, 97",
+    "standard": {
+      "lemma": "gledati",
+      "present": {
+        "pattern": "a",
+        "stem": "gled"
+      },
+      "participle": {
+        "stem": "gleda",
+        "masculine": "gledao"
+      },
+      "imperative": "gledaj"
+    },
+    "dialect": {
+      "lemma": "gledat",
+      "present": {
+        "pattern": "an",
+        "stem": "gled"
+      },
+      "participle": {
+        "stem": "gleda",
+        "masculine": "gleda"
+      },
+      "imperative": "gledaj",
+      "forms": {
+        "pres_3pl": "gledadu"
+      }
+    }
+  }
+]

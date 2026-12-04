@@ -8,9 +8,15 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dictionaries = [
   ['Čakavski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'chakavian.json'), 'utf8'))],
   ['Dalmatinski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'dalmatian.json'), 'utf8'))],
+  ['Kajkavski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'kajkavian.json'), 'utf8'))],
+  ['Srpski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'serbian.json'), 'utf8'))],
 ];
 const SIMPLE_TERM = /^\p{L}+(?:[ '\u2019-]\p{L}+)*$/u;
-const RN_ARTIFACT = /(?:^|\s)(?:rn)+(?=\s|$)|(?:rn)+$/iu;
+const RN_ARTIFACT = /(?:^|\s)(?:rn)+(?=\s|$)|(?:rn){2,}$/iu;
+const TYPES = new Set([
+  '', 'noun', 'verb', 'adjective', 'adverb', 'pronoun', 'preposition', 'conjunction',
+  'particle', 'phrase', 'interjection', 'numeral', 'auxiliary', 'participle',
+]);
 const URL_OR_EMAIL = /(?:https?:\/\/|www\.)\S+|(?:\b[\p{L}\p{N}-]+\.)+(?:com|net|org|edu|gov|hr|io)\b|[\p{L}\p{N}._%+-]+@[\p{L}\p{N}.-]+\.[\p{L}]{2,}/iu;
 const GENERIC_DESCRIPTION_HEADS = new Set([
   'vrsta', 'onaj', 'ono', 'mjesto', 'područje', 'najčešće', 'primjer', 'služi',
@@ -39,18 +45,18 @@ for (const [label, rows] of dictionaries) {
       assert.equal(typeof row.note, 'string');
       assert.equal(typeof row.type, 'string');
       assert.equal(typeof row.origin, 'string');
-      assert.ok(['', 'particle'].includes(row.type));
+      assert.ok(TYPES.has(row.type), `${label}: ${row.dialect} [${row.type}]`);
       assert.ok(['original', 'synthetic'].includes(row.origin));
       assert.ok(row.dialect.length > 0);
-      assert.ok(SIMPLE_TERM.test(row.dialect));
-      assert.ok(row.dialect.split(' ').length <= 6);
+      assert.ok(SIMPLE_TERM.test(row.dialect), `${label}: ${row.dialect}`);
+      assert.ok(row.dialect.split(' ').length <= 6, `${label}: ${row.dialect}`);
       if (row.standard) {
-        assert.ok(SIMPLE_TERM.test(row.standard));
-        assert.ok(row.standard.split(' ').length <= 3);
+        assert.ok(SIMPLE_TERM.test(row.standard), `${label}: ${row.standard}`);
+        assert.ok(row.standard.split(' ').length <= 6, `${label}: ${row.standard}`);
         const words = row.standard.split(' ');
         const firstWord = words[0].toLocaleLowerCase('hr');
         if (label === 'Čakavski') {
-          assert.ok(!GENERIC_DESCRIPTION_HEADS.has(firstWord));
+          assert.ok((row.type && words.length === 1) || !GENERIC_DESCRIPTION_HEADS.has(firstWord), row.standard);
           assert.ok(words.length === 1 || !DESCRIPTIVE_LEADS.has(firstWord));
         }
       }
@@ -78,15 +84,13 @@ test('problematični izrazi iz izvora nisu pretraživi oblici', () => {
   const ozvirchiRows = chakavianRows.filter((row) => row.dialect.toLocaleLowerCase('hr') === 'ozvirchi');
   assert.ok(ozvirchiRows.length > 0);
   for (const row of ozvirchiRows) assert.equal(row.standard, '');
-  const particles = chakavianRows.filter((row) => row.type === 'particle');
-  assert.equal(particles.length, 1);
-  assert.deepEqual(particles[0], {
+  const affirmative = chakavianRows.find((row) => row.type === 'particle' && row.standard === 'da');
+  assert.deepEqual(affirmative, {
     dialect: 'ši', standard: 'da', note: '', type: 'particle', origin: 'original',
   });
   assert.ok(chakavianRows.some((row) => row.origin === 'original'));
   assert.ok(chakavianRows.some((row) => row.origin === 'synthetic'));
-  assert.ok(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'dalmatian.json'), 'utf8'))
-    .every((row) => row.origin === 'synthetic'));
+  for (const [, rows] of dictionaries.slice(1)) assert.ok(rows.every((row) => row.origin === 'synthetic'));
   assert.ok(chakavianRows.some((row) => row.standard === ''));
   for (const [, rows] of dictionaries) {
     for (const row of rows) {

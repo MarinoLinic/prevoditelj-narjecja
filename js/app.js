@@ -1,29 +1,23 @@
 import { createTranslator } from './translator.js';
-import { transliterate, toLatin, getAlphabetEntries, getAlphabetDirection } from './alphabets.js';
+import { ALPHABET_LABELS, transliterate, toLatin, getAlphabetEntries, getAlphabetDirection } from './alphabets.js';
+import { PROFILES } from './profiles.js';
 import { parseUrlState, serializeUrlState } from './url-state.js';
 
 const $ = (id) => document.getElementById(id);
-const LANGUAGE_LABELS = {
-  standard: 'Standardni hrvatski',
-  chakavian: 'Čakavski (Kvarner)',
-  dalmatian: 'Dalmatinska ikavica (beta)',
-};
-const ALPHABET_LABELS = {
-  latin: 'Latinica',
-  glagolitic: 'Glagoljica',
-  cyrillic: 'Ćirilica',
-  arebica: 'Arebica',
-  hebrew: 'Hebrejsko pismo',
-  georgian: 'Gruzijsko pismo',
-  hieroglyphs: 'Hijeroglifi',
-  'linear-b': 'Linear B',
-};
 const ALPHABET_NOTES = {
-  arebica: 'Bosanska arebica prilagođena hrvatskoj latinici.',
-  hebrew: 'Projektno preslikavanje znakova, ne povijesni pravopis.',
-  georgian: 'Projektno preslikavanje znakova, ne povijesni pravopis.',
-  hieroglyphs: 'Projektno preslikavanje znakova, ne povijesni pravopis.',
-  'linear-b': 'Projektno preslikavanje znakova, ne povijesni pravopis.',
+  glagolitic: 'Preslovljavanje suvremenog teksta glagoljicom.',
+  arebica: 'Transliteracija po uzoru na bosansku arebicu.',
+};
+const SCRIPT_TAGS = { latin: 'Latn', cyrillic: 'Cyrl', glagolitic: 'Glag', arebica: 'Arab' };
+const SCRIPT_FONTS = {
+  glagolitic: 'Noto Sans Glagolitic',
+  arebica: 'Noto Naskh Arabic',
+};
+const TYPE_LABELS = {
+  noun: 'imenica', verb: 'glagol', adjective: 'pridjev', adverb: 'prilog',
+  pronoun: 'zamjenica', preposition: 'prijedlog', conjunction: 'veznik',
+  particle: 'čestica', phrase: 'izraz', interjection: 'usklik', numeral: 'broj',
+  auxiliary: 'pomoćni glagol', participle: 'glagolski pridjev',
 };
 
 const els = {
@@ -41,9 +35,10 @@ const els = {
   changedCount: $('changed-count'),
   statusSuffix: $('status-suffix'),
   highlightToggle: $('highlight-toggle'),
-  sampleMenu: $('sample-menu'),
-  sampleTrigger: $('sample-trigger'),
-  sampleOptions: $('sample-options'),
+  alternativeBtn: $('alternative-btn'),
+  retryBtn: $('retry-btn'),
+  sampleSelect: $('sample-select'),
+  fontWarning: $('font-warning'),
   themeToggle: $('theme-toggle'),
   dialog: $('info-dialog'),
   dialogTitle: $('dialog-title'),
@@ -58,41 +53,79 @@ const els = {
 let translator = null;
 let samples = [];
 let highlightEnabled = false;
+let alternativeOffset = 0;
+let translationKey = '';
 let dialogOpener = null;
 let copyTimer = null;
 let dialogTimer = null;
-let sampleMenuTimer = null;
 let modalRows = [];
 let modalKind = 'language';
-let modalAlphabet = 'latin';
+const fontLoads = new Map();
+const infoButtons = [...document.querySelectorAll('.info-button')];
 
-function updateInfoButtons() {
-  document.querySelectorAll('.info-button').forEach((button) => {
-    const control = $(button.dataset.control);
-    const kind = button.dataset.infoKind;
-    const label = kind === 'language'
-      ? LANGUAGE_LABELS[control.value]
-      : ALPHABET_LABELS[control.value];
-    button.setAttribute('aria-label', kind === 'language' ? `Otvori rječnik: ${label}` : `Otvori pregled pisma: ${label}`);
-  });
-}
-
-function updateTextDirections() {
-  for (const [field, alphabet] of [[els.sourceText, els.sourceAlpha.value], [els.targetText, els.targetAlpha.value]]) {
-    const direction = getAlphabetDirection(alphabet);
-    field.dir = direction;
-    field.style.direction = direction;
-    field.style.textAlign = direction === 'rtl' ? 'right' : 'left';
+function populateSelects() {
+  for (const select of [els.sourceLang, els.targetLang]) {
+    const selected = select.value;
+    select.replaceChildren(...Object.entries(PROFILES).map(([id, profile]) => new Option(profile.label, id)));
+    select.value = selected;
+  }
+  for (const select of [els.sourceAlpha, els.targetAlpha]) {
+    select.replaceChildren(...Object.entries(ALPHABET_LABELS).map(([id, label]) => new Option(label, id)));
   }
 }
 
+function updateInfoButtons() {
+  for (const button of infoButtons) {
+    const control = $(button.dataset.control);
+    const kind = button.dataset.infoKind;
+    const label = kind === 'language'
+      ? PROFILES[control.value].label
+      : ALPHABET_LABELS[control.value];
+    button.setAttribute('aria-label', kind === 'language' ? `Otvori rječnik: ${label}` : `Otvori pregled pisma: ${label}`);
+  }
+}
+
+function updateTextScripts() {
+  for (const [field, language, alphabet] of [
+    [els.sourceText, els.sourceLang.value, els.sourceAlpha.value],
+    [els.targetText, els.targetLang.value, els.targetAlpha.value],
+  ]) {
+    field.dir = getAlphabetDirection(alphabet);
+    field.lang = `${PROFILES[language].lang}-${SCRIPT_TAGS[alphabet]}`;
+    field.dataset.alphabet = alphabet;
+  }
+}
+
+function loadScriptFont(alphabet) {
+  if (!fontLoads.has(alphabet)) {
+    const sample = getAlphabetEntries(alphabet).map(({ target }) => target).join(' ');
+    fontLoads.set(alphabet, document.fonts.load(`18px "${SCRIPT_FONTS[alphabet]}"`, sample)
+      .then((fonts) => fonts.length > 0).catch(() => false));
+  }
+  return fontLoads.get(alphabet);
+}
+
+async function updateFontWarning() {
+  if (!document.fonts) return;
+  const selected = [els.sourceAlpha.value, els.targetAlpha.value];
+  const scripts = [...new Set(selected)].filter((alphabet) => SCRIPT_FONTS[alphabet]);
+  const loaded = await Promise.all(scripts.map(loadScriptFont));
+  if (selected[0] !== els.sourceAlpha.value || selected[1] !== els.targetAlpha.value) return;
+  const unavailable = scripts.filter((_, index) => !loaded[index]);
+  els.fontWarning.textContent = unavailable.length
+    ? `Pismo se možda neće ispravno prikazati: ${unavailable.map((id) => ALPHABET_LABELS[id]).join(', ')}.`
+    : '';
+  els.fontWarning.hidden = unavailable.length === 0;
+}
+
 function updateChangedStatus(count) {
-  const singular = count === 1;
+  const singular = count % 10 === 1 && count % 100 !== 11;
+  els.changedCount.hidden = false;
+  els.statusSuffix.hidden = false;
   els.statusPrefix.textContent = singular ? 'Promijenjena' : 'Promijenjeno';
   els.changedCount.textContent = String(count);
   els.statusSuffix.textContent = singular ? 'riječ' : 'riječi';
   els.highlightToggle.hidden = count === 0;
-  els.highlightToggle.textContent = highlightEnabled ? 'Sakrij' : 'Prikaži';
   els.highlightToggle.setAttribute('aria-pressed', String(highlightEnabled));
 }
 
@@ -112,14 +145,21 @@ function renderResult(segments) {
 }
 
 function runTranslation() {
-  updateTextDirections();
+  updateTextScripts();
+  updateInfoButtons();
+  updateFontWarning();
+  const length = [...els.sourceText.value].length;
+  els.charCount.textContent = length % 10 === 1 && length % 100 !== 11 ? `${length} znak` : `${length} znakova`;
   if (!translator) return;
   const input = toLatin(els.sourceText.value, els.sourceAlpha.value);
-  const result = translator.inspect(input, els.sourceLang.value, els.targetLang.value);
+  const key = JSON.stringify([input, els.sourceLang.value, els.targetLang.value]);
+  if (key !== translationKey) alternativeOffset = 0;
+  translationKey = key;
+  const result = translator.inspect(input, els.sourceLang.value, els.targetLang.value, { alternativeOffset });
   renderResult(result.segments);
-  els.charCount.textContent = `${[...els.sourceText.value].length} znakova`;
   updateChangedStatus(result.changed);
-  updateInfoButtons();
+  els.alternativeBtn.hidden = !result.hasAlternatives;
+  els.copyBtn.disabled = !result.text;
 }
 
 function swap() {
@@ -130,7 +170,7 @@ function swap() {
   els.targetLang.value = sourceLang;
   els.targetAlpha.value = sourceAlpha;
   els.sourceText.value = els.targetText.textContent;
-  updateInfoButtons();
+  els.sampleSelect.value = '';
   updateHistory('pushState');
   runTranslation();
 }
@@ -150,7 +190,6 @@ function currentUrlState() {
     to: els.targetLang.value,
     fromAlphabet: els.sourceAlpha.value,
     toAlphabet: els.targetAlpha.value,
-    theme: document.documentElement.dataset.theme,
   };
 }
 
@@ -172,10 +211,6 @@ function applyUrlState(state) {
   els.targetLang.value = state.to;
   els.sourceAlpha.value = state.fromAlphabet;
   els.targetAlpha.value = state.toAlphabet;
-  updateTextDirections();
-  applyTheme(state.theme);
-  persistTheme(state.theme);
-  updateInfoButtons();
 }
 
 function resolveTheme(search) {
@@ -210,64 +245,27 @@ function persistHighlightPreference() {
   }
 }
 
-function stateFromLocation() {
-  const state = parseUrlState(window.location.search);
-  state.theme = resolveTheme(window.location.search);
-  return state;
-}
-
 function initializeUrlState() {
-  const state = stateFromLocation();
+  const state = parseUrlState(window.location.search);
+  const theme = resolveTheme(window.location.search);
+  applyTheme(theme);
+  persistTheme(theme);
   applyUrlState(state);
   updateHistory('replaceState', state);
 }
 
 function restoreUrlState() {
-  const state = stateFromLocation();
+  const state = parseUrlState(window.location.search);
   applyUrlState(state);
   updateHistory('replaceState', state);
   runTranslation();
 }
 
 function populateSamples() {
-  els.sampleOptions.replaceChildren();
   for (const [index, sample] of samples.entries()) {
-    const option = document.createElement('button');
-    option.type = 'button';
-    option.className = 'sample-option';
-    option.setAttribute('role', 'option');
-    option.setAttribute('aria-selected', 'false');
-    option.dataset.sampleIndex = String(index);
-    option.textContent = sample.title;
-    option.addEventListener('click', () => insertSample(index));
-    els.sampleOptions.append(option);
+    els.sampleSelect.add(new Option(sample.title, String(index)));
   }
-}
-
-function openSampleMenu() {
-  clearTimeout(sampleMenuTimer);
-  els.sampleOptions.hidden = false;
-  els.sampleOptions.classList.remove('is-closing');
-  requestAnimationFrame(() => els.sampleMenu.classList.add('is-open'));
-  els.sampleTrigger.setAttribute('aria-expanded', 'true');
-}
-
-function closeSampleMenu(restoreFocus = false) {
-  if (els.sampleOptions.hidden || els.sampleOptions.classList.contains('is-closing')) return;
-  els.sampleMenu.classList.remove('is-open');
-  els.sampleOptions.classList.add('is-closing');
-  els.sampleTrigger.setAttribute('aria-expanded', 'false');
-  clearTimeout(sampleMenuTimer);
-  sampleMenuTimer = setTimeout(() => {
-    els.sampleOptions.hidden = true;
-    els.sampleOptions.classList.remove('is-closing');
-    if (restoreFocus) els.sampleTrigger.focus();
-  }, 150);
-}
-
-function toggleSampleMenu() {
-  if (els.sampleOptions.hidden || els.sampleOptions.classList.contains('is-closing')) openSampleMenu();
-  else closeSampleMenu();
+  els.sampleSelect.disabled = samples.length === 0;
 }
 
 function insertSample(index) {
@@ -278,52 +276,44 @@ function insertSample(index) {
   els.sourceText.value = transliterate(sample.text, 'latin', els.sourceAlpha.value);
   if (sourceLanguageChanged) updateHistory('pushState');
   runTranslation();
-  closeSampleMenu(true);
 }
 
 function appendLanguageRows(rows) {
-  els.dialogList.replaceChildren();
+  const fragment = document.createDocumentFragment();
+  const isAlphabet = modalKind === 'alphabet';
   for (const row of rows) {
     const element = document.createElement('div');
-    element.className = modalKind === 'alphabet' ? 'alphabet-row' : 'lexicon-row';
-    if (modalKind === 'language' && row.profile) {
-      const source = document.createElement('span');
-      source.className = 'lexicon-source';
-      source.textContent = row.source;
-      const target = document.createElement('span');
-      target.textContent = row.target;
+    element.className = isAlphabet ? 'alphabet-row' : 'lexicon-row';
+    const first = document.createElement('span');
+    const second = document.createElement('span');
+    first.textContent = isAlphabet || row.profile ? row.source : row.target;
+    second.textContent = isAlphabet || row.profile ? row.target : row.source;
+    second.className = isAlphabet ? 'alphabet-target' : 'lexicon-source';
+    element.append(first, second);
+    if (row.profile) {
       const badge = document.createElement('span');
       badge.className = 'profile-badge';
-      badge.textContent = row.profile;
-      element.append(source, target, badge);
-    } else if (modalKind === 'alphabet') {
-      const source = document.createElement('span');
-      source.textContent = row.source;
-      const target = document.createElement('span');
-      target.className = 'alphabet-target';
-      target.dir = getAlphabetDirection(modalAlphabet);
-      target.style.direction = target.dir;
-      target.style.textAlign = target.dir === 'rtl' ? 'right' : 'left';
-      target.textContent = row.target;
-      element.append(source, target);
-    } else {
-      const dialect = document.createElement('span');
-      dialect.textContent = row.target;
-      const standard = document.createElement('span');
-      standard.className = 'lexicon-source';
-      standard.textContent = row.source;
-      element.append(dialect, standard);
+      badge.textContent = PROFILES[row.profile]?.label ?? row.profile;
+      element.append(badge);
     }
-    els.dialogList.append(element);
+    const details = [TYPE_LABELS[row.type], row.note !== row.source ? row.note : ''].filter(Boolean).join(' · ');
+    if (details) {
+      const description = document.createElement('small');
+      description.className = 'lexicon-detail';
+      description.textContent = details;
+      element.append(description);
+    }
+    fragment.append(element);
   }
+  els.dialogList.replaceChildren(fragment);
+  els.dialogList.scrollTop = 0;
   els.dialogEmpty.hidden = rows.length > 0;
+  els.dialogList.hidden = rows.length === 0;
 }
 
 function renderModalRows(query = '') {
   const needle = query.normalize('NFC').toLocaleLowerCase('hr').trim();
-  const filtered = modalRows.filter((row) => `${row.source} ${row.target} ${row.profile ?? ''}`
-    .normalize('NFC').toLocaleLowerCase('hr').includes(needle));
-  appendLanguageRows(filtered);
+  appendLanguageRows(needle ? modalRows.filter(({ search }) => search.includes(needle)) : modalRows);
 }
 
 function openInfo(button) {
@@ -333,22 +323,28 @@ function openInfo(button) {
   els.dialogList.classList.toggle('alphabet-list', modalKind === 'alphabet');
   els.dialogSearch.hidden = modalKind !== 'language';
   els.dialogSearchLabel.hidden = modalKind !== 'language';
-  els.dialogNote.hidden = true;
-  els.dialogList.dir = 'ltr';
+  let rows;
+  let note;
+  delete els.dialogList.dataset.alphabet;
   if (modalKind === 'language') {
     const language = $(button.dataset.control).value;
-    els.dialogTitle.textContent = LANGUAGE_LABELS[language];
-    modalRows = translator.getLexicon(language);
+    els.dialogTitle.textContent = PROFILES[language].label;
+    note = PROFILES[language].note;
+    rows = translator.getLexicon(language);
   } else {
-    modalAlphabet = $(button.dataset.control).value;
-    els.dialogTitle.textContent = ALPHABET_LABELS[modalAlphabet];
-    modalRows = getAlphabetEntries(modalAlphabet);
-    const direction = getAlphabetDirection(modalAlphabet);
-    els.dialogList.dir = direction;
-    els.dialogList.style.textAlign = direction === 'rtl' ? 'right' : 'left';
-    els.dialogNote.textContent = ALPHABET_NOTES[modalAlphabet] ?? '';
-    els.dialogNote.hidden = !els.dialogNote.textContent;
+    const alphabet = $(button.dataset.control).value;
+    els.dialogTitle.textContent = ALPHABET_LABELS[alphabet];
+    els.dialogList.dataset.alphabet = alphabet;
+    note = ALPHABET_NOTES[alphabet];
+    rows = getAlphabetEntries(alphabet);
   }
+  els.dialogNote.textContent = note ?? '';
+  els.dialogNote.hidden = !note;
+  modalRows = rows.map((row) => ({
+    ...row,
+    search: [row.source, row.target, row.note, TYPE_LABELS[row.type], PROFILES[row.profile]?.label ?? row.profile]
+      .filter(Boolean).join(' ').normalize('NFC').toLocaleLowerCase('hr'),
+  }));
   els.dialogSearch.value = '';
   renderModalRows();
   els.dialog.showModal();
@@ -368,9 +364,9 @@ function closeDialog() {
   }, 130);
 }
 
-function confirmCopy() {
+function showCopyStatus(copied) {
   clearTimeout(copyTimer);
-  els.copyBtn.textContent = 'Kopirano.';
+  els.copyBtn.textContent = copied ? 'Kopirano' : 'Kopiranje nije uspjelo';
   copyTimer = setTimeout(() => {
     els.copyBtn.textContent = 'Kopiraj';
   }, 1200);
@@ -380,6 +376,7 @@ async function copyResult() {
   const text = els.targetText.textContent;
   try {
     await navigator.clipboard.writeText(text);
+    showCopyStatus(true);
   } catch {
     const temporary = document.createElement('textarea');
     temporary.value = text;
@@ -388,13 +385,21 @@ async function copyResult() {
     temporary.style.opacity = '0';
     document.body.append(temporary);
     temporary.select();
-    document.execCommand('copy');
-    temporary.remove();
+    try {
+      showCopyStatus(document.execCommand('copy'));
+    } catch {
+      showCopyStatus(false);
+    } finally {
+      temporary.remove();
+      els.copyBtn.focus();
+    }
   }
-  confirmCopy();
 }
 
-els.sourceText.addEventListener('input', () => runTranslation());
+els.sourceText.addEventListener('input', () => {
+  els.sampleSelect.value = '';
+  runTranslation();
+});
 for (const select of [els.sourceLang, els.sourceAlpha, els.targetLang, els.targetAlpha]) {
   select.addEventListener('change', () => {
     updateHistory('pushState');
@@ -404,6 +409,7 @@ for (const select of [els.sourceLang, els.sourceAlpha, els.targetLang, els.targe
 els.swapBtn.addEventListener('click', swap);
 els.clearBtn.addEventListener('click', () => {
   els.sourceText.value = '';
+  els.sampleSelect.value = '';
   runTranslation();
   els.sourceText.focus();
 });
@@ -413,24 +419,22 @@ els.highlightToggle.addEventListener('click', () => {
   persistHighlightPreference();
   runTranslation();
 });
-els.sampleTrigger.addEventListener('click', toggleSampleMenu);
-document.addEventListener('click', (event) => {
-  if (!els.sampleMenu.contains(event.target)) closeSampleMenu();
+els.alternativeBtn.addEventListener('click', () => {
+  alternativeOffset += 1;
+  runTranslation();
 });
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && !els.sampleOptions.hidden) {
-    event.preventDefault();
-    closeSampleMenu(true);
-  }
+els.sampleSelect.addEventListener('change', () => {
+  if (els.sampleSelect.value !== '') insertSample(Number(els.sampleSelect.value));
 });
 els.themeToggle.addEventListener('click', () => {
   const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  updateHistory('pushState', { ...currentUrlState(), theme: next });
   applyTheme(next);
   persistTheme(next);
-  runTranslation();
 });
-document.querySelectorAll('.info-button').forEach((button) => button.addEventListener('click', () => openInfo(button)));
+for (const button of infoButtons) {
+  button.disabled = true;
+  button.addEventListener('click', () => openInfo(button));
+}
 els.dialogClose.addEventListener('click', closeDialog);
 els.dialog.addEventListener('cancel', (event) => {
   event.preventDefault();
@@ -453,29 +457,56 @@ els.dialog.addEventListener('close', () => {
   dialogOpener = null;
 });
 
+async function loadData(name) {
+  const response = await fetch(`data/${name}.json`);
+  if (!response.ok) throw new Error(`data/${name}.json (${response.status})`);
+  const rows = await response.json();
+  if (!Array.isArray(rows)) throw new Error(`data/${name}.json`);
+  return rows;
+}
+
+async function initializeDictionaries() {
+  els.statusPrefix.textContent = 'Učitavanje rječnika…';
+  els.retryBtn.hidden = true;
+  try {
+    const [chakavian, dalmatian, splitGrammar, kajkavian, kajkavianGrammar, serbian, serbianGrammar] = await Promise.all([
+      loadData('chakavian'),
+      loadData('dalmatian'),
+      loadData('dalmatian-grammar'),
+      loadData('kajkavian'),
+      loadData('kajkavian-grammar'),
+      loadData('serbian'),
+      loadData('serbian-grammar'),
+    ]);
+    translator = createTranslator({
+      chakavian,
+      dalmatian,
+      grammar: { dalmatian: splitGrammar },
+      profiles: {
+        kajkavian: { label: PROFILES.kajkavian.label, entries: kajkavian, grammar: kajkavianGrammar },
+        serbian: { label: PROFILES.serbian.label, entries: serbian, grammar: serbianGrammar },
+      },
+    });
+    for (const button of infoButtons) button.disabled = false;
+    els.swapBtn.disabled = false;
+    runTranslation();
+  } catch (error) {
+    console.error('Učitavanje rječnika nije uspjelo.', error);
+    els.statusPrefix.textContent = 'Rječnici se nisu učitali.';
+    els.retryBtn.hidden = false;
+  }
+}
+
+populateSelects();
 initializeHighlightPreference();
 initializeUrlState();
 window.addEventListener('popstate', restoreUrlState);
-Promise.all([
-  fetch('data/chakavian.json').then((response) => {
-    if (!response.ok) throw new Error('Čakavski podaci nisu dostupni.');
-    return response.json();
-  }),
-  fetch('data/dalmatian.json').then((response) => {
-    if (!response.ok) throw new Error('Dalmatinski podaci nisu dostupni.');
-    return response.json();
-  }),
-  fetch('data/samples.json').then((response) => {
-    if (!response.ok) throw new Error('Primjeri nisu dostupni.');
-    return response.json();
-  }),
-]).then(([chakavian, dalmatian, loadedSamples]) => {
-  translator = createTranslator({ chakavian, dalmatian });
-  samples = loadedSamples;
+els.retryBtn.addEventListener('click', initializeDictionaries);
+runTranslation();
+initializeDictionaries();
+loadData('samples').then((loaded) => {
+  samples = loaded;
   populateSamples();
-  runTranslation();
 }).catch(() => {
-  els.statusPrefix.textContent = 'Podaci se nisu mogli učitati.';
-  els.changedCount.hidden = true;
-  els.statusSuffix.hidden = true;
+  els.sampleSelect.options[0].textContent = 'Primjeri nisu dostupni';
 });

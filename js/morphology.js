@@ -1,0 +1,460 @@
+// Slots align corresponding forms across two profiles. Patterns are opt-in:
+// similarity between two headword endings does not establish a paradigm.
+const NOUN_PATTERNS = {
+  a: {
+    stem: 1, gender: 'f',
+    endings: ['a', 'e', 'i', 'u', 'o', 'i', 'om', 'e', 'a', 'ama', 'e', 'e', 'ama', 'ama'],
+  },
+  kvarnerA: {
+    stem: 1, gender: 'f',
+    endings: ['a', 'e', 'i', 'u', 'a', 'i', 'on', 'e', '', 'an', 'e', 'e', 'ah', 'ami'],
+  },
+  splitA: {
+    stem: 1, gender: 'f',
+    endings: ['a', 'e', 'i', 'u', 'o', 'i', 'on', 'e', '', 'an', 'e', 'e', 'an', 'an'],
+  },
+  consonant: {
+    stem: 0, gender: 'm',
+    endings: ['', 'a', 'u', '', 'e', 'u', 'om', 'i', 'a', 'ima', 'e', 'i', 'ima', 'ima'],
+  },
+  kvarnerConsonant: {
+    stem: 0, gender: 'm',
+    endings: ['', 'a', 'u', '', '', 'i', 'on', 'i', '', 'on', 'e', 'i', 'ih', 'i'],
+  },
+};
+
+const CASES = ['nom', 'gen', 'dat', 'acc', 'voc', 'loc', 'ins'];
+const NOMINAL_SLOTS = ['sg', 'pl'].flatMap((number) => CASES.map((grammaticalCase) => grammaticalCase + '_' + number));
+
+const ADJECTIVE_ENDINGS = {
+  // Hard-stem definite adjective. A separate nominative preserves short
+  // predicate forms alongside the definite form.
+  standard: {
+    m: ['i', 'og', 'om', 'i', 'i', 'om', 'im', 'i', 'ih', 'im', 'e', 'i', 'im', 'im'],
+    f: ['a', 'e', 'oj', 'u', 'a', 'oj', 'om', 'e', 'ih', 'im', 'e', 'e', 'im', 'im'],
+    n: ['o', 'og', 'om', 'o', 'o', 'om', 'im', 'a', 'ih', 'im', 'a', 'a', 'im', 'im'],
+  },
+  kvarner: {
+    m: ['i', 'oga', 'omu', 'i', 'i', 'on', 'in', 'i', 'ih', 'in', 'e', 'i', 'ih', 'imi'],
+    f: ['a', 'e', 'oj', 'u', 'a', 'oj', 'on', 'e', 'ih', 'in', 'e', 'e', 'ih', 'imi'],
+    n: ['o', 'oga', 'omu', 'o', 'o', 'on', 'in', 'a', 'ih', 'in', 'a', 'a', 'ih', 'imi'],
+  },
+  split: {
+    m: ['i', 'oga', 'omen', 'i', 'i', 'on', 'in', 'i', 'ih', 'in', 'e', 'i', 'in', 'in'],
+    f: ['a', 'e', 'on', 'u', 'a', 'on', 'on', 'e', 'ih', 'in', 'e', 'e', 'in', 'in'],
+    n: ['o', 'oga', 'omen', 'o', 'o', 'on', 'in', 'a', 'ih', 'in', 'a', 'a', 'in', 'in'],
+  },
+};
+
+const PRESENT_SLOTS = ['pres_1sg', 'pres_2sg', 'pres_3sg', 'pres_1pl', 'pres_2pl', 'pres_3pl'];
+const PARTICIPLE_SLOTS = ['past_m', 'past_f', 'past_n', 'past_mpl', 'past_fpl', 'past_npl'];
+const IMPERATIVE_SLOTS = ['imp_2sg', 'imp_1pl', 'imp_2pl'];
+const PRESENT_ENDINGS = {
+  a: ['am', 'aš', 'a', 'amo', 'ate', 'aju'],
+  an: ['an', 'aš', 'a', 'amo', 'ate', 'aju'],
+  e: ['em', 'eš', 'e', 'emo', 'ete', 'u'],
+  en: ['en', 'eš', 'e', 'emo', 'ete', 'u'],
+  i: ['im', 'iš', 'i', 'imo', 'ite', 'e'],
+  in: ['in', 'iš', 'i', 'imo', 'ite', 'e'],
+};
+
+const GOVERNED_CASES = {
+  bez: ['gen'], brez: ['gen'], prez: ['gen'], blizu: ['gen'], do: ['gen'], ispod: ['gen'], iz: ['gen'],
+  iznad: ['gen'], oko: ['gen'], od: ['gen'], pokraj: ['gen'], kraj: ['gen'], zbog: ['gen'], radi: ['gen'],
+  priko: ['gen'], poza: ['gen'], izvanka: ['gen'], zaraj: ['gen'],
+  k: ['dat'], ka: ['dat'], prema: ['dat'], prama: ['dat'], prima: ['dat'], nasuprot: ['dat'],
+  kroz: ['acc'], niz: ['acc'], uz: ['acc'],
+  pri: ['loc'], o: ['loc'], po: ['loc', 'acc'],
+  u: ['loc', 'acc'], va: ['loc', 'acc'], v: ['loc', 'acc'], na: ['loc', 'acc'],
+  s: ['ins', 'gen'], sa: ['ins', 'gen'], z: ['ins', 'gen'], ze: ['ins', 'gen'],
+  pred: ['ins', 'acc'], pod: ['ins', 'acc'], nad: ['ins', 'acc'], za: ['acc', 'ins', 'gen'],
+  među: ['ins', 'acc'], med: ['ins', 'acc'], oj: ['voc'], ej: ['voc'],
+};
+
+const MOTION = new Set([
+  'idem', 'ideš', 'ide', 'idemo', 'idu', 'išao', 'išla', 'išli', 'došao', 'došla', 'došli',
+  'otišao', 'otišla', 'otišli', 'odlazim', 'odlazi', 'dolazim', 'dolazi', 'krenem',
+  'krenuo', 'krenula', 'stavim', 'stavi', 'stavio', 'stavila', 'stavili', 'stavit',
+  'gren', 'greš', 'gre', 'gremo', 'gredu', 'greju', 'šal', 'šla', 'šli',
+  'priden', 'prideš', 'pride', 'pridu', 'prišal', 'prišla', 'prišli',
+  'iša', 'doša', 'otiša', 'stavil', 'stavija',
+]);
+const OBJECT_VERBS = new Set([
+  'vidim', 'vidiš', 'vidi', 'vidimo', 'vide', 'vidio', 'vidjela', 'videl', 'videla', 'vidija',
+  'gledam', 'gleda', 'gledaju', 'gledao', 'gledala', 'gledan',
+  'vidin', 'nosim', 'nosi', 'nosin', 'nosio', 'nosil', 'čitam', 'čita', 'čitan',
+  'popij', 'popijem', 'popije', 'popio', 'popil', 'popija',
+  'posal', 'pošaljem', 'pošalje', 'poslao', 'poslal', 'poslala', 'poslali',
+  'stavim', 'staviš', 'stavi', 'stavin', 'stavio', 'stavila', 'stavili', 'stavil', 'stavija',
+  'uzmem', 'uzme', 'uzeo', 'uzela', 'uzeli', 'zel', 'zela', 'zeli',
+  'donio', 'donijela', 'donijeli', 'prnesal', 'prnesla', 'prnesli',
+  'otvoriti', 'otvorim', 'otvorin', 'otvori', 'otvore', 'otvorio', 'otvorija', 'otvorila', 'otvorili', 'otvorit',
+  'otprl', 'otprla', 'otprli', 'otpret', 'otpren', 'otpre',
+  'oprao', 'opral', 'opra', 'oprala', 'oprali', 'oprat', 'oprati',
+  'gledali', 'gledadu', 'gledat', 'gledati',
+]);
+const QUANTIFIERS = new Set([
+  'pet', 'šest', 'sedam', 'sedan', 'osam', 'osan', 'devet', 'deset', 'mnogo', 'dosta', 'dovoljno',
+  'čaša', 'čašu', 'žmuj', 'boca', 'bocu', 'vreća', 'vreću', 'vrećica', 'vrećicu',
+]);
+const LOCATION = new Set([
+  'sjedim', 'sjediš', 'sjedi', 'sjedimo', 'sjede', 'sjedio', 'sjedila', 'sjedili',
+  'stojim', 'stojiš', 'stoji', 'stoje', 'stajao', 'stajala', 'ostajem', 'ostaje', 'ostao', 'ostala', 'ostali',
+  'sedin', 'sediš', 'sedi', 'sedimo', 'sede', 'stojin', 'sidin', 'sidi', 'osta',
+]);
+const AUXILIARIES = new Set([
+  'sam', 'san', 'sem', 'si', 'je', 'smo', 'ste', 'su',
+  'nisam', 'nisan', 'nisi', 'nije', 'ni', 'nismo', 'niste', 'nisu',
+  'ću', 'ćeš', 'će', 'ćemo', 'ćete', 'bi', 'bih', 'bismo', 'biste',
+]);
+const OBJECT_CLITICS = new Set(['se', 'ga', 'je', 'ju', 'me', 'te', 'nas', 'vas', 'ih']);
+const FUTURE_CLITICS = new Set(['ću', 'ćeš', 'će', 'ćemo', 'ćete']);
+
+const WORD = /^\p{L}[\p{L}\p{M}]*(?:['’\-]\p{L}[\p{L}\p{M}]*)*$/u;
+
+export function normalizeForm(form) {
+  return form.normalize('NFC').replaceAll('’', "'").replace(/\s+/gu, ' ').trim().toLowerCase();
+}
+
+function endingForms(slots, endings, stem) {
+  return Object.fromEntries(slots.flatMap((slot, index) => {
+    const ending = endings[index];
+    return ending === null || ending === undefined ? [] : [[slot, stem + ending]];
+  }));
+}
+
+function nounForms(spec) {
+  const pattern = NOUN_PATTERNS[spec.pattern];
+  const stem = spec.stem ?? (pattern?.stem ? spec.lemma.slice(0, -pattern.stem) : spec.lemma);
+  const forms = pattern ? endingForms(NOMINAL_SLOTS, pattern.endings, stem) : {};
+  const gender = spec.gender ?? pattern?.gender;
+  if (spec.animate && gender === 'm' && forms.gen_sg) forms.acc_sg = forms.gen_sg;
+  return { forms: { ...forms, nom_sg: spec.lemma, ...spec.forms }, gender };
+}
+
+function adjectiveForms(spec) {
+  const forms = {};
+  const endings = ADJECTIVE_ENDINGS[spec.pattern] ?? {};
+  for (const [prefix, stem] of [['', spec.stem], ['cmp_', spec.comparative], ['sup_', spec.comparative && 'naj' + spec.comparative]]) {
+    if (!stem) continue;
+    for (const [gender, suffixes] of Object.entries(endings)) {
+      const soft = gender !== 'f' && (prefix || spec.soft);
+      const inflections = soft ? suffixes.map((suffix) => suffix.replace(/^o/u, 'e')) : suffixes;
+      Object.assign(forms, endingForms(
+        NOMINAL_SLOTS.map((slot) => prefix + gender + '_' + slot), inflections, stem,
+      ));
+    }
+    if (spec.pattern === 'standard') {
+      for (const gender of ['m', 'n']) {
+        const vowel = prefix || spec.soft ? 'e' : 'o';
+        forms[prefix + gender + '_gen_sg'] = [stem + vowel + 'g', stem + vowel + 'ga'];
+        forms[prefix + gender + '_dat_sg'] = ['m', 'mu', 'me'].map((suffix) => stem + vowel + suffix);
+        forms[prefix + gender + '_loc_sg'] = [stem + vowel + 'm', stem + vowel + 'me'];
+      }
+    }
+    const masculineGenitive = forms[prefix + 'm_gen_sg'];
+    if (masculineGenitive) forms[prefix + 'm_acc_sg_live'] = masculineGenitive;
+  }
+  if (spec.lemma) {
+    forms.m_nom_sg = [...list(forms.m_nom_sg), spec.lemma];
+    forms.m_acc_sg = [...list(forms.m_acc_sg), spec.lemma];
+  }
+  return { forms: { ...forms, ...spec.forms } };
+}
+
+function verbForms(spec, reflexive) {
+  const forms = {};
+  if (spec.present && PRESENT_ENDINGS[spec.present.pattern]) {
+    Object.assign(forms, endingForms(PRESENT_SLOTS, PRESENT_ENDINGS[spec.present.pattern], spec.present.stem));
+  }
+  if (spec.participle) {
+    const { stem, masculine } = spec.participle;
+    Object.assign(forms, endingForms(PARTICIPLE_SLOTS, [null, 'la', 'lo', 'li', 'le', 'la'], stem), { past_m: masculine });
+  }
+  if (spec.imperative) {
+    Object.assign(forms, endingForms(IMPERATIVE_SLOTS, ['', 'mo', 'te'], spec.imperative));
+  }
+  if (spec.lemma) forms.inf = reflexive ? spec.lemma.replace(/ se$/u, '') : spec.lemma;
+  return { forms: { ...forms, ...spec.forms } };
+}
+
+function list(value) {
+  return Array.isArray(value) ? value : value ? [value] : [];
+}
+
+function expand(spec, type, reflexive) {
+  if (type === 'noun') return nounForms(spec);
+  if (type === 'verb') return verbForms(spec, reflexive);
+  if (type === 'adjective' || type === 'pronoun' && spec.pattern) return adjectiveForms(spec);
+  return { forms: spec.forms ?? {} };
+}
+
+export function buildMorphology(paradigms, entries, from, to) {
+  const index = new Map();
+  for (const { type, reflexive, auxiliary, standard, dialect } of paradigms) {
+    const sides = { standard, dialect };
+    const source = expand(sides[from], type, reflexive);
+    const target = expand(sides[to], type, reflexive);
+    for (const [slot, forms] of Object.entries(source.forms)) {
+      const targets = list(target.forms[slot]);
+      if (!targets.length) continue;
+      for (const form of list(forms)) {
+        const word = normalizeForm(form);
+        if (!WORD.test(word)) continue;
+        const candidate = {
+          type, slot, targets, reflexive, auxiliary,
+          context: sides[from].context?.[word],
+          modalVerb: sides[from].modalVerb,
+          sourceGender: source.gender,
+          targetGender: target.gender,
+          sourceAnimate: Boolean(sides[from].animate),
+          targetAnimate: Boolean(sides[to].animate),
+          targetForms: target.forms,
+        };
+        if (!index.has(word)) index.set(word, []);
+        index.get(word).push(candidate);
+      }
+    }
+  }
+  for (const entry of entries) {
+    if (entry.type !== 'participle' || !entry[from]) continue;
+    const word = normalizeForm(entry[from]);
+    if (!index.has(word)) index.set(word, []);
+    index.get(word).push({ type: 'verb', slot: 'past_attested', targets: [] });
+  }
+  return index;
+}
+
+function adjacentWord(parts, index, step) {
+  const separator = parts[index + step];
+  const word = parts[index + step * 2];
+  return separator?.type === 'sep' && /^[^\S\r\n]+$/u.test(separator.text) && word?.type === 'word'
+    ? word.key : undefined;
+}
+
+function subjectNounCandidates(parts, index, candidates) {
+  if (!AUXILIARIES.has(adjacentWord(parts, index, 1))) return candidates;
+  const sameGender = candidates.filter((candidate) =>
+    candidate.type === 'noun' && candidate.sourceGender && candidate.sourceGender === candidate.targetGender);
+  return sameGender.length ? sameGender : candidates;
+}
+
+function candidatesAt(parts, index, morphology) {
+  return morphology.get(parts[index]?.key) ?? [];
+}
+
+function isModifier(candidate) {
+  return /^(?:(?:cmp|sup)_)?[mfn]_/u.test(candidate.slot);
+}
+
+function caseOf(candidate) {
+  return candidate.slot.match(/(?:^|_)(nom|gen|dat|acc|voc|loc|ins)_/u)?.[1];
+}
+
+function governingCases(parts, index, morphology) {
+  let start = index;
+  for (let distance = 0; distance < 3; distance += 1) {
+    const previous = adjacentWord(parts, start, -1);
+    if (!previous) break;
+    const cases = Object.hasOwn(GOVERNED_CASES, previous) ? GOVERNED_CASES[previous] : null;
+    if (cases) {
+      if (!cases.includes('loc') || !cases.includes('acc')) return cases;
+      for (let cursor = start - 2; cursor >= Math.max(0, start - 10); cursor -= 2) {
+        const verb = adjacentWord(parts, cursor, -1);
+        if (!verb) break;
+        if (MOTION.has(verb)) return ['acc'];
+        if (LOCATION.has(verb)) return ['loc'];
+      }
+      return cases;
+    }
+    if (OBJECT_VERBS.has(previous)) return ['acc'];
+    if (QUANTIFIERS.has(previous)) return ['gen'];
+    if (previous === 'i' || previous === 'ili') {
+      for (let cursor = start - 2; cursor >= Math.max(0, start - 12); cursor -= 2) {
+        const word = adjacentWord(parts, cursor, -1);
+        if (!word || AUXILIARIES.has(word) || candidatesAt(parts, cursor - 2, morphology).some(({ type }) => type === 'verb')) break;
+        if (Object.hasOwn(GOVERNED_CASES, word)) return GOVERNED_CASES[word];
+      }
+    }
+    if (AUXILIARIES.has(previous) || OBJECT_CLITICS.has(previous)) {
+      for (let cursor = start - 2; cursor >= Math.max(0, start - 4); cursor -= 2) {
+        const verb = adjacentWord(parts, cursor, -1);
+        if (OBJECT_VERBS.has(verb)) return ['acc'];
+        if (!AUXILIARIES.has(verb) && !OBJECT_CLITICS.has(verb)) break;
+      }
+    }
+    if (!candidatesAt(parts, start - 2, morphology).some(isModifier)) break;
+    start -= 2;
+  }
+  return null;
+}
+
+function nounAgreement(parts, index, morphology) {
+  for (let cursor = index; cursor <= index + 4; cursor += 2) {
+    if (!adjacentWord(parts, cursor, 1)) break;
+    const next = candidatesAt(parts, cursor + 2, morphology);
+    const nouns = subjectNounCandidates(parts, cursor + 2, next)
+      .filter((candidate) => candidate.type === 'noun' && candidate.sourceGender && candidate.targetGender);
+    if (nouns.length) {
+      const cases = governingCases(parts, cursor + 2, morphology);
+      const viable = cases ? nouns.filter((noun) => cases.includes(caseOf(noun))) : nouns;
+      return viable.length ? viable : nouns;
+    }
+    if (!next.some(isModifier)) break;
+  }
+  return [];
+}
+
+function compatibleModifier(candidate, noun) {
+  const parts = candidate.slot.match(/^(cmp_|sup_)?([mfn])_([a-z]+_(?:sg|pl))(_live)?$/u);
+  if (!parts) return false;
+  const [, , gender, slot, live] = parts;
+  return noun.sourceGender === gender
+    && noun.slot === slot
+    && (slot !== 'acc_sg' || gender !== 'm' || Boolean(live) === noun.sourceAnimate);
+}
+
+function agree(candidates, nouns, source) {
+  const options = [];
+  for (const candidate of candidates) {
+    const degree = candidate.slot.match(/^(?:cmp|sup)_/u)?.[0] ?? '';
+    for (const noun of nouns) {
+      if (!compatibleModifier(candidate, noun)) continue;
+      const { slot, targetGender, targetAnimate } = noun;
+      const suffix = slot === 'acc_sg' && targetGender === 'm' && targetAnimate ? '_live' : '';
+      options.push(...list(candidate.targetForms[degree + targetGender + '_' + slot + suffix]));
+    }
+  }
+  const unchanged = options.findIndex((form) => normalizeForm(form) === source);
+  if (unchanged > 0) options.unshift(...options.splice(unchanged, 1));
+  return options;
+}
+
+function nearReflexiveClitic(parts, index) {
+  return [-1, 1].some((step) => {
+    const word = adjacentWord(parts, index, step);
+    return word === 'se' || AUXILIARIES.has(word) && adjacentWord(parts, index + step * 2, step) === 'se';
+  });
+}
+
+const SUBJECT_PRONOUNS = new Set(['ja', 'jas', 'ti', 'on', 'ona', 'ono', 'mi', 'vi', 'oni', 'one']);
+
+export function canUseAuxiliary(parts, index, morphology) {
+  const previous = adjacentWord(parts, index, -1);
+  if (SUBJECT_PRONOUNS.has(previous)) return true;
+  return [-1, 1].some((step) => {
+    let cursor = index;
+    for (let distance = 0; distance < 3; distance += 1) {
+      const word = adjacentWord(parts, cursor, step);
+      if (!word || word === parts[index].key) return false;
+      cursor += 2 * step;
+      if (candidatesAt(parts, cursor, morphology).some(({ type, slot, auxiliary }) =>
+        type === 'verb' && !auxiliary && slot.startsWith('past_'))) return true;
+    }
+    return false;
+  });
+}
+
+function nearAuxiliary(parts, index) {
+  return [-1, 1].some((step) => {
+    const word = adjacentWord(parts, index, step);
+    if (AUXILIARIES.has(word)) return true;
+    return OBJECT_CLITICS.has(word)
+      && AUXILIARIES.has(adjacentWord(parts, index + step * 2, step));
+  });
+}
+
+function matchesRequiredContext(parts, index, morphology, context) {
+  if (context === 'modal') {
+    if (adjacentWord(parts, index, -1) === 'ne' || adjacentWord(parts, index, 1) === 'li') return true;
+    for (let cursor = index; cursor <= index + 4; cursor += 2) {
+      if (!adjacentWord(parts, cursor, 1)) break;
+      if (candidatesAt(parts, cursor + 2, morphology).some(({ slot }) => slot === 'inf')) return true;
+    }
+    return false;
+  }
+  if (context === 'infinitive') {
+    const prior = adjacentWord(parts, index, -1);
+    return FUTURE_CLITICS.has(prior)
+      || Boolean(prior && candidatesAt(parts, index - 2, morphology).some((candidate) => candidate.modalVerb));
+  }
+  return true;
+}
+
+export function isReflexiveClitic(parts, index, morphology) {
+  if (parts[index].key !== 'se') return false;
+  return [-1, 1].some((step) => {
+    let word = adjacentWord(parts, index, step);
+    let distance = 1;
+    if (AUXILIARIES.has(word)) {
+      word = adjacentWord(parts, index + step * 2, step);
+      distance = 2;
+    }
+    return word && candidatesAt(parts, index + distance * step * 2, morphology).some((candidate) => candidate.reflexive);
+  });
+}
+
+export function morphologyOptions(parts, index, morphology) {
+  const all = candidatesAt(parts, index, morphology);
+  if (!all.length) return { contextual: [], independent: [] };
+  const candidates = all.filter((candidate) =>
+    (!candidate.reflexive || nearReflexiveClitic(parts, index))
+    && (!candidate.auxiliary || canUseAuxiliary(parts, index, morphology))
+    && matchesRequiredContext(parts, index, morphology, candidate.context));
+  const modifiers = candidates.filter(isModifier);
+  const nouns = modifiers.length ? nounAgreement(parts, index, morphology) : [];
+  const agreement = agree(modifiers, nouns, parts[index].key);
+  if (agreement.length) return { contextual: agreement, independent: [] };
+
+  const cases = governingCases(parts, index, morphology);
+  const previous = adjacentWord(parts, index, -1);
+  const precedingModifiers = previous ? candidatesAt(parts, index - 2, morphology).filter(isModifier) : [];
+  const modifiedNouns = subjectNounCandidates(parts, index, candidates).filter((candidate) =>
+    candidate.type === 'noun'
+    && (!cases || cases.includes(caseOf(candidate)))
+    && precedingModifiers.some((modifier) => compatibleModifier(modifier, candidate)));
+  if (modifiedNouns.length) {
+    return { contextual: modifiedNouns.flatMap((candidate) => candidate.targets), independent: [] };
+  }
+
+  const governed = cases && candidates.filter((candidate) =>
+    (candidate.type === 'noun' || candidate.type === 'pronoun' || candidate.type === 'adjective')
+    && cases.includes(caseOf(candidate)));
+  if (governed?.length) {
+    const sorted = cases.flatMap((grammaticalCase) => governed.filter((candidate) => caseOf(candidate) === grammaticalCase));
+    return { contextual: sorted.flatMap((candidate) => candidate.targets), independent: [] };
+  }
+  const reflexive = candidates.filter((candidate) => candidate.reflexive || candidate.auxiliary);
+  if (reflexive.length) return { contextual: reflexive.flatMap((candidate) => candidate.targets), independent: [] };
+
+  const exclamation = /^\s*!/u.test(parts[index + 1]?.text ?? '');
+  if (exclamation && !SUBJECT_PRONOUNS.has(previous)) {
+    const imperatives = candidates.filter((candidate) => candidate.type === 'verb' && candidate.slot.startsWith('imp_'));
+    if (imperatives.length) return { contextual: imperatives.flatMap((candidate) => candidate.targets), independent: [] };
+  }
+
+  if (nearAuxiliary(parts, index)) {
+    const past = candidates.filter((candidate) => candidate.type === 'verb' && candidate.slot.startsWith('past_'));
+    const targets = past.flatMap((candidate) => candidate.targets);
+    if (targets.length) return { contextual: targets, independent: [] };
+  }
+
+  // With a known following noun, a conflicting adjective reading is weaker
+  // than the original surface. Leave it to lexical lookup.
+  const independent = candidates.filter((candidate) =>
+    (!nouns.length || !isModifier(candidate))
+    && (!candidate.slot.startsWith('voc_') || candidates.every((other) => other.slot.startsWith('voc_'))));
+  const preferred = independent.filter((candidate) => candidate.type === 'verb' && candidate.slot.startsWith('past_'));
+  const nominal = independent.filter((candidate) => candidate.type === 'noun' && candidate.slot === 'nom_sg');
+  const preservesGender = nominal.filter((candidate) => candidate.sourceGender && candidate.sourceGender === candidate.targetGender);
+  if (preservesGender.length && preservesGender.length < nominal.length && AUXILIARIES.has(adjacentWord(parts, index, 1))) {
+    return { contextual: preservesGender.flatMap((candidate) => candidate.targets), independent: [] };
+  }
+  return {
+    contextual: [],
+    independent: independent.flatMap((candidate) => candidate.targets),
+    reviewedPast: preferred.length > 0 && independent.every((candidate) => candidate.type === 'verb'),
+    preferLemmaGender: preservesGender.length > 0 && preservesGender.length < nominal.length
+      ? preservesGender.flatMap((candidate) => candidate.targets) : [],
+  };
+}
