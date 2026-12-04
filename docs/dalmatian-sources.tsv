@@ -9,7 +9,7 @@ pomidor	rajčica	T00
 likar	liječnik	G15
 lik	lijek	GT21
 nedija	nedjelja	GJ21
-porat	luka	G23
+porat		G23
 lipji	ljepši	GJ21
 pazar	tržnica	GT21
 katriga	stolac	T00
@@ -457,3 +457,266 @@ otvorit	otvoriti	D08
 oprat	oprati	GT21
 gledat	gledati	GT21
 doć	doći	GJ21
+tribat	trebati	GT21
+mislit	misliti	GT21
+počet	početi	GT21
+činit	činiti	GT21
+nać	naći	GT21
+vratit	vratiti	GT21
+dodat	dodati	GT21
+zvat	zvati	GT21
+ostat	ostati	GT21
+molit	moliti	GT21
+prodat	prodati	GT21
+izać	izaći	GT21
+ubit	ubiti	GT21
+dobivat	dobivati	GT21
+dogajat se	događati se	GT21
+slušat	slušati	GT21
+izabrat	izabrati	GT21
+slat	slati	GT21
+spremat	spremati	GT21
+trpit	trpjeti	GT21
+obuć	obući	GT21
+pušćat	puštati	GT21
+slomit	slomiti	GT21
+vadit	vaditi	GT21
+povirit	zaviriti	GT21
+smijat se	smijati se	GT21
+zaspat	zaspati	GT21
+izjasnit se	izjasniti se	GT21
+oladit	ohladiti	GT21
+pivat pismu	pjevati pjesmu	GT21
+zalipit	zalijepiti	GT21
+svitlo	svjetlo	GT21
+najpri	najprije	GT21
+požicijun	položaj	GT21
+susid	susjed	GT21
+susida	susjeda	GT21
+koltrina	zavjesa	GT21
+pjuvaška	slina	GT21
+lavel	sudoper	GT21
+šćenga	iver	GT21
+ka ča	kao što	GT21
+kako nan je	kako nam je	GT21
+kako van je	kako vam je	GT21
+sritno	sretno	GT21
+sritan	sretan	GT21
+radit	raditi	G23
+morat	morati	G23
+dat	dati	G23
+pisat	pisati	G23
+igrat	igrati	G23
+dolazit	dolaziti	G23
+krenut	krenuti	G23
+svatit	shvatiti	G23
+past	pasti	G23
+poslat	poslati	G23
+vozit	voziti	G23
+priznat	priznati	G23
+naučit	naučiti	G23
+prodavat	prodavati	G23
+pit	piti	G23
+trast	rasti	G23
+branit	braniti	G23
+izlazit	izlaziti	G23
+spavat	spavati	G23
+gubit	gubiti	G23
+izvuć	izvući	G23
+pazit	paziti	G23
+popravit	popraviti	G23
+zaradit	zaraditi	G23
+objasnit	objasniti	G23
+objašnjavat	objašnjavati	G23
+potrošit	potrošiti	G23
+zabit	zabiti	G23
+ukinut	ukinuti	G23
+skupit	skupiti	G23
+plakat	plakati	G23
+dizat	dizati	G23
+iskjučit	isključiti	G23
+napunit	napuniti	G23
+šetat	šetati	G23
+umirat	umirati	G23
+prikjučit	priključiti	G23
+tuć	tući	G23
+zaboravjat	zaboravljati	G23
+naplatit	naplatiti	G23
+pjuvat	pljuvati	G23
+zabavit	zabaviti	G23
+zapalit	zapaliti	G23
+izvadit	izvaditi	G23
+počinit	počiniti	G23
+grobje	groblje	G23
+mišćanin	mještanin	G23
+svitlost	svjetlost	G23
+cina	cijena	G23
+uje	ulje	G23
+vrj	vrh	G23
+uvo	uho	G23
+medaja	medalja	G23
+krajica	kraljica	G23
+lipo li je	lijepo li je	G23
+sritan put	sretan put	G23
+friško	svježe	G23
+friški	svježi	G23
+meju	među	GJ21
+dovest	dovesti	GJ21
+prominit	promijeniti	GJ21
+stvorit	stvoriti	GJ21
+uvatit	uhvatiti	GJ21
+očistit	očistiti	GJ21
+razbit	razbiti	GJ21
+punit	puniti	GJ21
+krast	krasti	GJ21
+vatat	hvatati	GJ21
+visit	visiti	GJ21
+vrtit	vrtjeti	GJ21
+jubit	ljubiti	GJ21
+zemja	zemlja	GJ21
+jubav	ljubav	GJ21
+žeja	želja	GJ21
+zdravje	zdravlje	GJ21
+voja	volja	GJ21
+divji	divlji	GJ21
+slip	slijep	GJ21
+jut	ljut	GJ21
+izgubjen	izgubljen	GJ21
+sime	sjeme	GJ21
+vridan	vrijedan	GJ21
+bašćina	baština	GJ21
+nevoja	nevolja	GJ21
+naružba	narudžba	GJ21
+ričnik	rječnik	GJ21
+poza tega	nakon toga	GJ21
+promina	promjena	G15
+čut	čuti	G15
+držat	držati	G15
+spomenut	spomenuti	G15
+čuvat	čuvati	G15
+napast	napasti	G15
+vriđat	vrijeđati	G15
+snać se	snaći se	G15
+uzet	uzeti	G15
+otet	oteti	G15
+oženit se	oženiti se	G15
+razgovarat	razgovarati	G15
+tijo	tiho	G15
+cviće	cvijeće	G15
+livi	lijevi	G15
+krajevski	kraljevski	G15
+kopat	kopati	G15
+kazat	kazati	M17
+pričat	pričati	M17
+ponudit	ponuditi	M17
+dogovorit se	dogovoriti se	M17
+sitit se	sjetiti se	M17
+sićat se	sjećati se	M17
+preuzet	preuzeti	M17
+oduvik	oduvijek	M17
+liv o	lijevo	M17
+plivat	plivati	M17
+pušit	pušiti	M17
+trčat	trčati	M17
+ubacit	ubaciti	M17
+vira	vjera	G13
+vajat	valjati	G13
+zaraj tega	zbog toga	G13
+divica	djevica	G13
+zvizdica	zvjezdica	G13
+čekat	čekati	TP15
+vodit	voditi	TP15
+davat	davati	TP15
+odnit	odnijeti	TP15
+ostavit	ostaviti	TP15
+javit	javiti	TP15
+savit	savjet	TP15
+dilit	dijeliti	TP15
+okrenit	okrenuti	TP15
+ležat	ležati	TP15
+putovat	putovati	TP15
+spustit	spustiti	TP15
+počistit	počistiti	TP15
+lovit	loviti	TP15
+pripast	pripasti	TP15
+zavatit	zahvatiti	TP15
+namistit	namjestiti	TP15
+umrit	umrijeti	TP15
+budit	buditi	T00
+stina	stijena	T00
+pivanje	pjevanje	T00
+skočit	skočiti	G14
+vikat	vikati	G14
+jagla	igla	G14
+drivo	drvo	G14
+proštijat	pročitati	G14
+smit	smjeti	G14
+zaigrat	zaigrati	VB23
+ispričat	ispričati	VB23
+svića	svijeća	VB23
+zauvik	zauvijek	VB23
+stavjat	stavljati	B21
+skrivat	skrivati	B21
+lipota	ljepota	R25
+ništo	nešto	GT21
+potit se	znojiti se	GT21
+oti	taj	GJ21
+boje	bolje	GJ21
+skupje	skuplje	GJ21
+dentro	unutra	GJ21
+izvanka	izvana	GJ21
+u portu	u luci	G23
+postavit	postaviti	G23
+rastvorit	rastvoriti	G23
+pokrit	pokriti	G23
+ukrest	ukrasti	G23
+do vrja	do vrha	G23
+nikor ne	nitko ne	G15
+nikor je	netko je	G15
+jošćec	još	G15
+pogledat	pogledati	G15
+otolić	maloprije	G15
+destežo	polako	G15
+biskupov palac	biskupova palača	G15
+dogovorit	dogovoriti	M17
+valit	hvaliti	G13
+trišit	riješiti	TP15
+livo od	lijevo od	M0
+želit	željeti	GT21
+volit	voljeti	GT21
+platit	platiti	B21
+brinit se	brinuti se	GT21
+zatvorit	zatvoriti	G23
+cil	cijel	G14
+kvasina	ocat	A18
+špina	slavina	A18
+paratur	ormar	TP15
+škatula	kutija	TP15
+fažol	grah	A18
+kušin	jastuk	A18
+kašeta	gajba	A18
+kučarin	žličica	A18
+štikadent	čačkalica	A18
+pirija	lijevak	A18
+pitura	boja za zid	G23
+pinel	kist	A18
+šufit	tavan	A18
+špigete	vezice za cipele	A18
+manistra	tjestenina	A18
+traversa	pregača	A18
+bruškin	četka za ribanje	A18
+salbun	pijesak	A18
+fumar	dimnjak	A18
+pustit	pustiti	G23
+skupljat	skupljati	M17
+pomaknit se	pomaknuti se	GJ21
+vrića	vreća	GT21
+vrićica	vrećica	GT21
+žvelto	brzo	GT21
+skuvat	skuhati	GT21
+zeleno svitlo	zeleno svjetlo	M0
+ne more bit	ne može biti	GT21
+puna vrića	puna vreća	M0
+gren u porat	idem u luku	M0
+greš u porat	ideš u luku	M0
+ić u porat	ići u luku	M0

@@ -7414,7 +7414,7 @@
     "standard": { "lemma": "stol", "gender": "m", "animate": false,
       "forms": {
         "acc_pl": "stolove",
-        "acc_sg": ["sto","stol"],
+        "acc_sg": "stol",
         "dat_pl": "stolovima",
         "dat_sg": "stolu",
         "gen_pl": "stolova",

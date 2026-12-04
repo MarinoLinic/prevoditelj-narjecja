@@ -8,6 +8,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dictionaries = [
   ['Čakavski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'chakavian.json'), 'utf8'))],
   ['Dalmatinski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'dalmatian.json'), 'utf8'))],
+  ['Zadarski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'zadar.json'), 'utf8'))],
   ['Kajkavski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'kajkavian.json'), 'utf8'))],
   ['Srpski', JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'serbian.json'), 'utf8'))],
 ];

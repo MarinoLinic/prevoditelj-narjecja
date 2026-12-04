@@ -1,5 +1,7 @@
 import { CHAKAVIAN_GRAMMAR } from './chakavian-grammar.js';
-import { buildMorphology, canUseAuxiliary, isReflexiveClitic, morphologyOptions, normalizeForm } from './morphology.js';
+import {
+  buildMorphology, canUseAuxiliary, countedGroupOptions, isReflexiveClitic, morphologyOptions, normalizeForm,
+} from './morphology.js';
 import { PROFILES } from './profiles.js';
 
 const TOKEN_RE = /\p{L}[\p{L}\p{M}]*(?:['’\-]\p{L}[\p{L}\p{M}]*)*/gu;
@@ -66,7 +68,8 @@ function buildIndex(entries, grammar, from, to, random) {
   }
 
   const morphology = buildMorphology(grammar, entries, from, to);
-  return { lexical, particles, auxiliaries, maxPhraseWords, morphology };
+  const feminineTwo = from === 'standard' ? lexical.get('dvije')?.[0] ?? 'dvije' : 'dvije';
+  return { lexical, particles, auxiliaries, maxPhraseWords, morphology, feminineTwo };
 }
 
 function findPhrase(parts, start, { maxPhraseWords, lexical }) {
@@ -142,6 +145,7 @@ function convert(parts, lookups, alternativeOffset) {
   const standalone = parts.filter((part) => part.type === 'word').length === 1
     && parts.every((part) => part.type === 'word' || /^[\s\p{P}]*$/u.test(part.text));
   const singleLetterIsInitial = parts.some((part) => part.type === 'word' && part.text !== part.text.toUpperCase());
+  const counted = countedGroupOptions(parts, lookups.morphology, lookups.feminineTwo);
   let index = 0;
   let matched = 0;
   let hasAlternatives = false;
@@ -154,7 +158,7 @@ function convert(parts, lookups, alternativeOffset) {
     }
 
     const phrase = findPhrase(parts, index, lookups);
-    const options = uniqueOptions(phrase?.options ?? wordOptions(parts, index, lookups, standalone));
+    const options = uniqueOptions(phrase?.options ?? counted.get(index) ?? wordOptions(parts, index, lookups, standalone));
     if (options.length) {
       const replacement = options[alternativeOffset % options.length];
       const end = phrase?.end ?? index;

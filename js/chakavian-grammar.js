@@ -86,6 +86,31 @@ export const CHAKAVIAN_GRAMMAR = [
   noun('prozor', 'barkun', 'consonant', 'kvarnerConsonant', {
     gen_pl: 'prozora',
   }, { gen_pl: 'barkun' }),
+  noun('prozor', 'poneštra', 'consonant', 'kvarnerA', undefined, {
+    nom_pl: 'poneštri', acc_pl: 'poneštri', dat_pl: 'poneštran', loc_pl: 'poneštrah', ins_pl: 'poneštrami',
+  }),
+  noun('ključ', 'kjuč', 'consonant', 'kvarnerConsonant', {
+    ins_sg: 'ključem', nom_pl: 'ključevi', gen_pl: 'ključeva', dat_pl: 'ključevima',
+    acc_pl: 'ključeve', voc_pl: 'ključevi', loc_pl: 'ključevima', ins_pl: 'ključevima',
+  }, { ins_sg: 'kjučen', dat_pl: 'kjučen' }),
+  {
+    type: 'noun',
+    standard: {
+      lemma: 'tjedan', gender: 'm',
+      forms: {
+        gen_sg: 'tjedna', dat_sg: 'tjednu', acc_sg: 'tjedan', loc_sg: 'tjednu', ins_sg: 'tjednom',
+        nom_pl: 'tjedni', gen_pl: 'tjedana', acc_pl: 'tjedne', dat_pl: 'tjednima',
+        loc_pl: 'tjednima', ins_pl: 'tjednima',
+      },
+    },
+    dialect: { lemma: 'šetemana', pattern: 'kvarnerA', gender: 'f' },
+  },
+  noun('ruka', 'ruka', 'a', 'kvarnerA', {
+    dat_sg: 'ruci', loc_sg: 'ruci', gen_pl: ['ruku', 'ruka'], ins_pl: 'rukama',
+  }, { gen_pl: 'ruk', loc_pl: 'rukah', ins_pl: 'rukami' }),
+  noun('dan', 'dan', 'consonant', 'kvarnerConsonant', {
+    nom_pl: 'dani', gen_pl: 'dana', dat_pl: 'danima', acc_pl: 'dane', loc_pl: 'danima', ins_pl: 'danima',
+  }, { nom_pl: ['dni', 'dani'], gen_pl: 'dan', acc_pl: 'dni', count: 'dni' }),
   {
     type: 'noun',
     standard: { lemma: 'knjiga', pattern: 'a', forms: { dat_sg: 'knjizi', loc_sg: 'knjizi' } },
@@ -203,12 +228,36 @@ export const CHAKAVIAN_GRAMMAR = [
   adjective('susjedni', 'susedni', 'susjedn', 'susedn'),
   adjective('otvoren', 'otprt', 'otvoren', 'otprt'),
   adjective('zatvoren', 'zaprt', 'zatvoren', 'zaprt'),
+  adjective('plav', 'plav', 'plav', 'plav'),
+  adjective('crven', 'črjen', 'crven', 'črjen'),
+  adjective('prošli', 'prošli', 'prošl', 'prošl'),
   adjective('cijeli', 'celi', 'cijel', 'cel'),
   adjective('svaki', 'saki', 'svak', 'sak', {
     standard: { m_nom_sg: 'svaki', m_acc_sg: 'svaki' },
     dialect: { m_nom_sg: 'saki', m_acc_sg: 'saki' },
   }),
+  adjective('jedan', 'jen', 'jedn', 'jen', {
+    standard: { m_nom_sg: 'jedan', m_acc_sg: 'jedan' },
+    dialect: { m_nom_sg: 'jen', m_acc_sg: 'jen' },
+  }),
+  adjective('jedini', 'jedini', 'jedin', 'jedin'),
   adjective('njegov', 'njigov', 'njegov', 'njigov'),
+  adjective('moj', 'moj', 'moj', 'moj', {
+    standardSoft: true, dialectSoft: true,
+    standard: { m_nom_sg: 'moj', m_acc_sg: 'moj' }, dialect: { m_nom_sg: 'moj', m_acc_sg: 'moj' },
+  }),
+  adjective('tvoj', 'tvoj', 'tvoj', 'tvoj', {
+    standardSoft: true, dialectSoft: true,
+    standard: { m_nom_sg: 'tvoj', m_acc_sg: 'tvoj' }, dialect: { m_nom_sg: 'tvoj', m_acc_sg: 'tvoj', f_ins_sg: 'tvojun' },
+  }),
+  adjective('svoj', 'svoj', 'svoj', 'svoj', {
+    standardSoft: true, dialectSoft: true,
+    standard: { m_nom_sg: 'svoj', m_acc_sg: 'svoj' }, dialect: { m_nom_sg: 'svoj', m_acc_sg: 'svoj' },
+  }),
+  adjective('naš', 'naš', 'naš', 'naš', {
+    standardSoft: true, dialectSoft: true,
+    standard: { m_nom_sg: 'naš', m_acc_sg: 'naš' }, dialect: { m_nom_sg: 'naš', m_acc_sg: 'naš' },
+  }),
   adjective('čiji', 'čigov', 'čij', 'čigov', {
     standardSoft: true,
   }),
@@ -232,6 +281,26 @@ export const CHAKAVIAN_GRAMMAR = [
     f_nom_sg: 'ova', f_gen_sg: 'ove', f_dat_sg: 'ovoj', f_acc_sg: 'ovu', f_loc_sg: 'ovoj', f_ins_sg: 'ovon',
     n_nom_sg: 'ovo', n_acc_sg: 'ovo', n_gen_sg: 'ovega', n_dat_sg: 'ovemu', n_loc_sg: 'oven', n_ins_sg: 'ovin',
   }),
+  {
+    ...pronoun('koji', 'ki', {
+      m_nom_sg: 'koji', m_acc_sg: 'koji', m_acc_sg_live: 'kojega',
+      m_gen_sg: ['kojeg', 'kojega'], m_dat_sg: ['kojem', 'kojemu'], m_loc_sg: ['kojem', 'kojemu'], m_ins_sg: 'kojim',
+      f_nom_sg: 'koja', f_gen_sg: 'koje', f_dat_sg: 'kojoj', f_acc_sg: 'koju', f_loc_sg: 'kojoj', f_ins_sg: 'kojom',
+      n_nom_sg: 'koje', n_acc_sg: 'koje', n_gen_sg: ['kojeg', 'kojega'], n_loc_sg: ['kojem', 'kojemu'],
+      m_nom_pl: 'koji', m_acc_pl: 'koje', m_gen_pl: 'kojih',
+      f_nom_pl: 'koje', f_acc_pl: 'koje', f_gen_pl: 'kojih',
+      n_nom_pl: 'koja', n_acc_pl: 'koja', n_gen_pl: 'kojih',
+    }, {
+      m_nom_sg: 'ki', m_acc_sg: 'ki', m_acc_sg_live: 'kega',
+      m_gen_sg: 'kega', m_dat_sg: 'kemu', m_loc_sg: 'ken', m_ins_sg: 'kin',
+      f_nom_sg: 'ka', f_gen_sg: 'ke', f_dat_sg: 'koj', f_acc_sg: 'ku', f_loc_sg: 'koj', f_ins_sg: 'kun',
+      n_nom_sg: 'ko', n_acc_sg: 'ko', n_gen_sg: 'kega', n_loc_sg: 'ken',
+      m_nom_pl: 'ki', m_acc_pl: 'ke', m_gen_pl: 'kih',
+      f_nom_pl: 'ke', f_acc_pl: 'ke', f_gen_pl: 'kih',
+      n_nom_pl: 'ka', n_acc_pl: 'ka', n_gen_pl: 'kih',
+    }),
+    relative: true,
+  },
 
   verb(verbSide('staviti', ['i', 'stav'], ['stavi', 'stavio'], 'stavi'),
     verbSide('stavit', ['in', 'stav'], ['stavi', 'stavil'], 'stavi')),
@@ -283,6 +352,24 @@ export const CHAKAVIAN_GRAMMAR = [
     verbSide('oprat', ['en', 'oper'], ['opra', 'opral'], 'operi')),
   verb(verbSide('skuhati', ['a', 'skuh'], ['skuha', 'skuhao'], 'skuhaj'),
     verbSide('skuhat', ['an', 'skuh'], ['skuha', 'skuhal'], 'skuhaj')),
+  verb(verbSide('kupiti', ['i', 'kup'], ['kupi', 'kupio'], 'kupi'),
+    verbSide('kupit', ['in', 'kup'], ['kupi', 'kupil'], 'kupi')),
+  verb(verbSide('dati', ['a', 'd'], ['da', 'dao'], 'daj'), {
+    ...verbSide('dat', ['an', 'd'], ['da', 'dal'], 'daj'),
+    context: { dan: 'object-clitic' },
+  }),
+  verb(verbSide('poslati', ['e', 'pošalj'], ['posla', 'poslao'], 'pošalji'),
+    verbSide('poslat', ['en', 'pošalj'], ['posla', 'poslal'], 'pošalji')),
+  verb(verbSide('pisati', ['e', 'piš'], ['pisa', 'pisao'], 'piši'),
+    verbSide('pisat', ['en', 'piš'], ['pisa', 'pisal'], 'piši')),
+  verb(verbSide('spavati', ['a', 'spav'], ['spava', 'spavao'], 'spavaj'),
+    verbSide('spat', ['in', 'sp'], ['spa', 'spal'], 'spi')),
+  verb(verbSide('pjevati', ['a', 'pjev'], ['pjeva', 'pjevao'], 'pjevaj'),
+    verbSide('kantat', ['an', 'kant'], ['kanta', 'kantal'], 'kantaj')),
+  verb(verbSide('piti', ['e', 'pij'], ['pi', 'pio'], 'pij'),
+    verbSide('pit', ['en', 'pij'], ['pi', 'pil'], 'pij')),
+  verb(verbSide('živjeti', ['i', 'živ'], ['živje', 'živio'], 'živi'),
+    verbSide('živet', ['in', 'živ'], ['žive', 'živel'], 'živi')),
   verb(verbSide('sjesti', ['e', 'sjedn'], ['sje', 'sjeo'], 'sjedni'),
     verbSide('sest', null, ['se', 'sel'], 'sedi')),
   verb(verbSide('početi', ['e', 'počn'], ['poče', 'počeo'], 'počni'),

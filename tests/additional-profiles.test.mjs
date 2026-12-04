@@ -75,6 +75,13 @@ test('Srpski profil razlikuje određen kontekst i slaže pridjev s promijenjenim
   assert.equal(translator.translate(serbian, 'serbian', 'standard'), 'U novome tjednu idem na tržnicu.');
   assert.equal(translator.translate('Čeka ih sto ljudi kraj radnog stola.', 'serbian', 'standard'), 'Čeka ih sto ljudi kraj radnog stola.');
   assert.equal(translator.translate('Ko je stavio knjigu na sto?', 'serbian', 'standard'), 'Tko je stavio knjigu na stol?');
+  assert.equal(translator.translate('Stavio sam knjigu na stari sto.', 'serbian', 'standard'), 'Stavio sam knjigu na stari stol.');
+});
+
+test('Zagrebački homonim more prevodi se kao glagol uz infinitiv', () => {
+  const kajkavian = 'More je lepo gledati. Ona ne more sedeti kraj mene.';
+  const standard = 'More je lijepo gledati. Ona ne može sjediti kraj mene.';
+  assert.equal(translator.translate(kajkavian, 'kajkavian', 'standard'), standard);
 });
 
 test('Dva dodatna profila mogu se prevesti preko standardnoga hrvatskog', () => {

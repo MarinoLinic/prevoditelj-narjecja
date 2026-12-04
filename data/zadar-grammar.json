@@ -1,0 +1,2319 @@
+[
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "raditi",
+      "present": {
+        "pattern": "i",
+        "stem": "rad"
+      },
+      "participle": {
+        "stem": "radi",
+        "masculine": "radio"
+      },
+      "imperative": "radi"
+    },
+    "dialect": {
+      "lemma": "raditi",
+      "present": {
+        "pattern": "in",
+        "stem": "rad"
+      },
+      "participle": {
+        "stem": "radi",
+        "masculine": "radija"
+      },
+      "forms": {
+        "pres_3pl": "radu"
+      },
+      "imperative": "radi"
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "vidjeti",
+      "present": {
+        "pattern": "i",
+        "stem": "vid"
+      },
+      "participle": {
+        "stem": "vidje",
+        "masculine": "vidio"
+      },
+      "imperative": "vidi"
+    },
+    "dialect": {
+      "lemma": "vidit",
+      "present": {
+        "pattern": "in",
+        "stem": "vid"
+      },
+      "participle": {
+        "stem": "vidi",
+        "masculine": "vidija"
+      },
+      "imperative": "vidi"
+    },
+    "source": "V15 141–142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "misliti",
+      "present": {
+        "pattern": "i",
+        "stem": "misl"
+      },
+      "participle": {
+        "stem": "misli",
+        "masculine": "mislio"
+      }
+    },
+    "dialect": {
+      "lemma": "misliti",
+      "present": {
+        "pattern": "in",
+        "stem": "misl"
+      },
+      "participle": {
+        "stem": "misli",
+        "masculine": "mislija"
+      },
+      "forms": {
+        "pres_3pl": "mislu"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "govoriti",
+      "present": {
+        "pattern": "i",
+        "stem": "govor"
+      },
+      "participle": {
+        "stem": "govori",
+        "masculine": "govorio"
+      }
+    },
+    "dialect": {
+      "lemma": "govoriti",
+      "present": {
+        "pattern": "in",
+        "stem": "govor"
+      },
+      "participle": {
+        "stem": "govori",
+        "masculine": "govorija"
+      },
+      "forms": {
+        "pres_3pl": "govoru"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pjevati",
+      "present": {
+        "pattern": "a",
+        "stem": "pjev"
+      },
+      "participle": {
+        "stem": "pjeva",
+        "masculine": "pjevao"
+      },
+      "imperative": "pjevaj"
+    },
+    "dialect": {
+      "lemma": "pivati",
+      "present": {
+        "pattern": "an",
+        "stem": "piv"
+      },
+      "participle": {
+        "stem": "piva",
+        "masculine": "piva"
+      },
+      "imperative": "pivaj",
+      "context": {
+        "piva": "participle"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "kuhati",
+      "present": {
+        "pattern": "a",
+        "stem": "kuh"
+      },
+      "participle": {
+        "stem": "kuha",
+        "masculine": "kuhao"
+      },
+      "imperative": "kuhaj"
+    },
+    "dialect": {
+      "lemma": "kuvati",
+      "present": {
+        "pattern": "a",
+        "stem": "kuv"
+      },
+      "participle": {
+        "stem": "kuva",
+        "masculine": "kuva"
+      },
+      "imperative": "kuvaj",
+      "context": {
+        "kuva": "participle"
+      }
+    },
+    "source": "M12 325 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "skuhati",
+      "present": {
+        "pattern": "a",
+        "stem": "skuh"
+      },
+      "participle": {
+        "stem": "skuha",
+        "masculine": "skuhao"
+      },
+      "imperative": "skuhaj"
+    },
+    "dialect": {
+      "lemma": "skuvati",
+      "present": {
+        "pattern": "a",
+        "stem": "skuv"
+      },
+      "participle": {
+        "stem": "skuva",
+        "masculine": "skuva"
+      },
+      "imperative": "skuvaj",
+      "context": {
+        "skuva": "participle"
+      }
+    },
+    "source": "V15 141; M12 325 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "uhvatiti",
+      "present": {
+        "pattern": "i",
+        "stem": "uhvat"
+      },
+      "participle": {
+        "stem": "uhvati",
+        "masculine": "uhvatio"
+      },
+      "imperative": "uhvati"
+    },
+    "dialect": {
+      "lemma": "uvatiti",
+      "present": {
+        "pattern": "i",
+        "stem": "uvat"
+      },
+      "participle": {
+        "stem": "uvati",
+        "masculine": "uvatija"
+      },
+      "imperative": "uvati"
+    },
+    "source": "V15 141–142; M12 325 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "zapjevati",
+      "present": {
+        "pattern": "a",
+        "stem": "zapjev"
+      },
+      "participle": {
+        "stem": "zapjeva",
+        "masculine": "zapjevao"
+      }
+    },
+    "dialect": {
+      "lemma": "zapivati",
+      "present": {
+        "pattern": "a",
+        "stem": "zapiv"
+      },
+      "participle": {
+        "stem": "zapiva",
+        "masculine": "zapiva"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pogriješiti",
+      "present": {
+        "pattern": "i",
+        "stem": "pogriješ"
+      },
+      "participle": {
+        "stem": "pogriješi",
+        "masculine": "pogriješio"
+      }
+    },
+    "dialect": {
+      "lemma": "pogrišiti",
+      "present": {
+        "pattern": "i",
+        "stem": "pogriš"
+      },
+      "participle": {
+        "stem": "pogriši",
+        "masculine": "pogrišija"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "reći",
+      "participle": {
+        "stem": "rek",
+        "masculine": "rekao"
+      },
+      "forms": {
+        "imp_2sg": "reci",
+        "imp_1pl": "recimo",
+        "imp_2pl": "recite"
+      }
+    },
+    "dialect": {
+      "lemma": "reći",
+      "participle": {
+        "stem": "rek",
+        "masculine": "reka"
+      },
+      "forms": {
+        "imp_2sg": "reci",
+        "imp_1pl": "recimo",
+        "imp_2pl": "rec'te"
+      },
+      "context": {
+        "reka": "participle"
+      }
+    },
+    "source": "V15 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "doći",
+      "participle": {
+        "stem": "doš",
+        "masculine": "došao"
+      },
+      "forms": {
+        "imp_2sg": "dođi",
+        "imp_2pl": "dođite"
+      }
+    },
+    "dialect": {
+      "lemma": "doći",
+      "participle": {
+        "stem": "doš",
+        "masculine": "doša"
+      },
+      "forms": {
+        "imp_2sg": "dođi",
+        "imp_2pl": "dođ'te"
+      }
+    },
+    "source": "V15 141; M12 322 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "ići",
+      "participle": {
+        "stem": "iš",
+        "masculine": "išao"
+      }
+    },
+    "dialect": {
+      "lemma": "ići",
+      "participle": {
+        "stem": "iš",
+        "masculine": "iša"
+      }
+    },
+    "source": "M12 322 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "otići",
+      "participle": {
+        "stem": "otiš",
+        "masculine": "otišao"
+      }
+    },
+    "dialect": {
+      "lemma": "otići",
+      "participle": {
+        "stem": "otiš",
+        "masculine": "otiša"
+      }
+    },
+    "source": "M12 322 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "biti",
+      "participle": {
+        "stem": "bi",
+        "masculine": "bio"
+      }
+    },
+    "dialect": {
+      "lemma": "biti",
+      "participle": {
+        "stem": "bi",
+        "masculine": "bija"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "imati",
+      "participle": {
+        "stem": "ima",
+        "masculine": "imao"
+      }
+    },
+    "dialect": {
+      "lemma": "imati",
+      "participle": {
+        "stem": "ima",
+        "masculine": "ima"
+      },
+      "context": {
+        "ima": "participle"
+      }
+    },
+    "source": "G13; V15 141 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pitati",
+      "participle": {
+        "stem": "pita",
+        "masculine": "pitao"
+      }
+    },
+    "dialect": {
+      "lemma": "pitati",
+      "participle": {
+        "stem": "pita",
+        "masculine": "pita"
+      },
+      "context": {
+        "pita": "participle"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "dolaziti",
+      "participle": {
+        "stem": "dolazi",
+        "masculine": "dolazio"
+      }
+    },
+    "dialect": {
+      "lemma": "dolaziti",
+      "participle": {
+        "stem": "dolazi",
+        "masculine": "dolazija"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "staviti",
+      "participle": {
+        "stem": "stavi",
+        "masculine": "stavio"
+      }
+    },
+    "dialect": {
+      "lemma": "staviti",
+      "participle": {
+        "stem": "stavi",
+        "masculine": "stavija"
+      }
+    },
+    "source": "V15 142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "odgovoriti",
+      "participle": {
+        "stem": "odgovori",
+        "masculine": "odgovorio"
+      }
+    },
+    "dialect": {
+      "lemma": "odgovoriti",
+      "participle": {
+        "stem": "odgovori",
+        "masculine": "odgovorija"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "poželjeti",
+      "participle": {
+        "stem": "poželje",
+        "masculine": "poželio"
+      }
+    },
+    "dialect": {
+      "lemma": "poželiti",
+      "participle": {
+        "stem": "poželi",
+        "masculine": "poželija"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "željeti",
+      "participle": {
+        "stem": "želje",
+        "masculine": "želio"
+      }
+    },
+    "dialect": {
+      "lemma": "želiti",
+      "participle": {
+        "stem": "želi",
+        "masculine": "želija"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "donijeti",
+      "participle": {
+        "stem": "donije",
+        "masculine": "donio"
+      }
+    },
+    "dialect": {
+      "lemma": "doniti",
+      "participle": {
+        "stem": "doni",
+        "masculine": "donija"
+      }
+    },
+    "source": "M12 322; G13 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "odnijeti",
+      "participle": {
+        "stem": "odnije",
+        "masculine": "odnio"
+      }
+    },
+    "dialect": {
+      "lemma": "odniti",
+      "participle": {
+        "stem": "odni",
+        "masculine": "odnija"
+      }
+    },
+    "source": "M12 322 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pobjeći",
+      "participle": {
+        "stem": "pobjeg",
+        "masculine": "pobjegao"
+      }
+    },
+    "dialect": {
+      "lemma": "pobići",
+      "participle": {
+        "stem": "pobig",
+        "masculine": "pobiga"
+      }
+    },
+    "source": "M12 323 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "sjesti",
+      "participle": {
+        "stem": "sje",
+        "masculine": "sjeo"
+      }
+    },
+    "dialect": {
+      "lemma": "sjesti",
+      "context": {
+        "sija": "participle"
+      },
+      "forms": {
+        "past_m": "sija"
+      }
+    },
+    "source": "M12 322 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "primijetiti",
+      "participle": {
+        "stem": "primijeti",
+        "masculine": "primijetio"
+      }
+    },
+    "dialect": {
+      "lemma": "primijetiti",
+      "participle": {
+        "stem": "primjeti",
+        "masculine": "primjetija"
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "htjeti",
+      "forms": {
+        "pres_1sg": "hoću",
+        "pres_2sg": "hoćeš"
+      },
+      "participle": {
+        "stem": "htje",
+        "masculine": "htio"
+      }
+    },
+    "dialect": {
+      "lemma": "htjeti",
+      "forms": {
+        "pres_1sg": "oću",
+        "pres_2sg": "oćeš"
+      },
+      "participle": {
+        "stem": "ti",
+        "masculine": "tija"
+      }
+    },
+    "source": "V15 141, 142"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "moći",
+      "forms": {
+        "pres_1sg": "mogu",
+        "pres_3sg": "može"
+      },
+      "modalVerb": true
+    },
+    "dialect": {
+      "lemma": "moći",
+      "forms": {
+        "pres_1sg": [
+          "moren",
+          "mogu"
+        ],
+        "pres_3sg": [
+          "more",
+          "može"
+        ]
+      },
+      "context": {
+        "more": "modal"
+      },
+      "modalVerb": true
+    },
+    "source": "V15 142"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "razumjeti",
+      "forms": {
+        "pres_1sg": "razumijem"
+      }
+    },
+    "dialect": {
+      "lemma": "razumiti",
+      "forms": {
+        "pres_1sg": [
+          "razumin",
+          "razumim"
+        ]
+      }
+    },
+    "source": "V15 142; M12 324"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "zvati",
+      "forms": {
+        "pres_1sg": "zovem"
+      }
+    },
+    "dialect": {
+      "lemma": "zvati",
+      "forms": {
+        "pres_1sg": "zoven"
+      }
+    },
+    "source": "V15 142; M12 324"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "kihati",
+      "forms": {
+        "pres_1sg": "kišem"
+      }
+    },
+    "dialect": {
+      "lemma": "kišati",
+      "forms": {
+        "pres_1sg": "kišen"
+      }
+    },
+    "source": "V15 142; M12 324"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "stolica",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "katriga",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "katrigon"
+      }
+    },
+    "source": "V19 143 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "torba",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "borša",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "boršon"
+      }
+    },
+    "source": "V19 143 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "kuhinja",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "kužina",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "kužinon"
+      }
+    },
+    "source": "V19 144 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "srijeda",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "srida",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "sridon"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "ptica",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "tica",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "ticon"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "pšenica",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "šenica",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "šenicon"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "tržnica",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pijaca",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "pijacon"
+      }
+    },
+    "source": "V15 139 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "glina",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "gnjila",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "gnjilon"
+      }
+    },
+    "source": "M12 329 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "krpa",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "štraca",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "štracon"
+      }
+    },
+    "source": "V19 145 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "šalica",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "ćikara",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "ćikaron"
+      }
+    },
+    "source": "V19 143 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "haljina",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "vešta",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "vešton"
+      }
+    },
+    "source": "V19 145 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "sreća",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "srića",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "srićon"
+      }
+    },
+    "source": "G13; V15 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "prozor",
+      "pattern": "consonant"
+    },
+    "dialect": {
+      "lemma": "ponistra",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": "ponistron"
+      }
+    },
+    "source": "S24 142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "snijeg",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": "snjegovi",
+        "gen_pl": "snjegova",
+        "dat_pl": "snjegovima",
+        "acc_pl": "snjegove",
+        "voc_pl": "snjegovi",
+        "loc_pl": "snjegovima",
+        "ins_pl": "snjegovima"
+      }
+    },
+    "dialect": {
+      "lemma": "snig",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "snigon",
+        "nom_pl": "snigovi",
+        "gen_pl": "snigova",
+        "dat_pl": "snigovima",
+        "acc_pl": "snigove",
+        "voc_pl": "snigovi",
+        "loc_pl": "snigovima",
+        "ins_pl": "snigovima"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "tanjur",
+      "pattern": "consonant",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pijat",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "pijaton"
+      }
+    },
+    "source": "V19 144 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "vjetar",
+      "pattern": "consonant",
+      "stem": "vjetr"
+    },
+    "dialect": {
+      "lemma": "vitar",
+      "pattern": "consonant",
+      "stem": "vitr",
+      "forms": {
+        "ins_sg": "vitron"
+      }
+    },
+    "source": "M12 322 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "ručnik",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": "ručnici",
+        "voc_pl": "ručnici",
+        "gen_pl": "ručnika",
+        "dat_pl": "ručnicima",
+        "acc_pl": "ručnike",
+        "loc_pl": "ručnicima",
+        "ins_pl": "ručnicima"
+      }
+    },
+    "dialect": {
+      "lemma": "šugaman",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "šugamanon"
+      }
+    },
+    "source": "V15 139 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "jastuk",
+      "pattern": "consonant",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "kušin",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "kušinon"
+      }
+    },
+    "source": "V15 139 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "djed",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "did",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {
+        "ins_sg": "didon"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "tijelo",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "tijela",
+        "dat_sg": "tijelu",
+        "loc_sg": "tijelu",
+        "ins_sg": "tijelom",
+        "nom_pl": "tijela",
+        "acc_pl": "tijela",
+        "voc_pl": "tijela",
+        "gen_pl": "tijela",
+        "dat_pl": "tijelima",
+        "ins_pl": "tijelima",
+        "loc_pl": "tijelima"
+      }
+    },
+    "dialect": {
+      "lemma": "tilo",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "tila",
+        "dat_sg": "tilu",
+        "loc_sg": "tilu",
+        "ins_sg": "tilon",
+        "nom_pl": "tila",
+        "acc_pl": "tila",
+        "voc_pl": "tila",
+        "gen_pl": "tila",
+        "dat_pl": "tilima",
+        "ins_pl": "tilima",
+        "loc_pl": "tilima"
+      }
+    },
+    "source": "V15 141; D89 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "mjesto",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mjesta",
+        "dat_sg": "mjestu",
+        "loc_sg": "mjestu",
+        "ins_sg": "mjestom",
+        "nom_pl": "mjesta",
+        "acc_pl": "mjesta",
+        "voc_pl": "mjesta",
+        "gen_pl": "mjesta",
+        "dat_pl": "mjestima",
+        "ins_pl": "mjestima",
+        "loc_pl": "mjestima"
+      }
+    },
+    "dialect": {
+      "lemma": "misto",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mista",
+        "dat_sg": "mistu",
+        "loc_sg": "mistu",
+        "ins_sg": "miston",
+        "nom_pl": "mista",
+        "acc_pl": "mista",
+        "voc_pl": "mista",
+        "gen_pl": "mista",
+        "dat_pl": "mistima",
+        "ins_pl": "mistima",
+        "loc_pl": "mistima"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "koljeno",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "koljena",
+        "dat_sg": "koljenu",
+        "loc_sg": "koljenu",
+        "ins_sg": "koljenom",
+        "nom_pl": "koljena",
+        "acc_pl": "koljena",
+        "voc_pl": "koljena",
+        "gen_pl": "koljena",
+        "dat_pl": "koljenima",
+        "ins_pl": "koljenima",
+        "loc_pl": "koljenima"
+      }
+    },
+    "dialect": {
+      "lemma": "kolino",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "kolina",
+        "dat_sg": "kolinu",
+        "loc_sg": "kolinu",
+        "ins_sg": "kolinon",
+        "nom_pl": "kolina",
+        "acc_pl": "kolina",
+        "voc_pl": "kolina",
+        "gen_pl": "kolina",
+        "dat_pl": "kolinima",
+        "ins_pl": "kolinima",
+        "loc_pl": "kolinima"
+      }
+    },
+    "source": "M12 323 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "vrijeme",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "vremena",
+        "dat_sg": "vremenu",
+        "loc_sg": "vremenu",
+        "ins_sg": "vremenom"
+      }
+    },
+    "dialect": {
+      "lemma": "vrime",
+      "pattern": "",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "vrimena",
+        "dat_sg": "vrimenu",
+        "loc_sg": "vrimenu",
+        "ins_sg": "vrimenon"
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "kruh",
+      "forms": {
+        "gen_sg": "kruha",
+        "dat_sg": "kruhu",
+        "acc_sg": "kruh",
+        "voc_sg": "kruše",
+        "loc_sg": "kruhu",
+        "ins_sg": "kruhom"
+      }
+    },
+    "dialect": {
+      "lemma": "kru",
+      "stem": "kruv",
+      "forms": {
+        "gen_sg": "kruva",
+        "dat_sg": "kruvu",
+        "loc_sg": "kruvu",
+        "acc_sg": "kru",
+        "ins_sg": "kruvon",
+        "nom_sg": [
+          "kru",
+          "kruv"
+        ]
+      }
+    },
+    "source": "V15 141; M12 325 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "dijete",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "djeteta",
+        "dat_sg": "djetetu",
+        "loc_sg": "djetetu",
+        "ins_sg": "djetetom",
+        "nom_pl": "djeca",
+        "gen_pl": "djece",
+        "dat_pl": "djeci",
+        "acc_pl": "djecu",
+        "voc_pl": "djeco",
+        "loc_pl": "djeci",
+        "ins_pl": "djecom"
+      }
+    },
+    "dialect": {
+      "lemma": "dite",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "diteta",
+        "dat_sg": "ditetu",
+        "loc_sg": "ditetu",
+        "ins_sg": "diteton",
+        "nom_pl": "dica",
+        "gen_pl": "dice",
+        "dat_pl": "dici",
+        "acc_pl": "dicu",
+        "voc_pl": "dico",
+        "loc_pl": "dici",
+        "ins_pl": "dicon"
+      }
+    },
+    "source": "D89; G13; V15 141 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "lijep",
+      "pattern": "standard",
+      "stem": "lijep"
+    },
+    "dialect": {
+      "lemma": "lip",
+      "pattern": "standard",
+      "stem": "lip",
+      "forms": {
+        "m_ins_sg": [
+          "lipin",
+          "lipim"
+        ],
+        "f_ins_sg": [
+          "lipon",
+          "lipom"
+        ],
+        "n_ins_sg": [
+          "lipin",
+          "lipim"
+        ]
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "bijel",
+      "pattern": "standard",
+      "stem": "bijel"
+    },
+    "dialect": {
+      "lemma": "bil",
+      "pattern": "standard",
+      "stem": "bil",
+      "forms": {
+        "m_ins_sg": [
+          "bilin",
+          "bilim"
+        ],
+        "f_ins_sg": [
+          "bilon",
+          "bilom"
+        ],
+        "n_ins_sg": [
+          "bilin",
+          "bilim"
+        ]
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "vrijedan",
+      "pattern": "standard",
+      "stem": "vrijedn"
+    },
+    "dialect": {
+      "lemma": "vridan",
+      "pattern": "standard",
+      "stem": "vridn",
+      "forms": {
+        "m_ins_sg": [
+          "vridnin",
+          "vridnim"
+        ],
+        "f_ins_sg": [
+          "vridnon",
+          "vridnom"
+        ],
+        "n_ins_sg": [
+          "vridnin",
+          "vridnim"
+        ]
+      }
+    },
+    "source": "V15 141 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "blijed",
+      "pattern": "standard",
+      "stem": "blijed"
+    },
+    "dialect": {
+      "lemma": "blid",
+      "pattern": "standard",
+      "stem": "blid",
+      "forms": {
+        "m_ins_sg": [
+          "blidin",
+          "blidim"
+        ],
+        "f_ins_sg": [
+          "blidon",
+          "blidom"
+        ],
+        "n_ins_sg": [
+          "blidin",
+          "blidim"
+        ]
+      }
+    },
+    "source": "M12 323 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "cijeli",
+      "pattern": "standard",
+      "stem": "cijel"
+    },
+    "dialect": {
+      "lemma": "cili",
+      "pattern": "standard",
+      "stem": "cil",
+      "forms": {
+        "m_ins_sg": [
+          "cilin",
+          "cilim"
+        ],
+        "f_ins_sg": [
+          "cilon",
+          "cilom"
+        ],
+        "n_ins_sg": [
+          "cilin",
+          "cilim"
+        ]
+      }
+    },
+    "source": "D89 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "bijedan",
+      "pattern": "standard",
+      "stem": "bijedn"
+    },
+    "dialect": {
+      "lemma": "bidan",
+      "pattern": "standard",
+      "stem": "bidn",
+      "forms": {
+        "m_ins_sg": [
+          "bidnin",
+          "bidnim"
+        ],
+        "f_ins_sg": [
+          "bidnon",
+          "bidnom"
+        ],
+        "n_ins_sg": [
+          "bidnin",
+          "bidnim"
+        ]
+      }
+    },
+    "source": "M12 329 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "ruka",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "ruci",
+        "loc_sg": "ruci"
+      }
+    },
+    "dialect": {
+      "lemma": "ruka",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "ruci",
+        "loc_sg": "ruci",
+        "ins_sg": [
+          "rukon",
+          "rukom"
+        ]
+      }
+    },
+    "source": "V15 142; M12 325 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "pod",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": "podovi",
+        "gen_pl": "podova",
+        "acc_pl": "podove",
+        "dat_pl": "podovima",
+        "voc_pl": "podovi",
+        "loc_pl": "podovima",
+        "ins_pl": "podovima"
+      }
+    },
+    "dialect": {
+      "lemma": "pod",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": "podi",
+        "gen_pl": [
+          "podova",
+          "poda"
+        ],
+        "acc_pl": [
+          "pode",
+          "podove"
+        ],
+        "dat_pl": [
+          "podovima",
+          "podima"
+        ],
+        "voc_pl": "podi",
+        "loc_pl": [
+          "podovima",
+          "podima"
+        ],
+        "ins_pl": [
+          "podovima",
+          "podima"
+        ],
+        "ins_sg": "podon"
+      }
+    },
+    "source": "V15 143; M12 322 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "brod",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": "brodovi",
+        "gen_pl": "brodova",
+        "acc_pl": "brodove",
+        "dat_pl": "brodovima",
+        "voc_pl": "brodovi",
+        "loc_pl": "brodovima",
+        "ins_pl": "brodovima"
+      }
+    },
+    "dialect": {
+      "lemma": "brod",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": [
+          "brodi",
+          "brodovi"
+        ],
+        "gen_pl": "brodova",
+        "acc_pl": [
+          "brodi",
+          "brodove"
+        ],
+        "dat_pl": "brodovima",
+        "voc_pl": "brodi",
+        "loc_pl": "brodovima",
+        "ins_pl": "brodovima",
+        "ins_sg": "brodon"
+      }
+    },
+    "source": "V15 143; M12 322 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "prvi",
+      "pattern": "standard",
+      "stem": "prv"
+    },
+    "dialect": {
+      "lemma": "prvi",
+      "pattern": "standard",
+      "stem": "prv",
+      "forms": {
+        "m_ins_sg": [
+          "prvin",
+          "prvim"
+        ],
+        "n_ins_sg": [
+          "prvin",
+          "prvim"
+        ]
+      }
+    },
+    "source": "V15 142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "gledati",
+      "participle": {
+        "stem": "gleda",
+        "masculine": "gledao"
+      },
+      "present": {
+        "pattern": "a",
+        "stem": "gled"
+      }
+    },
+    "dialect": {
+      "lemma": "gledati",
+      "participle": {
+        "stem": "gleda",
+        "masculine": "gleda"
+      },
+      "present": {
+        "pattern": "an",
+        "stem": "gled"
+      },
+      "context": {
+        "gleda": "participle"
+      }
+    },
+    "source": "V15 141–142 + P; S24 141–142"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "nositi",
+      "participle": {
+        "stem": "nosi",
+        "masculine": "nosio"
+      },
+      "present": {
+        "pattern": "i",
+        "stem": "nos"
+      }
+    },
+    "dialect": {
+      "lemma": "nositi",
+      "participle": {
+        "stem": "nosi",
+        "masculine": "nosija"
+      },
+      "present": {
+        "pattern": "in",
+        "stem": "nos"
+      }
+    },
+    "source": "V15 142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "otvoriti",
+      "participle": {
+        "stem": "otvori",
+        "masculine": "otvorio"
+      },
+      "present": {
+        "pattern": "i",
+        "stem": "otvor"
+      }
+    },
+    "dialect": {
+      "lemma": "otvoriti",
+      "participle": {
+        "stem": "otvori",
+        "masculine": "otvorija"
+      },
+      "present": {
+        "pattern": "in",
+        "stem": "otvor"
+      }
+    },
+    "source": "V15 142 + P; S24 141–142",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "zatvoriti",
+      "participle": {
+        "stem": "zatvori",
+        "masculine": "zatvorio"
+      },
+      "present": {
+        "pattern": "i",
+        "stem": "zatvor"
+      }
+    },
+    "dialect": {
+      "lemma": "zatvoriti",
+      "participle": {
+        "stem": "zatvori",
+        "masculine": "zatvorija"
+      },
+      "present": {
+        "pattern": "in",
+        "stem": "zatvor"
+      }
+    },
+    "source": "V15 142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "učiti",
+      "participle": {
+        "stem": "uči",
+        "masculine": "učio"
+      },
+      "present": {
+        "pattern": "i",
+        "stem": "uč"
+      }
+    },
+    "dialect": {
+      "lemma": "učiti",
+      "participle": {
+        "stem": "uči",
+        "masculine": "učija"
+      },
+      "present": {
+        "pattern": "in",
+        "stem": "uč"
+      }
+    },
+    "source": "V15 141–142 + P; S24 141–142"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "nazvati",
+      "participle": {
+        "stem": "nazva",
+        "masculine": "nazvao"
+      }
+    },
+    "dialect": {
+      "lemma": "nazvati",
+      "participle": {
+        "stem": "nazva",
+        "masculine": "nazva"
+      },
+      "context": {
+        "nazva": "participle"
+      }
+    },
+    "source": "V15 142; M12 324 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "kupiti",
+      "participle": {
+        "stem": "kupi",
+        "masculine": "kupio"
+      }
+    },
+    "dialect": {
+      "lemma": "kupiti",
+      "participle": {
+        "stem": "kupi",
+        "masculine": "kupija"
+      }
+    },
+    "source": "V15 142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "vratiti se",
+      "participle": {
+        "stem": "vrati",
+        "masculine": "vratio"
+      }
+    },
+    "dialect": {
+      "lemma": "vratiti se",
+      "participle": {
+        "stem": "vrati",
+        "masculine": "vratija"
+      }
+    },
+    "source": "V15 141–142 + P",
+    "reflexive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "popiti",
+      "participle": {
+        "stem": "popi",
+        "masculine": "popio"
+      }
+    },
+    "dialect": {
+      "lemma": "popiti",
+      "participle": {
+        "stem": "popi",
+        "masculine": "popija"
+      }
+    },
+    "source": "V15 142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "ostati",
+      "participle": {
+        "stem": "osta",
+        "masculine": "ostao"
+      }
+    },
+    "dialect": {
+      "lemma": "ostati",
+      "participle": {
+        "stem": "osta",
+        "masculine": "osta"
+      },
+      "context": {
+        "osta": "participle"
+      }
+    },
+    "source": "V15 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "ostaviti",
+      "participle": {
+        "stem": "ostavi",
+        "masculine": "ostavio"
+      }
+    },
+    "dialect": {
+      "lemma": "ostaviti",
+      "participle": {
+        "stem": "ostavi",
+        "masculine": "ostavija"
+      }
+    },
+    "source": "V15 142 + P",
+    "transitive": true
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "zvijezda",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "zvizda",
+      "pattern": "a"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "uvala",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "vala",
+      "pattern": "a"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "soba",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "kamara",
+      "pattern": "a"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "tjestenina",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "pašta",
+      "pattern": "a"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "mrlja",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "fleka",
+      "pattern": "a"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "mjesec",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "mjesecom"
+      }
+    },
+    "dialect": {
+      "lemma": "misec",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "misecon"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "mali",
+      "pattern": "standard",
+      "stem": "mal"
+    },
+    "dialect": {
+      "lemma": "mali",
+      "pattern": "standard",
+      "stem": "mal"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "velik",
+      "pattern": "standard",
+      "stem": "velik"
+    },
+    "dialect": {
+      "lemma": "velik",
+      "pattern": "standard",
+      "stem": "velik"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "zatvoren",
+      "pattern": "standard",
+      "stem": "zatvoren"
+    },
+    "dialect": {
+      "lemma": "zatvoren",
+      "pattern": "standard",
+      "stem": "zatvoren"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "otvoren",
+      "pattern": "standard",
+      "stem": "otvoren"
+    },
+    "dialect": {
+      "lemma": "otvoren",
+      "pattern": "standard",
+      "stem": "otvoren"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "slijep",
+      "pattern": "standard",
+      "stem": "slijep"
+    },
+    "dialect": {
+      "lemma": "slip",
+      "pattern": "standard",
+      "stem": "slip"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "lijevi",
+      "pattern": "standard",
+      "stem": "lijev"
+    },
+    "dialect": {
+      "lemma": "livi",
+      "pattern": "standard",
+      "stem": "liv"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "nesretan",
+      "pattern": "standard",
+      "stem": "nesretn"
+    },
+    "dialect": {
+      "lemma": "nesritan",
+      "pattern": "standard",
+      "stem": "nesritn"
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "početi",
+      "participle": {
+        "stem": "poče",
+        "masculine": "počeo"
+      }
+    },
+    "dialect": {
+      "lemma": "početi",
+      "participle": {
+        "stem": "poče",
+        "masculine": "počea"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "uzeti",
+      "participle": {
+        "stem": "uze",
+        "masculine": "uzeo"
+      }
+    },
+    "dialect": {
+      "lemma": "uzeti",
+      "participle": {
+        "stem": "uze",
+        "masculine": "uzeja"
+      }
+    },
+    "source": "S24 141–142 + P",
+    "transitive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "sjediti",
+      "participle": {
+        "stem": "sjedi",
+        "masculine": "sjedio"
+      },
+      "present": {
+        "pattern": "i",
+        "stem": "sjed"
+      }
+    },
+    "dialect": {
+      "lemma": "siditi",
+      "participle": {
+        "stem": "sidi",
+        "masculine": "sidija"
+      },
+      "present": {
+        "pattern": "in",
+        "stem": "sid"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "čuti",
+      "forms": {
+        "pres_1sg": "čujem"
+      }
+    },
+    "dialect": {
+      "lemma": "čuti",
+      "forms": {
+        "pres_1sg": "čujen"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "znati",
+      "present": {
+        "pattern": "a",
+        "stem": "zn"
+      }
+    },
+    "dialect": {
+      "lemma": "znati",
+      "present": {
+        "pattern": "an",
+        "stem": "zn"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "ležati",
+      "participle": {
+        "stem": "leža",
+        "masculine": "ležao"
+      }
+    },
+    "dialect": {
+      "lemma": "ležati",
+      "participle": {
+        "stem": "leža",
+        "masculine": "leža"
+      },
+      "context": {
+        "leža": "participle"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "sjećati se",
+      "participle": {
+        "stem": "sjeća",
+        "masculine": "sjećao"
+      },
+      "present": {
+        "pattern": "a",
+        "stem": "sjeć"
+      }
+    },
+    "dialect": {
+      "lemma": "sićati se",
+      "participle": {
+        "stem": "sića",
+        "masculine": "sića"
+      },
+      "present": {
+        "pattern": "an",
+        "stem": "sić"
+      },
+      "context": {
+        "sića": "participle"
+      }
+    },
+    "source": "S24 141–142 + P",
+    "reflexive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pretvarati se",
+      "present": {
+        "pattern": "a",
+        "stem": "pretvar"
+      }
+    },
+    "dialect": {
+      "lemma": "pritvarati se",
+      "present": {
+        "pattern": "an",
+        "stem": "pritvar"
+      }
+    },
+    "source": "S24 141–142 + P",
+    "reflexive": true
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "priznati",
+      "forms": {
+        "pres_1sg": "priznajem"
+      }
+    },
+    "dialect": {
+      "lemma": "priznati",
+      "forms": {
+        "pres_1sg": "priznajen"
+      }
+    },
+    "source": "S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "rajčica",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "pomidor",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "pomidoron",
+        "gen_pl": "pomidora"
+      }
+    },
+    "source": "ZL24; ZL23; P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "svijet",
+      "pattern": "consonant"
+    },
+    "dialect": {
+      "lemma": "svit",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "sviton"
+      }
+    },
+    "source": "V15 141; S24 141–142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "pivo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "piva",
+        "dat_sg": "pivu",
+        "loc_sg": "pivu",
+        "ins_sg": "pivom",
+        "acc_sg": "pivo",
+        "nom_pl": "piva",
+        "acc_pl": "piva"
+      }
+    },
+    "dialect": {
+      "lemma": "pivo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "piva",
+        "dat_sg": "pivu",
+        "loc_sg": "pivu",
+        "ins_sg": "pivom",
+        "acc_sg": "pivo",
+        "nom_pl": "piva",
+        "acc_pl": "piva"
+      }
+    },
+    "source": "V19 143 + P (zajednički oblik)"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "mlijeko",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mlijeka",
+        "dat_sg": "mlijeku",
+        "loc_sg": "mlijeku",
+        "ins_sg": "mlijekom",
+        "acc_sg": "mlijeko",
+        "nom_pl": "mlijeka",
+        "acc_pl": "mlijeka"
+      }
+    },
+    "dialect": {
+      "lemma": "mliko",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mlika",
+        "dat_sg": "mliku",
+        "loc_sg": "mliku",
+        "ins_sg": "mlikon",
+        "acc_sg": "mliko",
+        "nom_pl": "mlika",
+        "acc_pl": "mlika"
+      }
+    },
+    "source": "ZL13; V15 142 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "čovjek",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {
+        "nom_pl": "ljudi",
+        "acc_pl": "ljude",
+        "gen_pl": "ljudi",
+        "dat_pl": "ljudima",
+        "loc_pl": "ljudima",
+        "ins_pl": "ljudima",
+        "voc_pl": "ljudi",
+        "voc_sg": "čovječe"
+      }
+    },
+    "dialect": {
+      "lemma": "čovik",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {
+        "nom_pl": "ljudi",
+        "acc_pl": "ljude",
+        "gen_pl": "ljudi",
+        "dat_pl": "ljudima",
+        "loc_pl": "ljudima",
+        "ins_pl": "ljudima",
+        "voc_pl": "ljudi",
+        "voc_sg": "čoviče"
+      }
+    },
+    "source": "S24 141 + P"
+  }
+]

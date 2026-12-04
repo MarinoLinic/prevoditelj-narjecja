@@ -2,11 +2,13 @@
 
 [Otvori prevoditelj](https://marinolinic.github.io/prevoditelj-narjecja/)
 
-Prevoditelj obrađuje standardni hrvatski, kvarnerski čakavski, tradicionalni splitski, zagrebački kajkavski i ekavski srpski. Odaberite govor i pismo za svaku stranu. Pokriveni izrazi i gramatički oblici prevode se u oba smjera. Ako prevoditelj ne prepozna riječ, ona ostaje u tekstu.
+Prevoditelj obrađuje standardni hrvatski, kvarnerski čakavski, tradicionalni splitski, suvremeni zadarski, zagrebački kajkavski i ekavski srpski. Odaberite govor i pismo za svaku stranu. Pokriveni izrazi i gramatički oblici prevode se u oba smjera. Ako prevoditelj ne prepozna riječ, ona ostaje u tekstu.
 
-| Splitski prijevod | Glagoljica na telefonu |
+| Zadarski prijevod | Splitski prijevod |
 | --- | --- |
-| ![Prijevod na splitski s označenim promjenama](docs/screenshots/splitski.png) | ![Splitski prijevod preslovljen glagoljicom na užem zaslonu](docs/screenshots/glagoljica-mobitel.png) |
+| ![Prijevod na zadarski s označenim promjenama](docs/screenshots/zadarski.png) | ![Prijevod na splitski s označenim promjenama](docs/screenshots/splitski.png) |
+
+[Glagoljica na telefonu](docs/screenshots/glagoljica-mobitel.png)
 
 ## Pokretanje i provjera
 
@@ -47,8 +49,10 @@ Noto Sans Glagolitic i Noto Naskh Arabic učitavaju se iz `assets/fonts/`. Tamo 
 
 - [Kvarnerski čakavski](docs/kvarner.md) obuhvaća kvarnerski rječnik, kastavske dopune i gramatičke izvore.
 - [Splitski](docs/dalmatian.md) sadrži opis profila, opseg, frekvencijski presjek i izvore.
+- [Zadarski](docs/zadar.md) opisuje suvremeni gradski govor Zadra i izvore uz svaki par.
 - [Zagrebačka kajkavština i ekavski srpski](docs/additional-profiles.md) sadrži izvore i uvjete uporabe morfoloških podataka.
 - [Arhiv](graveyard/) sadrži uvezene izvore kvarnerskog rječnika i jednokratne skripte kojima su očišćeni.
+- [Provjere i frekvencijski presjek](docs/verification.md) opisuju automatske provjere svih profila, uključujući prvih 5000 standardnih lema.
 
 Rječnički redak ima pet polja.
 
@@ -63,7 +67,7 @@ Rječnički redak ima pet polja.
 | Putanja | Uloga |
 | --- | --- |
 | `index.html`, `styles.css`, `js/app.js` | Sučelje, dohvat podataka i prikaz rezultata |
-| `js/profiles.js`, `js/url-state.js`, `js/alphabets.js` | Jezični profili, adresa i preslovljavanje |
+| `js/profiles.js`, `js/profile-data.js`, `js/url-state.js`, `js/alphabets.js` | Jezični profili, učitavanje podataka, adresa i preslovljavanje |
 | `js/translator.js`, `js/morphology.js` | Frazni i rječnički indeksi, gramatički odabir, pivot i segmenti izlaza |
 | `data/*.json`, `js/chakavian-grammar.js` | Natuknice, primjeri i paradigme |
 | `tests/*.test.mjs` | Provjere rječnika, dvosmjernih prijevoda, morfologije, pisama i adrese |

@@ -4,19 +4,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createTranslator } from '../js/translator.js';
+import { loadProfileData } from '../js/profile-data.js';
+import { LANGUAGES } from '../js/profiles.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${id}.json`), 'utf8'));
-const languages = ['chakavian', 'dalmatian', 'kajkavian', 'serbian'];
+const languages = LANGUAGES.filter((id) => id !== 'standard');
 const samples = data('samples');
-const translator = createTranslator({
-  chakavian: data('chakavian'),
-  dalmatian: data('dalmatian'),
-  grammar: { dalmatian: data('dalmatian-grammar') },
-  profiles: Object.fromEntries(languages.slice(2).map((id) => [
-    id, { entries: data(id), grammar: data(`${id}-grammar`) },
-  ])),
-});
+const translator = createTranslator({ profiles: await loadProfileData(data) });
 const punctuation = (text) => [...text].filter((char) => /\p{P}/u.test(char)).join('');
 
 test('datoteka sadrži 20 duljih primjera s naslovom i tekstom', () => {
@@ -43,4 +38,16 @@ test('uobičajene kvarnerske riječi biraju potvrđeni oblik umjesto užeg znač
   assert.equal(normal('Vjetar, vrijeme, posuđe.'), 'Vetar, vrime, posuđe.');
   assert.equal(normal('Dati, zašto, doći.'), 'Dat, zač, prit.');
   assert.equal(translator.translate('Da, gren va kuću.', 'chakavian', 'standard'), 'Da, idem u kuću.');
+});
+
+test('svi jezični smjerovi završavaju s potpunim segmentima i izvornom interpunkcijom', () => {
+  const phrase = 'Gdje si bio? Što si radio? U srijedu sam čitao novu knjigu.';
+  for (const source of LANGUAGES) {
+    const example = translator.translate(phrase, 'standard', source);
+    for (const target of LANGUAGES) {
+      const { text, segments } = translator.inspect(example, source, target);
+      assert.equal(segments.map((segment) => segment.text).join(''), text);
+      assert.equal(punctuation(text), punctuation(phrase), `${source} → ${target}`);
+    }
+  }
 });

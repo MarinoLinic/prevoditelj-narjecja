@@ -1210,7 +1210,7 @@
         "past_npl": "mogla"
       }
     },
-    "dialect": { "lemma": "moći",
+    "dialect": { "lemma": "moći", "context": {"more":"modal"}, "modalVerb": true,
       "forms": {
         "inf": "moći",
         "pres_1sg": "morem",
@@ -7255,6 +7255,41 @@
         "n_dat_sg": "nekom",
         "n_loc_sg": ["nekom","nekomu"],
         "f_acc_sg": "neku"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "standard": { "lemma": "more", "gender": "n",
+      "forms": {
+        "nom_sg": "more",
+        "gen_sg": "mora",
+        "dat_sg": "moru",
+        "acc_sg": "more",
+        "loc_sg": "moru",
+        "ins_sg": "morem",
+        "nom_pl": "mora",
+        "gen_pl": "mora",
+        "dat_pl": "morima",
+        "acc_pl": "mora",
+        "loc_pl": "morima",
+        "ins_pl": "morima"
+      }
+    },
+    "dialect": { "lemma": "more", "gender": "n",
+      "forms": {
+        "nom_sg": "more",
+        "gen_sg": "mora",
+        "dat_sg": "moru",
+        "acc_sg": "more",
+        "loc_sg": "moru",
+        "ins_sg": "morem",
+        "nom_pl": "mora",
+        "gen_pl": "mora",
+        "dat_pl": "morima",
+        "acc_pl": "mora",
+        "loc_pl": "morima",
+        "ins_pl": "morima"
       }
     }
   }

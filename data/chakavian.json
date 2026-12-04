@@ -3,14 +3,14 @@
     "dialect": "abadat",
     "standard": "pogledati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "abadat",
     "standard": "primijetiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -30,7 +30,7 @@
   {
     "dialect": "ala",
     "standard": "hajde",
-    "note": "hajde. Ala homo ća. (grobn.)",
+    "note": "Grobnik.",
     "type": "interjection",
     "origin": "original"
   },
@@ -101,7 +101,7 @@
     "dialect": "armadura",
     "standard": "skela",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -122,7 +122,7 @@
     "dialect": "armat",
     "standard": "učvrstiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -178,7 +178,7 @@
     "dialect": "avizat",
     "standard": "upozoriti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -220,14 +220,14 @@
     "dialect": "badat",
     "standard": "bosti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "badat",
     "standard": "ubadati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -344,9 +344,9 @@
   },
   {
     "dialect": "banditska",
-    "standard": "zločinačka grupa",
-    "note": "",
-    "type": "",
+    "standard": "banditska",
+    "note": "Pridjev u značenju lopovska ili razbojnička.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -435,9 +435,9 @@
   },
   {
     "dialect": "barkajol",
-    "standard": "vlasnik barke",
-    "note": "koji riba ili prevozi turiste",
-    "type": "",
+    "standard": "lađar",
+    "note": "Vlasnik ili upravljač barke.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -528,7 +528,7 @@
     "dialect": "Bazgajbar",
     "standard": "beskućnik",
     "note": "bez gjbe",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -542,7 +542,7 @@
     "dialect": "bedast",
     "standard": "glup",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -575,8 +575,8 @@
   },
   {
     "dialect": "belica",
-    "standard": "bijelo vino",
-    "note": "",
+    "standard": "",
+    "note": "Naziv za bijelo vino.",
     "type": "noun",
     "origin": "original"
   },
@@ -638,9 +638,9 @@
   },
   {
     "dialect": "bilo",
-    "standard": "bijelo",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Ikavski oblik pridjeva bijelo. U drugim rečenicama bilo je glagolski pridjev radni.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -696,7 +696,7 @@
     "dialect": "bivat",
     "standard": "živjeti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -715,9 +715,9 @@
   },
   {
     "dialect": "blago",
-    "standard": "životinja",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Blago, bogatstvo. U drugom značenju stoka ili životinje.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -731,21 +731,14 @@
     "dialect": "blato",
     "standard": "glib",
     "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "blešći",
-    "standard": "bljesak",
-    "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "blešći",
     "standard": "sjaji",
-    "note": "",
-    "type": "",
+    "note": "Sjaji ili bliješti.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -764,16 +757,9 @@
   },
   {
     "dialect": "blušć",
-    "standard": "jestiva biljka",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "blušć",
-    "standard": "povijuša",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Jestiva biljka. Lokalni naziv nije zamjena za svaku povijušu.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -920,7 +906,7 @@
     "dialect": "boršeta",
     "standard": "torbica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1004,7 +990,7 @@
     "dialect": "breg",
     "standard": "brijeg",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1018,7 +1004,7 @@
     "dialect": "breme",
     "standard": "prtljaga",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1179,14 +1165,14 @@
     "dialect": "bumbak",
     "standard": "pamuk",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "bumbak",
     "standard": "vata",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1205,9 +1191,9 @@
   },
   {
     "dialect": "burin",
-    "standard": "slabija bura",
-    "note": "vjetar",
-    "type": "",
+    "standard": "",
+    "note": "Naziv za vjetar. Mjesna tumačenja opisuju lagani vjetar i razlikuju se u smjeru.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1221,7 +1207,7 @@
     "dialect": "bušat",
     "standard": "poljubiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -1249,7 +1235,7 @@
     "dialect": "butiga",
     "standard": "trgovina",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1263,7 +1249,7 @@
     "dialect": "butiger",
     "standard": "trgovac",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1319,7 +1305,7 @@
     "dialect": "cedilo",
     "standard": "cjedilo",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1396,7 +1382,7 @@
     "dialect": "cerada",
     "standard": "kabanica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1417,7 +1403,7 @@
     "dialect": "cima",
     "standard": "konop",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1452,7 +1438,7 @@
     "dialect": "cinturin",
     "standard": "pojas",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1634,14 +1620,14 @@
     "dialect": "čelica",
     "standard": "pčela",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "čelica",
     "standard": "pčelica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1744,16 +1730,9 @@
   },
   {
     "dialect": "čitovat",
-    "standard": "cjelovit",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "čitovat",
-    "standard": "kompletan",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Cjelovit. U kastavskom rječniku opisuje osobu bez tjelesne mane.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -1935,7 +1914,7 @@
     "dialect": "ćaća",
     "standard": "tata",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1949,14 +1928,14 @@
     "dialect": "ćakulat",
     "standard": "razgovarati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "ćakulon",
     "standard": "brbljavac",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -1998,21 +1977,21 @@
     "dialect": "ćapan",
     "standard": "uhvaćen",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
     "dialect": "ćapan",
     "standard": "ulovljen",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
     "dialect": "ćapat",
     "standard": "uloviti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -2031,9 +2010,9 @@
   },
   {
     "dialect": "ćemo",
-    "standard": "hoćemo",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Oblik pomoćnog glagola htjeti.",
+    "type": "auxiliary",
     "origin": "original"
   },
   {
@@ -2054,14 +2033,14 @@
     "dialect": "ćepat",
     "standard": "pljuskati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "ćika",
     "standard": "opušak",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2138,7 +2117,7 @@
     "dialect": "ćuri",
     "standard": "drijema",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -2152,7 +2131,7 @@
     "dialect": "ćutit",
     "standard": "osjećati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -2243,7 +2222,7 @@
     "dialect": "deca",
     "standard": "djeca",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2257,7 +2236,7 @@
     "dialect": "dečina",
     "standard": "dječurlija",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2313,70 +2292,28 @@
     "dialect": "depožit",
     "standard": "rezervoar",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "depožit",
     "standard": "spremište",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "derić",
-    "standard": "dizalica",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "derić",
-    "standard": "dizalo",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "derić",
-    "standard": "pomoćni jarbol",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "derić",
-    "standard": "vitlo",
-    "note": "",
-    "type": "",
+    "standard": "brodska dizalica",
+    "note": "Brodski uređaj za dizanje tereta.",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "derik",
-    "standard": "dizalica",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "derik",
-    "standard": "dizalo",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "derik",
-    "standard": "pomoćni jarbol",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "derik",
-    "standard": "vitlo",
-    "note": "",
-    "type": "",
+    "standard": "brodska dizalica",
+    "note": "Inačica od derić.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2390,7 +2327,7 @@
     "dialect": "dešperija",
     "standard": "beznađe",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2404,28 +2341,28 @@
     "dialect": "dešpet",
     "standard": "nepravda",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "dešpet",
     "standard": "neugodnost",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "dešpet",
     "standard": "prkos",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "dešpet",
     "standard": "zloba",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2446,7 +2383,7 @@
     "dialect": "deštard",
     "standard": "svojeglav",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -2544,14 +2481,14 @@
     "dialect": "diraka",
     "standard": "draž",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "diraka",
     "standard": "glog",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2649,7 +2586,7 @@
     "dialect": "otrok",
     "standard": "dijete",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2822,30 +2759,9 @@
   },
   {
     "dialect": "drago",
-    "standard": "me veseli",
-    "note": "dobra vijest",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "drago",
-    "standard": "milo",
-    "note": "dobra vijest",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "drago",
-    "standard": "radosno",
-    "note": "dobra vijest",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "drago",
-    "standard": "skupo",
-    "note": "",
-    "type": "adjective",
+    "standard": "",
+    "note": "Kao prilog označuje visoku cijenu. U izrazu drago mi je ima značenje milo ili radosno.",
+    "type": "adverb",
     "origin": "original"
   },
   {
@@ -2866,7 +2782,7 @@
     "dialect": "drevo",
     "standard": "drvo",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -2908,14 +2824,14 @@
     "dialect": "drob",
     "standard": "jetra",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "drob",
     "standard": "trbuh",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3006,7 +2922,7 @@
     "dialect": "duhtor",
     "standard": "doktor",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3020,7 +2936,7 @@
     "dialect": "duperat",
     "standard": "rabiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -3144,9 +3060,9 @@
   },
   {
     "dialect": "e",
-    "standard": "hej",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Uzvik.",
+    "type": "interjection",
     "origin": "original"
   },
   {
@@ -3167,7 +3083,7 @@
     "dialect": "facol",
     "standard": "marama",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3216,7 +3132,7 @@
     "dialect": "fakin",
     "standard": "mangup",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3272,7 +3188,7 @@
     "dialect": "fantina",
     "standard": "dječak",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3293,7 +3209,7 @@
     "dialect": "fanjski",
     "standard": "krupan",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -3328,21 +3244,21 @@
     "dialect": "faš",
     "standard": "povoj",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "faš",
     "standard": "zavoj",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "faša",
     "standard": "vrpca",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3405,7 +3321,7 @@
     "dialect": "feral",
     "standard": "svjetiljka",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3417,9 +3333,9 @@
   },
   {
     "dialect": "fermalo",
-    "standard": "stoji",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U značenju stalo, zaustavilo se.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -3454,21 +3370,14 @@
     "dialect": "feta",
     "standard": "kriška",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
-    "dialect": "feta",
-    "standard": "odrezak",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "fianona",
-    "standard": "plomin",
-    "note": "",
-    "type": "",
+    "dialect": "Fianona",
+    "standard": "Plomin",
+    "note": "Mjesno ime.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3482,7 +3391,7 @@
     "dialect": "fibija",
     "standard": "ukosnica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3538,14 +3447,14 @@
     "dialect": "finit",
     "standard": "završiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "finjeno",
-    "standard": "gotovo",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Svršeno, završeno.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -3629,14 +3538,14 @@
     "dialect": "frajar",
     "standard": "udvarač",
     "note": "udvarač, dečko u ozbiljnoj vezi",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "frajat",
     "standard": "častiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -3734,7 +3643,7 @@
     "dialect": "fritaja",
     "standard": "omlet",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3755,14 +3664,14 @@
     "dialect": "frkalas",
     "standard": "adolescent",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "frkalas",
     "standard": "vjetropir",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -3874,14 +3783,14 @@
     "dialect": "gad",
     "standard": "neotrovnica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "gad",
     "standard": "zmija",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4035,7 +3944,7 @@
     "dialect": "gobast",
     "standard": "pogrbljen",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4147,7 +4056,7 @@
     "dialect": "graja",
     "standard": "žbunje",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4210,7 +4119,7 @@
     "dialect": "gremo",
     "standard": "idemo",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -4224,7 +4133,7 @@
     "dialect": "grest",
     "standard": "grepsti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -4238,14 +4147,14 @@
     "dialect": "grez",
     "standard": "grub",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
     "dialect": "grez",
     "standard": "neotesan",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4259,7 +4168,7 @@
     "dialect": "grez",
     "standard": "sirov",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4294,7 +4203,7 @@
     "dialect": "griža",
     "standard": "stijena",
     "note": "Klana",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4308,14 +4217,7 @@
     "dialect": "grm",
     "standard": "hrast",
     "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "grm",
-    "standard": "hrastić",
-    "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4327,16 +4229,9 @@
   },
   {
     "dialect": "grmić",
-    "standard": "hrast",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "grmić",
     "standard": "hrastić",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4357,7 +4252,7 @@
     "dialect": "gromača",
     "standard": "suhozid",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4469,7 +4364,7 @@
     "dialect": "gurla",
     "standard": "oluk",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4490,7 +4385,7 @@
     "dialect": "gušt",
     "standard": "zadovoljstvo",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4544,9 +4439,9 @@
   },
   {
     "dialect": "hita",
-    "standard": "baca",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Baca. Istopisnica oblika glagola hitati u značenju žuriti.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -4609,7 +4504,7 @@
     "dialect": "hote",
     "standard": "idite",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -4651,7 +4546,7 @@
     "dialect": "hud",
     "standard": "probušen",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4721,7 +4616,7 @@
     "dialect": "incerada",
     "standard": "kabanica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -4742,7 +4637,7 @@
     "dialect": "infišan",
     "standard": "zaljubljen",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4929,30 +4824,16 @@
   },
   {
     "dialect": "jad",
-    "standard": "ljutnja",
-    "note": "",
+    "standard": "",
+    "note": "Jad, ljutnja, ovisno o značenju.",
     "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "jadan",
-    "standard": "ljut",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "jadan",
-    "standard": "ljutit",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "jadan",
-    "standard": "srdit",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U govoru može značiti ljut ili srdit.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4964,9 +4845,9 @@
   },
   {
     "dialect": "jadna",
-    "standard": "ljuta",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Ženski rod pridjeva u značenju ljuta ili srdita.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -4987,7 +4868,7 @@
     "dialect": "jaketa",
     "standard": "jakna",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5048,9 +4929,9 @@
   },
   {
     "dialect": "jedva",
-    "standard": "teško",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Uz jedva, izvor bilježi smisao teško.",
+    "type": "adverb",
     "origin": "original"
   },
   {
@@ -5104,23 +4985,16 @@
   },
   {
     "dialect": "ješkat",
-    "standard": "mamac",
-    "note": "mamac, stavljat mamac na udicu",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "ješkat",
-    "standard": "mamiti",
-    "note": "",
-    "type": "",
+    "standard": "staviti mamac",
+    "note": "Na udicu.",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "ješmik",
     "standard": "ječam",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5225,7 +5099,7 @@
     "dialect": "jir",
     "standard": "okret",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5439,13 +5313,6 @@
     "origin": "original"
   },
   {
-    "dialect": "kačka",
-    "standard": "zmija otrovnica",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "kad",
     "standard": "kada",
     "note": "",
@@ -5463,7 +5330,7 @@
     "dialect": "kadagod",
     "standard": "ponekad",
     "note": "",
-    "type": "",
+    "type": "adverb",
     "origin": "original"
   },
   {
@@ -5545,9 +5412,9 @@
   },
   {
     "dialect": "kako",
-    "standard": "kao",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U izvoru se bilježi i u poredbenom značenju kao.",
+    "type": "conjunction",
     "origin": "original"
   },
   {
@@ -5568,7 +5435,7 @@
     "dialect": "kala",
     "standard": "uličica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5603,7 +5470,7 @@
     "dialect": "kalat",
     "standard": "spuštati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -5719,20 +5586,6 @@
     "origin": "original"
   },
   {
-    "dialect": "kamijon",
-    "standard": "kamiončić",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "kamijoncin",
-    "standard": "kamion",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "kamijoncin",
     "standard": "kamiončić",
     "note": "",
@@ -5785,14 +5638,14 @@
     "dialect": "kana",
     "standard": "cijev",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kanela",
     "standard": "cjevčica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5827,7 +5680,7 @@
     "dialect": "kantat",
     "standard": "pjevati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -5855,7 +5708,7 @@
     "dialect": "kantun",
     "standard": "kut",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5883,21 +5736,21 @@
     "dialect": "kapo",
     "standard": "gazda",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kapo",
     "standard": "šef",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kapot",
     "standard": "kaput",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -5922,30 +5775,9 @@
     "origin": "original"
   },
   {
-    "dialect": "kapricijati",
-    "standard": "tvrdoglavost",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "kaput",
-    "standard": "gotovo",
-    "note": "svršeno",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "kaput",
-    "standard": "pokvareno",
-    "note": "svršeno",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "kaput",
-    "standard": "uništeno",
-    "note": "svršeno",
+    "standard": "",
+    "note": "Preneseno svršeno, pokvareno ili uništeno. Kaput je također naziv za odjevni predmet.",
     "type": "",
     "origin": "original"
   },
@@ -5995,21 +5827,14 @@
     "dialect": "karoca",
     "standard": "kolica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "karta",
-    "standard": "papir",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "karta",
-    "standard": "putna karta",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Papir, karta ili putna karta, ovisno o značenju.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6044,7 +5869,7 @@
     "dialect": "kason",
     "standard": "sanduk",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6149,7 +5974,7 @@
     "dialect": "kažin",
     "standard": "metež",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6212,7 +6037,7 @@
     "dialect": "kikarica",
     "standard": "šalica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6282,7 +6107,7 @@
     "dialect": "kjet",
     "standard": "psovat",
     "note": "kastavsko govorno područje",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -6336,16 +6161,9 @@
   },
   {
     "dialect": "klanac",
-    "standard": "gradska",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "klanac",
     "standard": "uska uličica",
-    "note": "",
-    "type": "",
+    "note": "Uski gradski prolaz između kuća.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6415,14 +6233,14 @@
     "dialect": "kofa",
     "standard": "košara",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kojenati se",
-    "standard": "prevariti",
-    "note": "se",
-    "type": "",
+    "standard": "prevariti se",
+    "note": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -6448,8 +6266,8 @@
   },
   {
     "dialect": "kola",
-    "standard": "ljepilo",
-    "note": "",
+    "standard": "",
+    "note": "Ljepilo. Istopisnica množinskoga naziva kola.",
     "type": "noun",
     "origin": "original"
   },
@@ -6457,7 +6275,7 @@
     "dialect": "kolajna",
     "standard": "ogrlica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6490,8 +6308,8 @@
   },
   {
     "dialect": "kolo",
-    "standard": "kotač",
-    "note": "",
+    "standard": "",
+    "note": "Krug, kolo ili kotač. Naziv za kotač ovisi o predmetu.",
     "type": "noun",
     "origin": "original"
   },
@@ -6581,16 +6399,9 @@
   },
   {
     "dialect": "komunsko",
-    "standard": "opći",
+    "standard": "općinsko",
     "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "komunsko",
-    "standard": "općinski",
-    "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -6679,9 +6490,9 @@
   },
   {
     "dialect": "korenat",
-    "standard": "struja",
-    "note": "struja, najčešće se misli na morsku",
-    "type": "",
+    "standard": "morska struja",
+    "note": "Kastav. Strujanje mora.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6702,7 +6513,7 @@
     "dialect": "kortejat",
     "standard": "simpatizirati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -6763,9 +6574,9 @@
   },
   {
     "dialect": "kotal",
-    "standard": "velika posuda",
-    "note": "velika posuda, kotao",
-    "type": "",
+    "standard": "",
+    "note": "Velika posuda, kotao.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -6835,7 +6646,7 @@
     "dialect": "kramat",
     "standard": "lutati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -6889,9 +6700,9 @@
   },
   {
     "dialect": "krepano",
-    "standard": "nije živo",
+    "standard": "uginulo",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -6968,7 +6779,7 @@
     "dialect": "kućeta",
     "standard": "krevet",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7000,20 +6811,6 @@
     "origin": "original"
   },
   {
-    "dialect": "kujin",
-    "standard": "sestrična",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "kujina",
-    "standard": "bratić",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "kujina",
     "standard": "sestrična",
     "note": "",
@@ -7031,7 +6828,7 @@
     "dialect": "kumedija",
     "standard": "komedija",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7045,14 +6842,14 @@
     "dialect": "kumpanija",
     "standard": "društvo",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kumpanija",
     "standard": "udruga",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7073,7 +6870,7 @@
     "dialect": "kumpar",
     "standard": "kum",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7115,7 +6912,7 @@
     "dialect": "kunšerva",
     "standard": "konzerva",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7164,21 +6961,21 @@
     "dialect": "kup",
     "standard": "hrpa",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kup",
-    "standard": "malo brdo",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Hrpa, gomila. U uvozu je zabilježeno i malo brdo.",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "kurenat",
-    "standard": "struja",
-    "note": "struja, najčešće se misli na morsku",
-    "type": "",
+    "standard": "morska struja",
+    "note": "Mjesna inačica.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7238,20 +7035,6 @@
     "origin": "original"
   },
   {
-    "dialect": "kušćer",
-    "standard": "gušterica",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "kušćerica",
-    "standard": "gušter",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "kušćerica",
     "standard": "gušterica",
     "note": "",
@@ -7262,7 +7045,7 @@
     "dialect": "kušet",
     "standard": "bedro",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7346,7 +7129,7 @@
     "dialect": "lačan",
     "standard": "gladan",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -7395,7 +7178,7 @@
     "dialect": "lamarin",
     "standard": "lim",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7407,16 +7190,9 @@
   },
   {
     "dialect": "lampa",
-    "standard": "bljesak",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "lampa",
     "standard": "svjetiljka",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7437,42 +7213,28 @@
     "dialect": "lancun",
     "standard": "plahta",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "lane",
-    "standard": "prošlo ljeto",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "lanpa",
-    "standard": "sjevati",
-    "note": "",
-    "type": "",
+    "standard": "prošle godine",
+    "note": "Kastav. Prethodna godina.",
+    "type": "adverb",
     "origin": "original"
   },
   {
     "dialect": "lanpa",
     "standard": "svjetiljka",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "lanpat",
-    "standard": "sjevati",
+    "standard": "sijevati",
     "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "lanpat",
-    "standard": "svjetiljka",
-    "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -7535,7 +7297,7 @@
     "dialect": "lata",
     "standard": "lim",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7598,14 +7360,14 @@
     "dialect": "leha",
     "standard": "lijeha",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "leha",
     "standard": "polje",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7701,16 +7463,9 @@
   },
   {
     "dialect": "let",
-    "standard": "liti",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "let",
-    "standard": "lijevati",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U značenju uliti. Istopisnica imenice let i oblika imenice leto.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -7731,14 +7486,14 @@
     "dialect": "leto",
     "standard": "godina",
     "note": "i ljeto kao godišnje doba",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "leto",
     "standard": "ljeto",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7771,13 +7526,6 @@
   },
   {
     "dialect": "levat",
-    "standard": "liti",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "levat",
     "standard": "lijevati",
     "note": "",
     "type": "verb",
@@ -7787,7 +7535,7 @@
     "dialect": "ležišće",
     "standard": "ležaj",
     "note": "ležaj, ležište",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7801,7 +7549,7 @@
     "dialect": "limat",
     "standard": "trljati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -7869,16 +7617,16 @@
   },
   {
     "dialect": "lonac",
-    "standard": "veće kuhinjsko suđe",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Posuda za kuhanje.",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "lončić",
-    "standard": "malo kuhinjsko suđe",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Mala posuda, lončić.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7969,14 +7717,14 @@
     "dialect": "lumber",
     "standard": "lovor",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "lumbrela",
     "standard": "kišobran",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -7984,6 +7732,13 @@
     "standard": "",
     "note": "zidna svjetiljka na ulje",
     "type": "",
+    "origin": "original"
+  },
+  {
+    "dialect": "mesec",
+    "standard": "mjesec",
+    "note": "Kalendarski mjesec. Pisanje velikoga početnog slova ovisi o kontekstu.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -8011,7 +7766,7 @@
     "dialect": "luštrat",
     "standard": "glancat",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -8072,9 +7827,9 @@
   },
   {
     "dialect": "maca",
-    "standard": "veliki bat",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Teški bat. Istopisnica razgovornoga naziva za mačku.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -8135,16 +7890,9 @@
   },
   {
     "dialect": "mah",
-    "standard": "mahovina",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "mah",
-    "standard": "zamah",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Zamah ili mahovina, ovisno o značenju.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -8198,20 +7946,6 @@
   },
   {
     "dialect": "malin",
-    "standard": "mlin",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "malin",
-    "standard": "mlinac",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "malinac",
     "standard": "mlin",
     "note": "",
     "type": "",
@@ -8519,31 +8253,10 @@
     "origin": "original"
   },
   {
-    "dialect": "mesec",
-    "standard": "mjesec u godini",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "Mesec",
-    "standard": "Mjesec",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "mesit tijesto",
-    "standard": "izrađivati",
+    "standard": "mijesiti tijesto",
     "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "mesit tijesto",
-    "standard": "raditi tijesto",
-    "note": "",
-    "type": "",
+    "type": "phrase",
     "origin": "original"
   },
   {
@@ -8709,16 +8422,16 @@
   },
   {
     "dialect": "mjava",
-    "standard": "dugačka",
-    "note": "dugačka, drvena motka kojom se klati kestenje",
-    "type": "",
+    "standard": "",
+    "note": "Dugačka drvena motka za obijanje kestena.",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "mjavica",
-    "standard": "dugačka",
-    "note": "dugačka, drvena motka kojom se klati kestenje",
-    "type": "",
+    "standard": "",
+    "note": "Drvena motka za obijanje kestena.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -8814,9 +8527,9 @@
   },
   {
     "dialect": "mora",
-    "standard": "šijavica",
-    "note": "šijavica, igra prstima uz glasno izvikivanje brojeva",
-    "type": "",
+    "standard": "",
+    "note": "Šijavica. Igra prstima uz izvikivanje brojeva.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -8982,16 +8695,16 @@
   },
   {
     "dialect": "muka",
-    "standard": "brašno",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Brašno. U drugim rečenicama muka može označavati patnju.",
+    "type": "noun",
     "origin": "original"
   },
   {
     "dialect": "muke",
-    "standard": "brašno",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Padežni oblik dijalektne imenice za brašno. Istopisnica oblika imenice muka.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -9089,7 +8802,7 @@
     "dialect": "nabadat",
     "standard": "stavljati",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -9185,23 +8898,16 @@
   },
   {
     "dialect": "naješkat",
-    "standard": "mamac",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "naješkat",
-    "standard": "staviti ješku",
-    "note": "",
-    "type": "",
+    "standard": "postaviti mamac",
+    "note": "Obično na udicu.",
+    "type": "verb",
     "origin": "original"
   },
   {
     "dialect": "najhuji",
     "standard": "najgori",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -9472,13 +9178,6 @@
   },
   {
     "dialect": "navrest",
-    "standard": "nataknut",
-    "note": "nataknuti na konac, nataknut, uvući konac u iglu",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "navrest",
     "standard": "nataknuti na konac",
     "note": "",
     "type": "verb",
@@ -9577,9 +9276,9 @@
   },
   {
     "dialect": "neki",
-    "standard": "netko",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U izvoru se navodi i sa značenjem netko.",
+    "type": "pronoun",
     "origin": "original"
   },
   {
@@ -9864,27 +9563,6 @@
   },
   {
     "dialect": "obed",
-    "standard": "ručak",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "obed",
-    "standard": "ručati",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "obedvat",
-    "standard": "objed",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "obedvat",
     "standard": "ručak",
     "note": "",
     "type": "",
@@ -10417,9 +10095,9 @@
   },
   {
     "dialect": "otročić",
-    "standard": "dijete",
+    "standard": "djetešce",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -10774,9 +10452,9 @@
   },
   {
     "dialect": "pasa",
-    "standard": "prođe",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Prođe ili prolazi. Istopisnica genitiva množine imenice pas.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -10865,9 +10543,9 @@
   },
   {
     "dialect": "pečanja",
-    "standard": "svinjsko meso",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U uvozu svinjsko meso.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -11249,13 +10927,6 @@
     "origin": "original"
   },
   {
-    "dialect": "pitura",
-    "standard": "bojiti",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "piturana",
     "standard": "našminkana",
     "note": "",
@@ -11397,15 +11068,8 @@
   },
   {
     "dialect": "pod",
-    "standard": "ispod",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "pod",
-    "standard": "tlo",
-    "note": "",
+    "standard": "",
+    "note": "Kao prijedlog znači pod ili ispod. Kao imenica znači pod, odnosno tlo.",
     "type": "",
     "origin": "original"
   },
@@ -11467,9 +11131,9 @@
   },
   {
     "dialect": "pofrajat",
-    "standard": "prorajtati",
+    "standard": "protratiti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -11504,7 +11168,7 @@
     "dialect": "pojist",
     "standard": "pojesti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -11516,16 +11180,16 @@
   },
   {
     "dialect": "pokle",
-    "standard": "kasnije",
+    "standard": "poslije",
     "note": "",
     "type": "",
     "origin": "original"
   },
   {
     "dialect": "pokle",
-    "standard": "poslije",
-    "note": "",
-    "type": "",
+    "standard": "kasnije",
+    "note": "Vremenski prilog.",
+    "type": "adverb",
     "origin": "original"
   },
   {
@@ -11609,7 +11273,7 @@
     "dialect": "posteja",
     "standard": "krevet",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -11691,6 +11355,13 @@
   },
   {
     "dialect": "povedat",
+    "standard": "reći",
+    "note": "",
+    "type": "",
+    "origin": "original"
+  },
+  {
+    "dialect": "povedat",
     "standard": "govoriti",
     "note": "",
     "type": "",
@@ -11706,13 +11377,6 @@
   {
     "dialect": "povedat",
     "standard": "pričati",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "povedat",
-    "standard": "reći",
     "note": "",
     "type": "",
     "origin": "original"
@@ -11980,7 +11644,7 @@
     "dialect": "putac",
     "standard": "gumb",
     "note": "kao za lift i slično, ne na odjeći. Kastavština",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -12020,9 +11684,9 @@
   },
   {
     "dialect": "rad",
-    "standard": "rado",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Rado, s voljom. Istopisnica imenice rad.",
+    "type": "adverb",
     "origin": "original"
   },
   {
@@ -12476,8 +12140,8 @@
   {
     "dialect": "Rika",
     "standard": "Rijeka",
-    "note": "Kukuljanovo",
-    "type": "",
+    "note": "Grad Rijeka. Kukuljanovo.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -12517,9 +12181,9 @@
   },
   {
     "dialect": "riva",
-    "standard": "pristanište za brodove",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Obala, riva ili pristanište uz obalu.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -12539,8 +12203,8 @@
   {
     "dialect": "roba",
     "standard": "platno",
-    "note": "",
-    "type": "",
+    "note": "Tkanina ili odjeća.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -12573,9 +12237,9 @@
   },
   {
     "dialect": "Roma",
-    "standard": "Rim",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Rim. Istopisnica genitiva množine etnonima Rom.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -12657,9 +12321,9 @@
   },
   {
     "dialect": "rušpid",
-    "standard": "gruf",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Nautički naziv iz uvoza s tumačenjem gruf.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -12937,9 +12601,9 @@
   },
   {
     "dialect": "sin",
-    "standard": "svima",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Dativ množine zamjenice sav, potvrđen u izrazu sin si lep.",
+    "type": "pronoun",
     "origin": "original"
   },
   {
@@ -13042,9 +12706,9 @@
   },
   {
     "dialect": "slabo",
-    "standard": "nije najbolje",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Slabo, loše.",
+    "type": "adverb",
     "origin": "original"
   },
   {
@@ -13105,9 +12769,9 @@
   },
   {
     "dialect": "smreka",
-    "standard": "obična borovica",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U uvozu i mjesni naziv za običnu borovicu.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -13307,10 +12971,10 @@
     "origin": "original"
   },
   {
-    "dialect": "spred-spreda",
+    "dialect": "spred",
     "standard": "ispred",
     "note": "",
-    "type": "",
+    "type": "preposition",
     "origin": "original"
   },
   {
@@ -13385,9 +13049,9 @@
   },
   {
     "dialect": "stala",
-    "standard": "ustala",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U izvoru particip u značenju ustala. Značenje zaustavljanja također je u uporabi.",
+    "type": "participle",
     "origin": "original"
   },
   {
@@ -13434,17 +13098,17 @@
   },
   {
     "dialect": "stavit",
-    "standard": "metnuti",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "stavit",
     "standard": "staviti",
     "note": "Kurirana gramatička dopuna.",
     "type": "",
     "origin": "synthetic"
+  },
+  {
+    "dialect": "stavit",
+    "standard": "metnuti",
+    "note": "",
+    "type": "",
+    "origin": "original"
   },
   {
     "dialect": "staviti nastran",
@@ -13538,10 +13202,10 @@
     "origin": "original"
   },
   {
-    "dialect": "stopljin-stopjen",
+    "dialect": "stopljin",
     "standard": "otopljen",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -13595,9 +13259,9 @@
   },
   {
     "dialect": "su",
-    "standard": "svu",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Akuzativ sve u izrazima poput su noć. Oblik su ujedno je pomoćni glagol.",
+    "type": "pronoun",
     "origin": "original"
   },
   {
@@ -13611,7 +13275,7 @@
     "dialect": "suć",
     "standard": "skinuti",
     "note": "",
-    "type": "",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -13623,9 +13287,9 @@
   },
   {
     "dialect": "sukla",
-    "standard": "skinuti",
+    "standard": "skinula",
     "note": "",
-    "type": "",
+    "type": "participle",
     "origin": "original"
   },
   {
@@ -13660,7 +13324,7 @@
     "dialect": "suseda",
     "standard": "susjeda",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -13846,15 +13510,15 @@
     "origin": "original"
   },
   {
-    "dialect": "šerbet",
-    "standard": "zadnja",
+    "dialect": "šesan",
+    "standard": "zgodan",
     "note": "",
     "type": "",
     "origin": "original"
   },
   {
-    "dialect": "šesan",
-    "standard": "zgodan",
+    "dialect": "šesno",
+    "standard": "uredno",
     "note": "",
     "type": "",
     "origin": "original"
@@ -13869,13 +13533,6 @@
   {
     "dialect": "šesno",
     "standard": "pristojno",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "šesno",
-    "standard": "uredno",
     "note": "",
     "type": "",
     "origin": "original"
@@ -14170,8 +13827,8 @@
   {
     "dialect": "štajon",
     "standard": "sezona",
-    "note": "lov, kosidba",
-    "type": "",
+    "note": "Sezona, primjerice lova ili košnje.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14273,20 +13930,6 @@
     "origin": "original"
   },
   {
-    "dialect": "šušnjat",
-    "standard": "lagani",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "šušnjat",
-    "standard": "šumovi",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
     "dialect": "šušur",
     "standard": "gužva",
     "note": "",
@@ -14309,9 +13952,9 @@
   },
   {
     "dialect": "taj",
-    "standard": "ožiljak",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Ožiljak. Istopisnica pokazne zamjenice.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14456,9 +14099,9 @@
   },
   {
     "dialect": "te",
-    "standard": "čaj",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Čaj. Istopisnica nenaglašene zamjenice.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14505,9 +14148,9 @@
   },
   {
     "dialect": "televizija",
-    "standard": "televizor",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U popisu označuje i televizijski prijamnik.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14575,16 +14218,9 @@
   },
   {
     "dialect": "tičić",
-    "standard": "ptica",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "tičić",
     "standard": "ptičica",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14729,13 +14365,6 @@
   },
   {
     "dialect": "tornakamin",
-    "standard": "ukras",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "tornakamin",
     "standard": "zavjesa na napi",
     "note": "",
     "type": "",
@@ -14827,9 +14456,9 @@
   },
   {
     "dialect": "treba",
-    "standard": "potrebno je",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Treba, potrebno je. Izbor ovisi o rečenici.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -14841,9 +14470,9 @@
   },
   {
     "dialect": "trenini",
-    "standard": "rugančići",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Mjesni naziv iz uvoza s tumačenjem rugančići.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14918,16 +14547,9 @@
   },
   {
     "dialect": "trubilo",
-    "standard": "blesav",
-    "note": "",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "trubilo",
     "standard": "glupan",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -14946,9 +14568,9 @@
   },
   {
     "dialect": "trudna",
-    "standard": "umorna",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Ženski rod pridjeva u značenju umorna. Istopisnica hrvatskoga oblika za trudnoću.",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -15093,16 +14715,9 @@
   },
   {
     "dialect": "umejak",
-    "standard": "neravno",
-    "note": "veće, neravno, suhozidom ograđeno zemljište za ispašu ovaca i koza",
-    "type": "",
-    "origin": "original"
-  },
-  {
-    "dialect": "umejak",
-    "standard": "veće",
-    "note": "veće, neravno, suhozidom ograđeno zemljište za ispašu ovaca i koza",
-    "type": "",
+    "standard": "ograđena livada",
+    "note": "U kvarnerskom uvozu ograđeno zemljište za ispašu. U kastavskom rječniku livada.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -15275,9 +14890,9 @@
   },
   {
     "dialect": "vajat se",
-    "standard": "valjati-dobro",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "U izvoru je objašnjeno kao valjati, dobro.",
+    "type": "verb",
     "origin": "original"
   },
   {
@@ -15590,9 +15205,9 @@
   },
   {
     "dialect": "voli",
-    "standard": "volovi",
-    "note": "",
-    "type": "",
+    "standard": "",
+    "note": "Množina imenice vol. Istopisnica glagola voli.",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -15963,7 +15578,7 @@
     "dialect": "živjenje",
     "standard": "život",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -16026,7 +15641,7 @@
     "dialect": "žoki",
     "standard": "opanci",
     "note": "",
-    "type": "",
+    "type": "noun",
     "origin": "original"
   },
   {
@@ -16075,14 +15690,14 @@
     "dialect": "žvelt",
     "standard": "brz",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
     "dialect": "žvelt",
     "standard": "hitar",
     "note": "",
-    "type": "",
+    "type": "adjective",
     "origin": "original"
   },
   {
@@ -16377,6 +15992,55 @@
     "standard": "mjesto",
     "note": "Kastav.",
     "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "su noć",
+    "standard": "svu noć",
+    "note": "Kastav. Često u značenju cijelu noć.",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "finjeno je",
+    "standard": "gotovo je",
+    "note": "Kastavski finjeno označuje svršeno.",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "spreda",
+    "standard": "ispred",
+    "note": "Inačica iz kvarnerskoga izvora.",
+    "type": "preposition",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "stopjen",
+    "standard": "otopljen",
+    "note": "Inačica iz kvarnerskoga izvora.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "let va bocun",
+    "standard": "uliti u opletenu bocu",
+    "note": "Kastav. Rječnički primjer uz let i bocun.",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mesec dan",
+    "standard": "mjesec dana",
+    "note": "Kastav. Potvrđeno u rječničkim primjerima.",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "belo vino",
+    "standard": "bijelo vino",
+    "note": "Kvarnersko bel i zajedničko vino.",
+    "type": "phrase",
     "origin": "synthetic"
   }
 ]

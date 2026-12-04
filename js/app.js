@@ -1,6 +1,7 @@
 import { createTranslator } from './translator.js';
 import { ALPHABET_LABELS, transliterate, toLatin, getAlphabetEntries, getAlphabetDirection } from './alphabets.js';
 import { PROFILES } from './profiles.js';
+import { loadProfileData } from './profile-data.js';
 import { parseUrlState, serializeUrlState } from './url-state.js';
 
 const $ = (id) => document.getElementById(id);
@@ -469,24 +470,7 @@ async function initializeDictionaries() {
   els.statusPrefix.textContent = 'Učitavanje rječnika…';
   els.retryBtn.hidden = true;
   try {
-    const [chakavian, dalmatian, splitGrammar, kajkavian, kajkavianGrammar, serbian, serbianGrammar] = await Promise.all([
-      loadData('chakavian'),
-      loadData('dalmatian'),
-      loadData('dalmatian-grammar'),
-      loadData('kajkavian'),
-      loadData('kajkavian-grammar'),
-      loadData('serbian'),
-      loadData('serbian-grammar'),
-    ]);
-    translator = createTranslator({
-      chakavian,
-      dalmatian,
-      grammar: { dalmatian: splitGrammar },
-      profiles: {
-        kajkavian: { label: PROFILES.kajkavian.label, entries: kajkavian, grammar: kajkavianGrammar },
-        serbian: { label: PROFILES.serbian.label, entries: serbian, grammar: serbianGrammar },
-      },
-    });
+    translator = createTranslator({ profiles: await loadProfileData(loadData) });
     for (const button of infoButtons) button.disabled = false;
     els.swapBtn.disabled = false;
     runTranslation();

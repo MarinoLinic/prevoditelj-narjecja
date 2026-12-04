@@ -264,3 +264,47 @@ test('dopunjene svakodnevne paradigme rade kroz više surečenica', () => {
   assert.equal(translator.translate('Ona se razjadila.', 'standard', 'chakavian'), 'Ona se razjadila.');
   assert.equal(translator.translate('Razjaditi se.', 'standard', 'chakavian'), 'Razjaditi se.');
 });
+
+test('brojevi od dva do četiri tvore skupinu s pridjevom i imenicom promijenjena roda', () => {
+  const cases = [
+    ['Kupi dvije velike knjige i tri bijela ručnika.', 'Kupi dva vela libra i tri bela šugamana.'],
+    ['Podignuli smo dva velika stola.', 'Podignuli smo dve vele tavole.'],
+    ['Tri dana sam kod kuće.', 'Tri dni sam kod kuće.'],
+    ['Kupi dvije  velike\tknjige.', 'Kupi dva  vela\tlibra.'],
+  ];
+  for (const [standard, chak] of cases) {
+    assert.equal(translator.translate(standard, 'standard', 'chakavian'), chak);
+    assert.equal(translator.translate(chak, 'chakavian', 'standard'), standard);
+  }
+});
+
+test('rod se prenosi na posvojni i odnosni oblik te na predikatni pridjev', () => {
+  const cases = [
+    ['Moja lijepa knjiga je kraj starog stola.', 'Moj lepi libar je kraj stare tavole.'],
+    ['Mislim da je moj stari stol tamo.', 'Mislim da je moja stara tavola tamo.'],
+    ['Kome si dao knjigu koju si kupio?', 'Kemu si dal libar ki si kupil?'],
+    ['Knjiga je otvorena.', 'Libar je otprt.'],
+    ['Knjige su otvorene.', 'Libri su otprti.'],
+    ['U novom tjednu.', 'Va novoj šetemani.'],
+  ];
+  for (const [standard, chak] of cases) {
+    assert.equal(translator.translate(standard, 'standard', 'chakavian'), chak);
+    assert.equal(translator.translate(chak, 'chakavian', 'standard'), standard);
+  }
+});
+
+test('homonimi se razrješavaju poduprtim kontekstom, uz očuvane klitike i futur', () => {
+  const cases = [
+    ['Sam je došao. Došao je sam. Sam sam išao.', 'Sam je prišal. Prišal je sam. Sam san šal.'],
+    ['Radio je radio cijeli dan.', 'Radio je delal celi dan.'],
+    ['Vidjet ću te sutra u Zagrebu.', 'Videt ću te jutra va Zagrebu.'],
+    ['Vidjet ću te i poslati knjigu.', 'Videt ću te i poslat libar.'],
+    ['Kupio sam novi ključ.', 'Kupil san novi kjuč.'],
+    ['Pjevala je dok je spavao.', 'Kantala je dok je spal.'],
+    ['Nov dan. Dam ti svoju knjigu.', 'Nov dan. Dan ti svoj libar.'],
+  ];
+  for (const [standard, chak] of cases) {
+    assert.equal(translator.translate(standard, 'standard', 'chakavian'), chak);
+    assert.equal(translator.translate(chak, 'chakavian', 'standard'), standard);
+  }
+});

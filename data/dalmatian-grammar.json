@@ -1336,7 +1336,8 @@
         "past_mpl": "mogli",
         "past_fpl": "mogle",
         "past_npl": "mogla"
-      }
+      },
+      "modalVerb": true
     },
     "dialect": {
       "lemma": "moć",
@@ -1354,7 +1355,17 @@
         "past_n": "moglo",
         "past_mpl": "mogli",
         "past_fpl": "mogle",
-        "past_npl": "mogla"
+        "past_npl": "mogla",
+        "pres_3pl": [
+          "moru",
+          "moredu"
+        ]
+      },
+      "modalVerb": true,
+      "context": {
+        "more": "modal",
+        "moć": "infinitive",
+        "moru": "modal"
       }
     }
   },
@@ -2660,6 +2671,4035 @@
       "imperative": "gledaj",
       "forms": {
         "pres_3pl": "gledadu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 77; G15, str. 100",
+    "transitive": true,
+    "standard": {
+      "lemma": "misliti",
+      "present": {
+        "pattern": "i",
+        "stem": "misl"
+      },
+      "participle": {
+        "stem": "misli",
+        "masculine": "mislio"
+      },
+      "imperative": "misli",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "mislit",
+      "present": {
+        "pattern": "in",
+        "stem": "misl"
+      },
+      "participle": {
+        "stem": "misli",
+        "masculine": "mislija"
+      },
+      "imperative": "misli",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 56, 70; G23, str. 30",
+    "transitive": false,
+    "standard": {
+      "lemma": "morati",
+      "present": {
+        "pattern": "a",
+        "stem": "mor"
+      },
+      "participle": {
+        "stem": "mora",
+        "masculine": "morao"
+      },
+      "forms": {},
+      "modalVerb": true
+    },
+    "dialect": {
+      "lemma": "morat",
+      "present": {
+        "pattern": "an",
+        "stem": "mor"
+      },
+      "participle": {
+        "stem": "mora",
+        "masculine": "mora"
+      },
+      "forms": {},
+      "modalVerb": true
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.21; G23, str. 25, 30",
+    "transitive": false,
+    "standard": {
+      "lemma": "raditi",
+      "present": {
+        "pattern": "i",
+        "stem": "rad"
+      },
+      "participle": {
+        "stem": "radi",
+        "masculine": "radio"
+      },
+      "imperative": "radi",
+      "forms": {},
+      "context": {
+        "radio": "participle"
+      }
+    },
+    "dialect": {
+      "lemma": "radit",
+      "present": {
+        "pattern": "in",
+        "stem": "rad"
+      },
+      "participle": {
+        "stem": "radi",
+        "masculine": "radija"
+      },
+      "imperative": "radi",
+      "forms": {
+        "pres_3pl": "radu"
+      },
+      "context": {
+        "radija": "participle"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17, str. 9; TR08",
+    "transitive": true,
+    "standard": {
+      "lemma": "kazati",
+      "present": {
+        "pattern": "e",
+        "stem": "kaž"
+      },
+      "participle": {
+        "stem": "kaza",
+        "masculine": "kazao"
+      },
+      "imperative": "kaži",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "kazat",
+      "present": {
+        "pattern": "en",
+        "stem": "kaž"
+      },
+      "participle": {
+        "stem": "kaza",
+        "masculine": "kaza"
+      },
+      "imperative": "kaži",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 62; M17",
+    "transitive": true,
+    "standard": {
+      "lemma": "željeti",
+      "present": {
+        "pattern": "i",
+        "stem": "žel"
+      },
+      "participle": {
+        "stem": "želje",
+        "masculine": "želio"
+      },
+      "imperative": "želi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "želit",
+      "present": {
+        "pattern": "in",
+        "stem": "žel"
+      },
+      "participle": {
+        "stem": "želi",
+        "masculine": "želija"
+      },
+      "imperative": "želi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 74; G23, str. 12",
+    "transitive": true,
+    "standard": {
+      "lemma": "voljeti",
+      "present": {
+        "pattern": "i",
+        "stem": "vol"
+      },
+      "participle": {
+        "stem": "volje",
+        "masculine": "volio"
+      },
+      "imperative": "voli",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "volit",
+      "present": {
+        "pattern": "in",
+        "stem": "vol"
+      },
+      "participle": {
+        "stem": "voli",
+        "masculine": "volija"
+      },
+      "imperative": "voli",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 73; G23, str. 15",
+    "transitive": false,
+    "standard": {
+      "lemma": "trebati",
+      "present": {
+        "pattern": "a",
+        "stem": "treb"
+      },
+      "participle": {
+        "stem": "treba",
+        "masculine": "trebao"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "tribat",
+      "present": {
+        "pattern": "an",
+        "stem": "trib"
+      },
+      "participle": {
+        "stem": "triba",
+        "masculine": "triba"
+      },
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 73–75; G23, str. 15, 21",
+    "transitive": true,
+    "standard": {
+      "lemma": "činiti",
+      "present": {
+        "pattern": "i",
+        "stem": "čin"
+      },
+      "participle": {
+        "stem": "čini",
+        "masculine": "činio"
+      },
+      "imperative": "čini",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "činit",
+      "present": {
+        "pattern": "in",
+        "stem": "čin"
+      },
+      "participle": {
+        "stem": "čini",
+        "masculine": "činija"
+      },
+      "imperative": "čini",
+      "forms": {
+        "pres_3pl": [
+          "činu",
+          "činidu"
+        ]
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.27; G15, str. 94",
+    "transitive": true,
+    "standard": {
+      "lemma": "napraviti",
+      "present": {
+        "pattern": "i",
+        "stem": "naprav"
+      },
+      "participle": {
+        "stem": "napravi",
+        "masculine": "napravio"
+      },
+      "imperative": "napravi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "napravit",
+      "present": {
+        "pattern": "in",
+        "stem": "naprav"
+      },
+      "participle": {
+        "stem": "napravi",
+        "masculine": "napravija"
+      },
+      "imperative": "napravi",
+      "forms": {
+        "pres_3pl": "naprave"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.21; G23, str. 30",
+    "transitive": true,
+    "standard": {
+      "lemma": "pisati",
+      "present": {
+        "pattern": "e",
+        "stem": "piš"
+      },
+      "participle": {
+        "stem": "pisa",
+        "masculine": "pisao"
+      },
+      "imperative": "piši",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pisat",
+      "present": {
+        "pattern": "en",
+        "stem": "piš"
+      },
+      "participle": {
+        "stem": "pisa",
+        "masculine": "pisa"
+      },
+      "imperative": "piši",
+      "forms": {
+        "pres_3pl": "pišu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "TR08; obrazac pisat",
+    "transitive": true,
+    "standard": {
+      "lemma": "napisati",
+      "present": {
+        "pattern": "e",
+        "stem": "napiš"
+      },
+      "participle": {
+        "stem": "napisa",
+        "masculine": "napisao"
+      },
+      "imperative": "napiši",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "napisat",
+      "present": {
+        "pattern": "en",
+        "stem": "napiš"
+      },
+      "participle": {
+        "stem": "napisa",
+        "masculine": "napisa"
+      },
+      "imperative": "napiši",
+      "forms": {
+        "pres_3pl": "napišu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G15, str. 85; TP15",
+    "transitive": true,
+    "standard": {
+      "lemma": "čekati",
+      "present": {
+        "pattern": "a",
+        "stem": "ček"
+      },
+      "participle": {
+        "stem": "čeka",
+        "masculine": "čekao"
+      },
+      "imperative": "čekaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "čekat",
+      "present": {
+        "pattern": "an",
+        "stem": "ček"
+      },
+      "participle": {
+        "stem": "čeka",
+        "masculine": "čeka"
+      },
+      "imperative": "čekaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 22; T00",
+    "transitive": true,
+    "standard": {
+      "lemma": "igrati",
+      "present": {
+        "pattern": "a",
+        "stem": "igr"
+      },
+      "participle": {
+        "stem": "igra",
+        "masculine": "igrao"
+      },
+      "imperative": "igraj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "igrat",
+      "present": {
+        "pattern": "an",
+        "stem": "igr"
+      },
+      "participle": {
+        "stem": "igra",
+        "masculine": "igra"
+      },
+      "imperative": "igraj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.21; GT21, str. 78",
+    "transitive": true,
+    "standard": {
+      "lemma": "pitati",
+      "present": {
+        "pattern": "a",
+        "stem": "pit"
+      },
+      "participle": {
+        "stem": "pita",
+        "masculine": "pitao"
+      },
+      "imperative": "pitaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pitat",
+      "present": {
+        "pattern": "an",
+        "stem": "pit"
+      },
+      "participle": {
+        "stem": "pita",
+        "masculine": "pita"
+      },
+      "imperative": "pitaj",
+      "forms": {
+        "pres_3pl": "pitadu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 59; G23, str. 33",
+    "transitive": true,
+    "standard": {
+      "lemma": "moliti",
+      "present": {
+        "pattern": "i",
+        "stem": "mol"
+      },
+      "participle": {
+        "stem": "moli",
+        "masculine": "molio"
+      },
+      "imperative": "moli",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "molit",
+      "present": {
+        "pattern": "in",
+        "stem": "mol"
+      },
+      "participle": {
+        "stem": "moli",
+        "masculine": "molija"
+      },
+      "imperative": "moli",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "T00, str. 115; GJ21, str. 38",
+    "transitive": true,
+    "standard": {
+      "lemma": "tražiti",
+      "present": {
+        "pattern": "i",
+        "stem": "traž"
+      },
+      "participle": {
+        "stem": "traži",
+        "masculine": "tražio"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "iskat",
+      "present": {
+        "pattern": "en",
+        "stem": "išć"
+      },
+      "participle": {
+        "stem": "iska",
+        "masculine": "iska"
+      },
+      "forms": {
+        "pres_3pl": "išću"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "TP15; G23, str. 28",
+    "transitive": true,
+    "standard": {
+      "lemma": "voditi",
+      "present": {
+        "pattern": "i",
+        "stem": "vod"
+      },
+      "participle": {
+        "stem": "vodi",
+        "masculine": "vodio"
+      },
+      "imperative": "vodi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "vodit",
+      "present": {
+        "pattern": "in",
+        "stem": "vod"
+      },
+      "participle": {
+        "stem": "vodi",
+        "masculine": "vodija"
+      },
+      "imperative": "vodi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 18; M17",
+    "transitive": false,
+    "standard": {
+      "lemma": "dolaziti",
+      "present": {
+        "pattern": "i",
+        "stem": "dolaz"
+      },
+      "participle": {
+        "stem": "dolazi",
+        "masculine": "dolazio"
+      },
+      "imperative": "dolazi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "dolazit",
+      "present": {
+        "pattern": "in",
+        "stem": "dolaz"
+      },
+      "participle": {
+        "stem": "dolazi",
+        "masculine": "dolazija"
+      },
+      "imperative": "dolazi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 32",
+    "transitive": false,
+    "standard": {
+      "lemma": "izlaziti",
+      "present": {
+        "pattern": "i",
+        "stem": "izlaz"
+      },
+      "participle": {
+        "stem": "izlazi",
+        "masculine": "izlazio"
+      },
+      "imperative": "izlazi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "izlazit",
+      "present": {
+        "pattern": "in",
+        "stem": "izlaz"
+      },
+      "participle": {
+        "stem": "izlazi",
+        "masculine": "izlazija"
+      },
+      "imperative": "izlazi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 30, 34",
+    "transitive": false,
+    "standard": {
+      "lemma": "krenuti",
+      "present": {
+        "pattern": "e",
+        "stem": "kren"
+      },
+      "participle": {
+        "stem": "krenu",
+        "masculine": "krenuo"
+      },
+      "imperative": "kreni",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "krenut",
+      "present": {
+        "pattern": "en",
+        "stem": "kren"
+      },
+      "participle": {
+        "stem": "kreni",
+        "masculine": "krenija"
+      },
+      "imperative": "kreni",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 56, 62; G23",
+    "transitive": true,
+    "standard": {
+      "lemma": "vratiti",
+      "present": {
+        "pattern": "i",
+        "stem": "vrat"
+      },
+      "participle": {
+        "stem": "vrati",
+        "masculine": "vratio"
+      },
+      "imperative": "vrati",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "vratit",
+      "present": {
+        "pattern": "in",
+        "stem": "vrat"
+      },
+      "participle": {
+        "stem": "vrati",
+        "masculine": "vratija"
+      },
+      "imperative": "vrati",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 5.25; GT21, str. 58, 65",
+    "transitive": false,
+    "standard": {
+      "lemma": "ostati",
+      "present": {
+        "pattern": "e",
+        "stem": "ostan"
+      },
+      "participle": {
+        "stem": "osta",
+        "masculine": "ostao"
+      },
+      "imperative": "ostani",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "ostat",
+      "present": {
+        "pattern": "en",
+        "stem": "ostan"
+      },
+      "participle": {
+        "stem": "osta",
+        "masculine": "osta"
+      },
+      "imperative": "ostani",
+      "forms": {
+        "pres_3pl": "ostanu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "TP15; GT21, str. 58",
+    "transitive": true,
+    "standard": {
+      "lemma": "ostaviti",
+      "present": {
+        "pattern": "i",
+        "stem": "ostav"
+      },
+      "participle": {
+        "stem": "ostavi",
+        "masculine": "ostavio"
+      },
+      "imperative": "ostavi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "ostavit",
+      "present": {
+        "pattern": "in",
+        "stem": "ostav"
+      },
+      "participle": {
+        "stem": "ostavi",
+        "masculine": "ostavija"
+      },
+      "imperative": "ostavi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 30",
+    "transitive": true,
+    "standard": {
+      "lemma": "priznati",
+      "present": {
+        "pattern": "a",
+        "stem": "prizn"
+      },
+      "participle": {
+        "stem": "prizna",
+        "masculine": "priznao"
+      },
+      "imperative": "priznaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "priznat",
+      "present": {
+        "pattern": "an",
+        "stem": "prizn"
+      },
+      "participle": {
+        "stem": "prizna",
+        "masculine": "prizna"
+      },
+      "imperative": "priznaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 28; TP15",
+    "transitive": true,
+    "standard": {
+      "lemma": "naučiti",
+      "present": {
+        "pattern": "i",
+        "stem": "nauč"
+      },
+      "participle": {
+        "stem": "nauči",
+        "masculine": "naučio"
+      },
+      "imperative": "nauči",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "naučit",
+      "present": {
+        "pattern": "in",
+        "stem": "nauč"
+      },
+      "participle": {
+        "stem": "nauči",
+        "masculine": "naučija"
+      },
+      "imperative": "nauči",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 21; T00",
+    "transitive": true,
+    "standard": {
+      "lemma": "nastaviti",
+      "present": {
+        "pattern": "i",
+        "stem": "nastav"
+      },
+      "participle": {
+        "stem": "nastavi",
+        "masculine": "nastavio"
+      },
+      "imperative": "nastavi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "nastavit",
+      "present": {
+        "pattern": "in",
+        "stem": "nastav"
+      },
+      "participle": {
+        "stem": "nastavi",
+        "masculine": "nastavija"
+      },
+      "imperative": "nastavi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G15, str. 85; T00",
+    "transitive": true,
+    "standard": {
+      "lemma": "čuvati",
+      "present": {
+        "pattern": "a",
+        "stem": "čuv"
+      },
+      "participle": {
+        "stem": "čuva",
+        "masculine": "čuvao"
+      },
+      "imperative": "čuvaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "čuvat",
+      "present": {
+        "pattern": "an",
+        "stem": "čuv"
+      },
+      "participle": {
+        "stem": "čuva",
+        "masculine": "čuva"
+      },
+      "imperative": "čuvaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 25; TP15",
+    "transitive": false,
+    "standard": {
+      "lemma": "spavati",
+      "present": {
+        "pattern": "a",
+        "stem": "spav"
+      },
+      "participle": {
+        "stem": "spava",
+        "masculine": "spavao"
+      },
+      "imperative": "spavaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "spavat",
+      "present": {
+        "pattern": "an",
+        "stem": "spav"
+      },
+      "participle": {
+        "stem": "spava",
+        "masculine": "spava"
+      },
+      "imperative": "spavaj",
+      "forms": {
+        "pres_3pl": "spavaju"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 30; TP15",
+    "transitive": true,
+    "standard": {
+      "lemma": "poslati",
+      "present": {
+        "pattern": "e",
+        "stem": "pošalj"
+      },
+      "participle": {
+        "stem": "posla",
+        "masculine": "poslao"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "poslat",
+      "present": {
+        "pattern": "en",
+        "stem": "pošaj"
+      },
+      "participle": {
+        "stem": "posla",
+        "masculine": "posla"
+      },
+      "forms": {
+        "pres_3pl": "pošaju"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 68",
+    "transitive": true,
+    "standard": {
+      "lemma": "slati",
+      "present": {
+        "pattern": "e",
+        "stem": "šalj"
+      },
+      "participle": {
+        "stem": "sla",
+        "masculine": "slao"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "slat",
+      "present": {
+        "pattern": "en",
+        "stem": "šaj"
+      },
+      "participle": {
+        "stem": "sla",
+        "masculine": "sla"
+      },
+      "forms": {
+        "pres_3pl": "šaju"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 13; G15",
+    "transitive": false,
+    "standard": {
+      "lemma": "padati",
+      "present": {
+        "pattern": "a",
+        "stem": "pad"
+      },
+      "participle": {
+        "stem": "pada",
+        "masculine": "padao"
+      },
+      "imperative": "padaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "padat",
+      "present": {
+        "pattern": "an",
+        "stem": "pad"
+      },
+      "participle": {
+        "stem": "pada",
+        "masculine": "pada"
+      },
+      "imperative": "padaj",
+      "forms": {
+        "pres_3pl": "padadu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 28",
+    "transitive": true,
+    "standard": {
+      "lemma": "paziti",
+      "present": {
+        "pattern": "i",
+        "stem": "paz"
+      },
+      "participle": {
+        "stem": "pazi",
+        "masculine": "pazio"
+      },
+      "imperative": "pazi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pazit",
+      "present": {
+        "pattern": "in",
+        "stem": "paz"
+      },
+      "participle": {
+        "stem": "pazi",
+        "masculine": "pazija"
+      },
+      "imperative": "pazi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 74; TR08",
+    "transitive": true,
+    "standard": {
+      "lemma": "slušati",
+      "present": {
+        "pattern": "a",
+        "stem": "sluš"
+      },
+      "participle": {
+        "stem": "sluša",
+        "masculine": "slušao"
+      },
+      "imperative": "slušaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "slušat",
+      "present": {
+        "pattern": "an",
+        "stem": "sluš"
+      },
+      "participle": {
+        "stem": "sluša",
+        "masculine": "sluša"
+      },
+      "imperative": "slušaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "B21; G23, str. 42",
+    "transitive": true,
+    "standard": {
+      "lemma": "platiti",
+      "present": {
+        "pattern": "i",
+        "stem": "plat"
+      },
+      "participle": {
+        "stem": "plati",
+        "masculine": "platio"
+      },
+      "imperative": "plati",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "platit",
+      "present": {
+        "pattern": "in",
+        "stem": "plat"
+      },
+      "participle": {
+        "stem": "plati",
+        "masculine": "platija"
+      },
+      "imperative": "plati",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 36; TP15",
+    "transitive": true,
+    "standard": {
+      "lemma": "voziti",
+      "present": {
+        "pattern": "i",
+        "stem": "voz"
+      },
+      "participle": {
+        "stem": "vozi",
+        "masculine": "vozio"
+      },
+      "imperative": "vozi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "vozit",
+      "present": {
+        "pattern": "in",
+        "stem": "voz"
+      },
+      "participle": {
+        "stem": "vozi",
+        "masculine": "vozija"
+      },
+      "imperative": "vozi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17, str. 6–13; D08",
+    "reflexive": true,
+    "transitive": false,
+    "standard": {
+      "lemma": "sjećati se",
+      "present": {
+        "pattern": "a",
+        "stem": "sjeć"
+      },
+      "participle": {
+        "stem": "sjeća",
+        "masculine": "sjećao"
+      },
+      "imperative": "sjećaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "sićat se",
+      "present": {
+        "pattern": "an",
+        "stem": "sić"
+      },
+      "participle": {
+        "stem": "sića",
+        "masculine": "sića"
+      },
+      "imperative": "sjećaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17; G23, str. 28",
+    "reflexive": true,
+    "transitive": false,
+    "standard": {
+      "lemma": "sjetiti se",
+      "present": {
+        "pattern": "i",
+        "stem": "sjet"
+      },
+      "participle": {
+        "stem": "sjeti",
+        "masculine": "sjetio"
+      },
+      "imperative": "sjeti",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "sitit se",
+      "present": {
+        "pattern": "in",
+        "stem": "sit"
+      },
+      "participle": {
+        "stem": "siti",
+        "masculine": "sitija"
+      },
+      "imperative": "siti",
+      "forms": {
+        "pres_3pl": "site"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, str. 41; GT21, str. 61",
+    "reflexive": true,
+    "transitive": false,
+    "standard": {
+      "lemma": "događati se",
+      "present": {
+        "pattern": "a",
+        "stem": "događ"
+      },
+      "participle": {
+        "stem": "događa",
+        "masculine": "događao"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "dogajat se",
+      "present": {
+        "pattern": "an",
+        "stem": "dogaj"
+      },
+      "participle": {
+        "stem": "dogaja",
+        "masculine": "dogaja"
+      },
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 18",
+    "transitive": true,
+    "standard": {
+      "lemma": "priključiti",
+      "present": {
+        "pattern": "i",
+        "stem": "priključ"
+      },
+      "participle": {
+        "stem": "priključi",
+        "masculine": "priključio"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "prikjučit",
+      "present": {
+        "pattern": "in",
+        "stem": "prikjuč"
+      },
+      "participle": {
+        "stem": "prikjuči",
+        "masculine": "prikjučija"
+      },
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G15, str. 92",
+    "transitive": false,
+    "standard": {
+      "lemma": "razgovarati",
+      "present": {
+        "pattern": "a",
+        "stem": "razgovar"
+      },
+      "participle": {
+        "stem": "razgovara",
+        "masculine": "razgovarao"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "razgovarat",
+      "present": {
+        "pattern": "an",
+        "stem": "razgovar"
+      },
+      "participle": {
+        "stem": "razgovara",
+        "masculine": "razgovara"
+      },
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 18",
+    "transitive": true,
+    "standard": {
+      "lemma": "zaboravljati",
+      "present": {
+        "pattern": "a",
+        "stem": "zaboravlj"
+      },
+      "participle": {
+        "stem": "zaboravlja",
+        "masculine": "zaboravljao"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "zaboravjat",
+      "present": {
+        "pattern": "an",
+        "stem": "zaboravj"
+      },
+      "participle": {
+        "stem": "zaboravja",
+        "masculine": "zaboravja"
+      },
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "TR08; redoviti obrazac",
+    "transitive": true,
+    "standard": {
+      "lemma": "zaboraviti",
+      "present": {
+        "pattern": "i",
+        "stem": "zaborav"
+      },
+      "participle": {
+        "stem": "zaboravi",
+        "masculine": "zaboravio"
+      },
+      "imperative": "zaboravi",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "zaboravit",
+      "present": {
+        "pattern": "in",
+        "stem": "zaborav"
+      },
+      "participle": {
+        "stem": "zaboravi",
+        "masculine": "zaboravija"
+      },
+      "imperative": "zaboravi",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 30",
+    "transitive": true,
+    "standard": {
+      "lemma": "prodavati",
+      "present": {
+        "pattern": "a",
+        "stem": "prodav"
+      },
+      "participle": {
+        "stem": "prodava",
+        "masculine": "prodavao"
+      },
+      "imperative": "prodavaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "prodavat",
+      "present": {
+        "pattern": "an",
+        "stem": "prodav"
+      },
+      "participle": {
+        "stem": "prodava",
+        "masculine": "prodava"
+      },
+      "imperative": "prodavaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17; G23, str. 26",
+    "transitive": true,
+    "standard": {
+      "lemma": "pušiti",
+      "present": {
+        "pattern": "i",
+        "stem": "puš"
+      },
+      "participle": {
+        "stem": "puši",
+        "masculine": "pušio"
+      },
+      "imperative": "puši",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pušit",
+      "present": {
+        "pattern": "in",
+        "stem": "puš"
+      },
+      "participle": {
+        "stem": "puši",
+        "masculine": "pušija"
+      },
+      "imperative": "puši",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 16; M17",
+    "transitive": false,
+    "standard": {
+      "lemma": "šetati",
+      "present": {
+        "pattern": "a",
+        "stem": "šet"
+      },
+      "participle": {
+        "stem": "šeta",
+        "masculine": "šetao"
+      },
+      "imperative": "šetaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "šetat",
+      "present": {
+        "pattern": "an",
+        "stem": "šet"
+      },
+      "participle": {
+        "stem": "šeta",
+        "masculine": "šeta"
+      },
+      "imperative": "šetaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 16; M17",
+    "reflexive": true,
+    "transitive": false,
+    "standard": {
+      "lemma": "šetati se",
+      "present": {
+        "pattern": "a",
+        "stem": "šet"
+      },
+      "participle": {
+        "stem": "šeta",
+        "masculine": "šetao"
+      },
+      "imperative": "šetaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "šetat se",
+      "present": {
+        "pattern": "an",
+        "stem": "šet"
+      },
+      "participle": {
+        "stem": "šeta",
+        "masculine": "šeta"
+      },
+      "imperative": "šetaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17; redoviti obrazac",
+    "transitive": false,
+    "standard": {
+      "lemma": "plivati",
+      "present": {
+        "pattern": "a",
+        "stem": "pliv"
+      },
+      "participle": {
+        "stem": "pliva",
+        "masculine": "plivao"
+      },
+      "imperative": "plivaj",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "plivat",
+      "present": {
+        "pattern": "an",
+        "stem": "pliv"
+      },
+      "participle": {
+        "stem": "pliva",
+        "masculine": "pliva"
+      },
+      "imperative": "plivaj",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "M17; G23, str. 36",
+    "transitive": false,
+    "standard": {
+      "lemma": "trčati",
+      "present": {
+        "pattern": "i",
+        "stem": "trč"
+      },
+      "participle": {
+        "stem": "trča",
+        "masculine": "trčao"
+      },
+      "imperative": "trči",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "trčat",
+      "present": {
+        "pattern": "in",
+        "stem": "trč"
+      },
+      "participle": {
+        "stem": "trča",
+        "masculine": "trča"
+      },
+      "imperative": "trči",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 26, 36; redoviti obrazac",
+    "transitive": true,
+    "standard": {
+      "lemma": "zatvoriti",
+      "present": {
+        "pattern": "i",
+        "stem": "zatvor"
+      },
+      "participle": {
+        "stem": "zatvori",
+        "masculine": "zatvorio"
+      },
+      "imperative": "zatvori",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "zatvorit",
+      "present": {
+        "pattern": "in",
+        "stem": "zatvor"
+      },
+      "participle": {
+        "stem": "zatvori",
+        "masculine": "zatvorija"
+      },
+      "imperative": "zatvori",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 18; redoviti obrazac",
+    "transitive": true,
+    "standard": {
+      "lemma": "objasniti",
+      "present": {
+        "pattern": "i",
+        "stem": "objasn"
+      },
+      "participle": {
+        "stem": "objasni",
+        "masculine": "objasnio"
+      },
+      "imperative": "objasni",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "objasnit",
+      "present": {
+        "pattern": "in",
+        "stem": "objasn"
+      },
+      "participle": {
+        "stem": "objasni",
+        "masculine": "objasnija"
+      },
+      "imperative": "objasni",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, str. 46; TP15",
+    "transitive": true,
+    "standard": {
+      "lemma": "razbiti",
+      "present": {
+        "pattern": "e",
+        "stem": "razbij"
+      },
+      "participle": {
+        "stem": "razbi",
+        "masculine": "razbio"
+      },
+      "imperative": "razbij",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "razbit",
+      "participle": {
+        "stem": "razbi",
+        "masculine": "razbija"
+      },
+      "imperative": "razbij",
+      "forms": {
+        "pres_3pl": "razbiju",
+        "pres_2sg": "razbiješ",
+        "pres_3sg": "razbije",
+        "pres_1pl": "razbijemo",
+        "pres_2pl": "razbijete"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, str. 43; G23, str. 30",
+    "transitive": true,
+    "standard": {
+      "lemma": "uhvatiti",
+      "present": {
+        "pattern": "i",
+        "stem": "uhvat"
+      },
+      "participle": {
+        "stem": "uhvati",
+        "masculine": "uhvatio"
+      },
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "uvatit",
+      "present": {
+        "pattern": "in",
+        "stem": "uvat"
+      },
+      "participle": {
+        "stem": "uvati",
+        "masculine": "uvatija"
+      },
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 18; G15, str. 93",
+    "transitive": true,
+    "standard": {
+      "lemma": "dizati",
+      "present": {
+        "pattern": "e",
+        "stem": "diž"
+      },
+      "participle": {
+        "stem": "diza",
+        "masculine": "dizao"
+      },
+      "imperative": "diži",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "dizat",
+      "present": {
+        "pattern": "en",
+        "stem": "diž"
+      },
+      "participle": {
+        "stem": "diza",
+        "masculine": "diza"
+      },
+      "imperative": "diži",
+      "forms": {
+        "pres_3pl": "dižedu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 53; GJ21, § 5.24; G23, str. 13",
+    "transitive": true,
+    "standard": {
+      "lemma": "početi",
+      "present": {
+        "pattern": "e",
+        "stem": "počn"
+      },
+      "participle": {
+        "stem": "poče",
+        "masculine": "počeo"
+      },
+      "imperative": "počni"
+    },
+    "dialect": {
+      "lemma": "počet",
+      "present": {
+        "pattern": "en",
+        "stem": "počn"
+      },
+      "participle": {
+        "stem": "poče",
+        "masculine": "počeja"
+      },
+      "imperative": "počni"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 71; GJ21, § 5.25",
+    "transitive": true,
+    "standard": {
+      "lemma": "dobiti",
+      "present": {
+        "pattern": "e",
+        "stem": "dobij"
+      },
+      "participle": {
+        "stem": "dobi",
+        "masculine": "dobio"
+      },
+      "imperative": "dobij"
+    },
+    "dialect": {
+      "lemma": "dobit",
+      "context": {
+        "dobit": "infinitive"
+      },
+      "present": {
+        "pattern": "en",
+        "stem": "dobij"
+      },
+      "participle": {
+        "stem": "dobi",
+        "masculine": "dobija"
+      },
+      "imperative": "dobij"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 57–58; B21",
+    "transitive": true,
+    "standard": {
+      "lemma": "pomoći",
+      "context": {
+        "pomoći": "infinitive"
+      },
+      "present": {
+        "pattern": "e",
+        "stem": "pomogn"
+      },
+      "participle": {
+        "stem": "pomog",
+        "masculine": "pomogao"
+      },
+      "imperative": "pomogni",
+      "forms": {
+        "past_f": "pomogla",
+        "past_n": "pomoglo",
+        "past_mpl": "pomogli",
+        "past_fpl": "pomogle",
+        "past_npl": "pomogla"
+      }
+    },
+    "dialect": {
+      "lemma": "pomoć",
+      "context": {
+        "pomoć": "infinitive"
+      },
+      "present": {
+        "pattern": "en",
+        "stem": "pomogn"
+      },
+      "participle": {
+        "stem": "pomog",
+        "masculine": "pomoga"
+      },
+      "imperative": "pomogni",
+      "forms": {
+        "past_f": "pomogla",
+        "past_n": "pomoglo",
+        "past_mpl": "pomogli",
+        "past_fpl": "pomogle",
+        "past_npl": "pomogla"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, §§ 5.21, 5.22; G23, str. 30",
+    "transitive": true,
+    "standard": {
+      "lemma": "piti",
+      "present": {
+        "pattern": "e",
+        "stem": "pij"
+      },
+      "participle": {
+        "stem": "pi",
+        "masculine": "pio"
+      },
+      "imperative": "pij"
+    },
+    "dialect": {
+      "lemma": "pit",
+      "present": {
+        "pattern": "en",
+        "stem": "pij"
+      },
+      "participle": {
+        "stem": "pi",
+        "masculine": "pija"
+      },
+      "imperative": "pij"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 36; TP15; obrazac redovitoga prezenta",
+    "transitive": true,
+    "standard": {
+      "lemma": "prati",
+      "context": {
+        "prati": "infinitive"
+      },
+      "present": {
+        "pattern": "e",
+        "stem": "per"
+      },
+      "participle": {
+        "stem": "pra",
+        "masculine": "prao"
+      },
+      "imperative": "peri"
+    },
+    "dialect": {
+      "lemma": "prat",
+      "present": {
+        "pattern": "en",
+        "stem": "per"
+      },
+      "participle": {
+        "stem": "pra",
+        "masculine": "pra"
+      },
+      "imperative": "peri"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 64; G15, str. 86",
+    "transitive": true,
+    "standard": {
+      "lemma": "naći",
+      "present": {
+        "pattern": "e",
+        "stem": "nađ"
+      },
+      "imperative": "nađi"
+    },
+    "dialect": {
+      "lemma": "nać",
+      "present": {
+        "pattern": "en",
+        "stem": "najd"
+      },
+      "imperative": "najdi"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21, str. 67, 69; G23, str. 30",
+    "transitive": true,
+    "standard": {
+      "lemma": "dati",
+      "forms": {
+        "pres_2sg": "daš",
+        "pres_3sg": "da",
+        "pres_1pl": "damo",
+        "pres_2pl": "date",
+        "pres_3pl": "daju",
+        "past_f": "dala",
+        "past_n": "dalo",
+        "past_mpl": "dali",
+        "past_fpl": "dale",
+        "past_npl": "dala",
+        "imp_2sg": "daj",
+        "imp_1pl": "dajmo",
+        "imp_2pl": "dajte"
+      }
+    },
+    "dialect": {
+      "lemma": "dat",
+      "forms": {
+        "pres_2sg": "daš",
+        "pres_3sg": "da",
+        "pres_1pl": "damo",
+        "pres_2pl": "date",
+        "pres_3pl": [
+          "dadu",
+          "daju"
+        ],
+        "past_f": "dala",
+        "past_n": "dalo",
+        "past_mpl": "dali",
+        "past_fpl": "dale",
+        "past_npl": "dala",
+        "imp_2sg": "daj",
+        "imp_1pl": "dajmo",
+        "imp_2pl": "dajte"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 5.6; G23, str. 18–25",
+    "standard": {
+      "lemma": "godina",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "godina",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 5.3; G23, str. 25",
+    "standard": {
+      "lemma": "žena",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "žena",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15, str. 84; G14, str. 66",
+    "standard": {
+      "lemma": "voda",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "voda",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 5.10; G23, str. 25",
+    "standard": {
+      "lemma": "kuća",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "kuća",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 65–66; G23, str. 36; G15, str. 89",
+    "standard": {
+      "lemma": "ruka",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "ruci",
+        "loc_sg": "ruci",
+        "gen_pl": "ruku"
+      }
+    },
+    "dialect": {
+      "lemma": "ruka",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {
+        "dat_sg": "ruki",
+        "loc_sg": "ruki"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 65–66; G23, str. 36; G15, str. 89",
+    "standard": {
+      "lemma": "noga",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "nozi",
+        "loc_sg": "nozi",
+        "gen_pl": "nogu"
+      }
+    },
+    "dialect": {
+      "lemma": "noga",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {
+        "dat_sg": "nogi",
+        "loc_sg": "nogi"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 65–66; G23, str. 36",
+    "standard": {
+      "lemma": "glava",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "glava",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15, str. 101; G23, str. 17",
+    "standard": {
+      "lemma": "bura",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "bura",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 14, 33",
+    "standard": {
+      "lemma": "riba",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "riba",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G14, str. 56; G23, str. 31",
+    "standard": {
+      "lemma": "škola",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "škula",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 55; G14, str. 66",
+    "standard": {
+      "lemma": "crkva",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "crikva",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 57–58; obrazac i-vrste",
+    "standard": {
+      "lemma": "pomoć",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "pomoći",
+        "dat_sg": "pomoći",
+        "acc_sg": "pomoć",
+        "loc_sg": "pomoći",
+        "ins_sg": "pomoći"
+      }
+    },
+    "dialect": {
+      "lemma": "pomoć",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "pomoći",
+        "dat_sg": "pomoći",
+        "acc_sg": "pomoć",
+        "loc_sg": "pomoći",
+        "ins_sg": "pomoći"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 37; G15, str. 86",
+    "standard": {
+      "lemma": "želja",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "žeja",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 37",
+    "standard": {
+      "lemma": "volja",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "voja",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 37; G14, str. 54",
+    "standard": {
+      "lemma": "zemlja",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "zemja",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 30",
+    "standard": {
+      "lemma": "cijena",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "cina",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 81",
+    "standard": {
+      "lemma": "strana",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "banda",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 80",
+    "standard": {
+      "lemma": "povrće",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "povrća",
+        "dat_sg": "povrću",
+        "acc_sg": "povrće",
+        "loc_sg": "povrću",
+        "ins_sg": "povrćem"
+      }
+    },
+    "dialect": {
+      "lemma": "verdura",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23; redoviti obrazac",
+    "standard": {
+      "lemma": "stranica",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "stranica",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "T00; R25",
+    "standard": {
+      "lemma": "stijena",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "stina",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 4.2",
+    "standard": {
+      "lemma": "zvijezda",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "zvizda",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 16, 25",
+    "standard": {
+      "lemma": "sezona",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "štađun",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "štađuna",
+        "dat_sg": "štađunu",
+        "acc_sg": "štađun",
+        "loc_sg": "štađunu",
+        "ins_sg": "štađunon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21; redoviti obrazac",
+    "standard": {
+      "lemma": "red",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "reda",
+        "dat_sg": "redu",
+        "acc_sg": "red",
+        "loc_sg": "redu",
+        "ins_sg": "redom",
+        "nom_pl": "redovi",
+        "gen_pl": "redova",
+        "dat_pl": "redovima",
+        "acc_pl": "redove",
+        "voc_pl": "redovi",
+        "loc_pl": "redovima",
+        "ins_pl": "redovima"
+      }
+    },
+    "dialect": {
+      "lemma": "red",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "reda",
+        "dat_sg": "redu",
+        "acc_sg": "red",
+        "loc_sg": "redu",
+        "ins_sg": "redon",
+        "nom_pl": "redi",
+        "gen_pl": "redi",
+        "dat_pl": "redima",
+        "acc_pl": "rede",
+        "voc_pl": "redi",
+        "loc_pl": "redima",
+        "ins_pl": "redima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 60, 67; G23, str. 18",
+    "standard": {
+      "lemma": "stol",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "stola",
+        "dat_sg": "stolu",
+        "acc_sg": "stol",
+        "loc_sg": "stolu",
+        "ins_sg": "stolom",
+        "nom_pl": "stolovi",
+        "gen_pl": "stolova",
+        "dat_pl": "stolovima",
+        "acc_pl": "stolove",
+        "voc_pl": "stolovi",
+        "loc_pl": "stolovima",
+        "ins_pl": "stolovima"
+      }
+    },
+    "dialect": {
+      "lemma": "stol",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "stola",
+        "dat_sg": "stolu",
+        "acc_sg": "stol",
+        "loc_sg": "stolu",
+        "ins_sg": "stolon",
+        "nom_pl": "stoli",
+        "gen_pl": "stoli",
+        "dat_pl": "stolima",
+        "acc_pl": "stole",
+        "voc_pl": "stoli",
+        "loc_pl": "stolima",
+        "ins_pl": "stolima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15, str. 100",
+    "standard": {
+      "lemma": "račun",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "računa",
+        "dat_sg": "računu",
+        "acc_sg": "račun",
+        "loc_sg": "računu",
+        "ins_sg": "računom"
+      }
+    },
+    "dialect": {
+      "lemma": "konat",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "konata",
+        "dat_sg": "konatu",
+        "acc_sg": "konat",
+        "loc_sg": "konatu",
+        "ins_sg": "konaton"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 61, 70",
+    "standard": {
+      "lemma": "ručak",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "ručka",
+        "dat_sg": "ručku",
+        "acc_sg": "ručak",
+        "loc_sg": "ručku",
+        "ins_sg": "ručkom"
+      }
+    },
+    "dialect": {
+      "lemma": "obid",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "obida",
+        "dat_sg": "obidu",
+        "acc_sg": "obid",
+        "loc_sg": "obidu",
+        "ins_sg": "obidon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 14",
+    "standard": {
+      "lemma": "snijeg",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "snijega",
+        "dat_sg": "snijegu",
+        "acc_sg": "snijeg",
+        "loc_sg": "snijegu",
+        "ins_sg": "snijegom"
+      }
+    },
+    "dialect": {
+      "lemma": "snig",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "sniga",
+        "dat_sg": "snigu",
+        "acc_sg": "snig",
+        "loc_sg": "snigu",
+        "ins_sg": "snigon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 12",
+    "standard": {
+      "lemma": "vjetar",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "vjetra",
+        "dat_sg": "vjetru",
+        "acc_sg": "vjetar",
+        "loc_sg": "vjetru",
+        "ins_sg": "vjetrom"
+      }
+    },
+    "dialect": {
+      "lemma": "vitar",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "vitra",
+        "dat_sg": "vitru",
+        "acc_sg": "vitar",
+        "loc_sg": "vitru",
+        "ins_sg": "vitron"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 17, 26",
+    "standard": {
+      "lemma": "svijet",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "svijeta",
+        "dat_sg": "svijetu",
+        "acc_sg": "svijet",
+        "loc_sg": "svijetu",
+        "ins_sg": "svijetom"
+      }
+    },
+    "dialect": {
+      "lemma": "svit",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "svita",
+        "dat_sg": "svitu",
+        "acc_sg": "svit",
+        "loc_sg": "svitu",
+        "ins_sg": "sviton"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15, str. 91",
+    "standard": {
+      "lemma": "mjesec",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "mjeseca",
+        "dat_sg": "mjesecu",
+        "acc_sg": "mjesec",
+        "loc_sg": "mjesecu",
+        "ins_sg": "mjesecom"
+      }
+    },
+    "dialect": {
+      "lemma": "misec",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "miseca",
+        "dat_sg": "misecu",
+        "acc_sg": "misec",
+        "loc_sg": "misecu",
+        "ins_sg": "misecon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 80",
+    "standard": {
+      "lemma": "tjedan",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "tjedna",
+        "dat_sg": "tjednu",
+        "acc_sg": "tjedan",
+        "loc_sg": "tjednu",
+        "ins_sg": "tjednom",
+        "nom_pl": "tjedni",
+        "gen_pl": "tjedana",
+        "dat_pl": "tjednima",
+        "acc_pl": "tjedne",
+        "voc_pl": "tjedni",
+        "loc_pl": "tjednima",
+        "ins_pl": "tjednima"
+      }
+    },
+    "dialect": {
+      "lemma": "šetemana",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 52; G23, str. 31",
+    "standard": {
+      "lemma": "grad",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "grada",
+        "dat_sg": "gradu",
+        "acc_sg": "grad",
+        "loc_sg": "gradu",
+        "ins_sg": "gradom"
+      }
+    },
+    "dialect": {
+      "lemma": "grad",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "grada",
+        "dat_sg": "gradu",
+        "acc_sg": "grad",
+        "loc_sg": "gradu",
+        "ins_sg": "gradon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21; G23",
+    "standard": {
+      "lemma": "život",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "života",
+        "dat_sg": "životu",
+        "acc_sg": "život",
+        "loc_sg": "životu",
+        "ins_sg": "životom",
+        "nom_pl": "životi",
+        "gen_pl": "života",
+        "dat_pl": "životima",
+        "acc_pl": "živote",
+        "voc_pl": "životi",
+        "loc_pl": "životima",
+        "ins_pl": "životima"
+      }
+    },
+    "dialect": {
+      "lemma": "život",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "života",
+        "dat_sg": "životu",
+        "acc_sg": "život",
+        "loc_sg": "životu",
+        "ins_sg": "životon",
+        "nom_pl": "životi",
+        "gen_pl": "životi",
+        "dat_pl": "životima",
+        "acc_pl": "živote",
+        "voc_pl": "životi",
+        "loc_pl": "životima",
+        "ins_pl": "životima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 61",
+    "standard": {
+      "lemma": "prijateljica",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "prijatejica",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 78; R25",
+    "standard": {
+      "lemma": "susjed",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "susjeda",
+        "dat_sg": "susjedu",
+        "acc_sg": "susjeda",
+        "loc_sg": "susjedu",
+        "ins_sg": "susjedom",
+        "nom_pl": "susjedi",
+        "gen_pl": "susjeda",
+        "dat_pl": "susjedima",
+        "acc_pl": "susjede",
+        "voc_pl": "susjedi",
+        "loc_pl": "susjedima",
+        "ins_pl": "susjedima"
+      }
+    },
+    "dialect": {
+      "lemma": "susid",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "gen_sg": "susida",
+        "dat_sg": "susidu",
+        "acc_sg": "susida",
+        "loc_sg": "susidu",
+        "ins_sg": "susidon",
+        "nom_pl": "susidi",
+        "gen_pl": "susidi",
+        "dat_pl": "susidima",
+        "acc_pl": "suside",
+        "voc_pl": "susidi",
+        "loc_pl": "susidima",
+        "ins_pl": "susidima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 78; G23, str. 19",
+    "standard": {
+      "lemma": "susjeda",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "susida",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 62; G14, str. 53",
+    "standard": {
+      "lemma": "staklo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "stakla",
+        "dat_sg": "staklu",
+        "acc_sg": "staklo",
+        "loc_sg": "staklu",
+        "ins_sg": "staklom",
+        "nom_pl": "stakla",
+        "gen_pl": "stakala",
+        "dat_pl": "staklima",
+        "acc_pl": "stakla",
+        "voc_pl": "stakla",
+        "loc_pl": "staklima",
+        "ins_pl": "staklima"
+      }
+    },
+    "dialect": {
+      "lemma": "caklo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "cakla",
+        "dat_sg": "caklu",
+        "acc_sg": "caklo",
+        "loc_sg": "caklu",
+        "ins_sg": "caklon",
+        "nom_pl": "cakla",
+        "gen_pl": "cakal",
+        "dat_pl": "caklima",
+        "acc_pl": "cakla",
+        "voc_pl": "cakla",
+        "loc_pl": "caklima",
+        "ins_pl": "caklima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 5.2; G23, str. 31",
+    "standard": {
+      "lemma": "ulje",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "ulja",
+        "dat_sg": "ulju",
+        "acc_sg": "ulje",
+        "loc_sg": "ulju",
+        "ins_sg": "uljem"
+      }
+    },
+    "dialect": {
+      "lemma": "uje",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "uja",
+        "dat_sg": "uju",
+        "acc_sg": "uje",
+        "loc_sg": "uju",
+        "ins_sg": [
+          "ujen",
+          "ujon"
+        ]
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 4.2; GT21, str. 56",
+    "standard": {
+      "lemma": "ljeto",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "ljeta",
+        "dat_sg": "ljetu",
+        "acc_sg": "ljeto",
+        "loc_sg": "ljetu",
+        "ins_sg": "ljetom",
+        "nom_pl": "ljeta",
+        "gen_pl": "ljeta",
+        "dat_pl": "ljetima",
+        "acc_pl": "ljeta",
+        "voc_pl": "ljeta",
+        "loc_pl": "ljetima",
+        "ins_pl": "ljetima"
+      }
+    },
+    "dialect": {
+      "lemma": "lito",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "lita",
+        "dat_sg": "litu",
+        "acc_sg": "lito",
+        "loc_sg": "litu",
+        "ins_sg": "liton",
+        "nom_pl": "lita",
+        "gen_pl": "liti",
+        "dat_pl": "litima",
+        "acc_pl": "lita",
+        "voc_pl": "lita",
+        "loc_pl": "litima",
+        "ins_pl": "litima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 4.2; GT21, str. 53",
+    "standard": {
+      "lemma": "tijelo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "tijela",
+        "dat_sg": "tijelu",
+        "acc_sg": "tijelo",
+        "loc_sg": "tijelu",
+        "ins_sg": "tijelom",
+        "nom_pl": "tijela",
+        "gen_pl": "tijela",
+        "dat_pl": "tijelima",
+        "acc_pl": "tijela",
+        "voc_pl": "tijela",
+        "loc_pl": "tijelima",
+        "ins_pl": "tijelima"
+      }
+    },
+    "dialect": {
+      "lemma": "tilo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "tila",
+        "dat_sg": "tilu",
+        "acc_sg": "tilo",
+        "loc_sg": "tilu",
+        "ins_sg": "tilon",
+        "nom_pl": "tila",
+        "gen_pl": "tili",
+        "dat_pl": "tilima",
+        "acc_pl": "tila",
+        "voc_pl": "tila",
+        "loc_pl": "tilima",
+        "ins_pl": "tilima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21, str. 58; G13",
+    "standard": {
+      "lemma": "svjetlo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "svjetla",
+        "dat_sg": "svjetlu",
+        "acc_sg": "svjetlo",
+        "loc_sg": "svjetlu",
+        "ins_sg": "svjetlom",
+        "nom_pl": "svjetla",
+        "gen_pl": "svjetala",
+        "dat_pl": "svjetlima",
+        "acc_pl": "svjetla",
+        "voc_pl": "svjetla",
+        "loc_pl": "svjetlima",
+        "ins_pl": "svjetlima"
+      }
+    },
+    "dialect": {
+      "lemma": "svitlo",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "svitla",
+        "dat_sg": "svitlu",
+        "acc_sg": "svitlo",
+        "loc_sg": "svitlu",
+        "ins_sg": "svitlon",
+        "nom_pl": "svitla",
+        "gen_pl": "svital",
+        "dat_pl": "svitlima",
+        "acc_pl": "svitla",
+        "voc_pl": "svitla",
+        "loc_pl": "svitlima",
+        "ins_pl": "svitlima"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 18",
+    "standard": {
+      "lemma": "groblje",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "groblja",
+        "dat_sg": "groblju",
+        "acc_sg": "groblje",
+        "loc_sg": "groblju",
+        "ins_sg": "grobljem"
+      }
+    },
+    "dialect": {
+      "lemma": "grobje",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "grobja",
+        "dat_sg": "grobju",
+        "acc_sg": "grobje",
+        "loc_sg": "grobju",
+        "ins_sg": "grobjen"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23, str. 12, 31; G13",
+    "standard": {
+      "lemma": "more",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mora",
+        "dat_sg": "moru",
+        "acc_sg": "more",
+        "loc_sg": "moru",
+        "ins_sg": "morem",
+        "nom_pl": "mora"
+      }
+    },
+    "dialect": {
+      "lemma": "more",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "mora",
+        "dat_sg": "moru",
+        "acc_sg": "more",
+        "loc_sg": "moru",
+        "ins_sg": "morem",
+        "nom_pl": "mora"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, § 5.2; redoviti obrazac",
+    "standard": {
+      "lemma": "radio",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "radija",
+        "dat_sg": "radiju",
+        "acc_sg": "radio",
+        "loc_sg": "radiju",
+        "ins_sg": "radijem"
+      }
+    },
+    "dialect": {
+      "lemma": "radio",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "radija",
+        "dat_sg": "radiju",
+        "acc_sg": "radio",
+        "loc_sg": "radiju",
+        "ins_sg": "radijon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15, str. 90",
+    "standard": {
+      "lemma": "cvijeće",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "cvijeća",
+        "dat_sg": "cvijeću",
+        "acc_sg": "cvijeće",
+        "loc_sg": "cvijeću",
+        "ins_sg": "cvijećem"
+      }
+    },
+    "dialect": {
+      "lemma": "cviće",
+      "gender": "n",
+      "forms": {
+        "gen_sg": "cvića",
+        "dat_sg": "cviću",
+        "acc_sg": "cviće",
+        "loc_sg": "cviću",
+        "ins_sg": "cvićen"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 36; G13",
+    "standard": {
+      "lemma": "ljubav",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "ljubavi",
+        "dat_sg": "ljubavi",
+        "acc_sg": "ljubav",
+        "loc_sg": "ljubavi",
+        "ins_sg": "ljubavlju"
+      }
+    },
+    "dialect": {
+      "lemma": "jubav",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "jubavi",
+        "dat_sg": "jubavi",
+        "acc_sg": "jubav",
+        "loc_sg": "jubavi",
+        "ins_sg": "jubavon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21, str. 37; VB23",
+    "standard": {
+      "lemma": "nevolja",
+      "gender": "f",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "nevoja",
+      "gender": "f",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; G23, str. 14",
+    "standard": {
+      "lemma": "prvi",
+      "stem": "prv",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "prvi",
+          "prvi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "prvi",
+      "stem": "prv",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "prvi",
+          "prvi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; GT21, str. 58",
+    "standard": {
+      "lemma": "drugi",
+      "stem": "drug",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "drugi",
+          "drugi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "drugi",
+      "stem": "drug",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "drugi",
+          "drugi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; GT21, str. 78",
+    "standard": {
+      "lemma": "mlad",
+      "stem": "mlad",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "mlad",
+          "mladi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "mlad",
+      "stem": "mlad",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "mlad",
+          "mladi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10",
+    "standard": {
+      "lemma": "drag",
+      "stem": "drag",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "drag",
+          "dragi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "drag",
+      "stem": "drag",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "drag",
+          "dragi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; redoviti obrazac",
+    "standard": {
+      "lemma": "dug",
+      "stem": "dug",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "dug",
+          "dugi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "dug",
+      "stem": "dug",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "dug",
+          "dugi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GT21, str. 77; GJ21, § 4.2",
+    "standard": {
+      "lemma": "sretan",
+      "stem": "sretn",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "sretan",
+          "sretni"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "sritan",
+      "stem": "sritn",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "sritan",
+          "sritni"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "G23, str. 13–14",
+    "standard": {
+      "lemma": "prljav",
+      "stem": "prljav",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "prljav",
+          "prljavi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "šporak",
+      "stem": "špork",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "šporak",
+          "šporki"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "G23, str. 18, 36",
+    "standard": {
+      "lemma": "zatvoren",
+      "stem": "zatvoren",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "zatvoren",
+          "zatvoreni"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "zatvoren",
+      "stem": "zatvoren",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "zatvoren",
+          "zatvoreni"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GT21, str. 60; G23, str. 18",
+    "standard": {
+      "lemma": "otvoren",
+      "stem": "otvoren",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "otvoren",
+          "otvoreni"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "otvoren",
+      "stem": "otvoren",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "otvoren",
+          "otvoreni"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10; G23, str. 13",
+    "standard": {
+      "lemma": "visok",
+      "stem": "visok",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "visok",
+          "visoki"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "visok",
+      "stem": "visok",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "visok",
+          "visoki"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "G23; GJ21, § 4.2",
+    "standard": {
+      "lemma": "vrijedan",
+      "stem": "vrijedn",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "vrijedan",
+          "vrijedni"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "vridan",
+      "stem": "vridn",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "vridan",
+          "vridni"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21, § 5.10",
+    "standard": {
+      "lemma": "suh",
+      "stem": "suh",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "suh",
+          "suhi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "suv",
+      "stem": "suv",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "suv",
+          "suvi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "GJ21; G23",
+    "standard": {
+      "lemma": "slijep",
+      "stem": "slijep",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": [
+          "slijep",
+          "slijepi"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "slip",
+      "stem": "slip",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": [
+          "slip",
+          "slipi"
+        ]
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, §§ 4.22, 5.10; GT21, str. 66–67",
+    "standard": {
+      "lemma": "moj",
+      "stem": "moj",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "moj",
+        "m_acc_sg": "moj",
+        "m_voc_sg": "moj",
+        "m_gen_sg": [
+          "mojeg",
+          "mojega"
+        ],
+        "n_gen_sg": [
+          "mojeg",
+          "mojega"
+        ],
+        "m_acc_sg_live": [
+          "mojeg",
+          "mojega"
+        ],
+        "m_dat_sg": [
+          "mojem",
+          "mojemu"
+        ],
+        "n_dat_sg": [
+          "mojem",
+          "mojemu"
+        ],
+        "m_loc_sg": [
+          "mojem",
+          "mojemu"
+        ],
+        "n_loc_sg": [
+          "mojem",
+          "mojemu"
+        ],
+        "n_nom_sg": "moje",
+        "n_acc_sg": "moje",
+        "n_voc_sg": "moje"
+      }
+    },
+    "dialect": {
+      "lemma": "moj",
+      "stem": "moj",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "moj",
+        "m_acc_sg": "moj",
+        "m_voc_sg": "moj",
+        "m_gen_sg": "mojega",
+        "n_gen_sg": "mojega",
+        "m_acc_sg_live": "mojega",
+        "m_dat_sg": [
+          "mojen",
+          "mojemen"
+        ],
+        "n_dat_sg": [
+          "mojen",
+          "mojemen"
+        ],
+        "m_loc_sg": [
+          "mojen",
+          "mojemen"
+        ],
+        "n_loc_sg": [
+          "mojen",
+          "mojemen"
+        ],
+        "n_nom_sg": "moje",
+        "n_acc_sg": "moje",
+        "n_voc_sg": "moje"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, §§ 5.10, 5.13; analogno moj",
+    "standard": {
+      "lemma": "tvoj",
+      "stem": "tvoj",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "tvoj",
+        "m_acc_sg": "tvoj",
+        "m_voc_sg": "tvoj",
+        "m_gen_sg": [
+          "tvojeg",
+          "tvojega"
+        ],
+        "n_gen_sg": [
+          "tvojeg",
+          "tvojega"
+        ],
+        "m_acc_sg_live": [
+          "tvojeg",
+          "tvojega"
+        ],
+        "m_dat_sg": [
+          "tvojem",
+          "tvojemu"
+        ],
+        "n_dat_sg": [
+          "tvojem",
+          "tvojemu"
+        ],
+        "m_loc_sg": [
+          "tvojem",
+          "tvojemu"
+        ],
+        "n_loc_sg": [
+          "tvojem",
+          "tvojemu"
+        ],
+        "n_nom_sg": "tvoje",
+        "n_acc_sg": "tvoje",
+        "n_voc_sg": "tvoje"
+      }
+    },
+    "dialect": {
+      "lemma": "tvoj",
+      "stem": "tvoj",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "tvoj",
+        "m_acc_sg": "tvoj",
+        "m_voc_sg": "tvoj",
+        "m_gen_sg": "tvojega",
+        "n_gen_sg": "tvojega",
+        "m_acc_sg_live": "tvojega",
+        "m_dat_sg": [
+          "tvojen",
+          "tvojemen"
+        ],
+        "n_dat_sg": [
+          "tvojen",
+          "tvojemen"
+        ],
+        "m_loc_sg": [
+          "tvojen",
+          "tvojemen"
+        ],
+        "n_loc_sg": [
+          "tvojen",
+          "tvojemen"
+        ],
+        "n_nom_sg": "tvoje",
+        "n_acc_sg": "tvoje",
+        "n_voc_sg": "tvoje"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, §§ 5.10, 5.13; GT21, str. 66–67",
+    "standard": {
+      "lemma": "svoj",
+      "stem": "svoj",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "svoj",
+        "m_acc_sg": "svoj",
+        "m_voc_sg": "svoj",
+        "m_gen_sg": [
+          "svojeg",
+          "svojega"
+        ],
+        "n_gen_sg": [
+          "svojeg",
+          "svojega"
+        ],
+        "m_acc_sg_live": [
+          "svojeg",
+          "svojega"
+        ],
+        "m_dat_sg": [
+          "svojem",
+          "svojemu"
+        ],
+        "n_dat_sg": [
+          "svojem",
+          "svojemu"
+        ],
+        "m_loc_sg": [
+          "svojem",
+          "svojemu"
+        ],
+        "n_loc_sg": [
+          "svojem",
+          "svojemu"
+        ],
+        "n_nom_sg": "svoje",
+        "n_acc_sg": "svoje",
+        "n_voc_sg": "svoje"
+      }
+    },
+    "dialect": {
+      "lemma": "svoj",
+      "stem": "svoj",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "svoj",
+        "m_acc_sg": "svoj",
+        "m_voc_sg": "svoj",
+        "m_gen_sg": "svojega",
+        "n_gen_sg": "svojega",
+        "m_acc_sg_live": "svojega",
+        "m_dat_sg": [
+          "svojen",
+          "svojemen"
+        ],
+        "n_dat_sg": [
+          "svojen",
+          "svojemen"
+        ],
+        "m_loc_sg": [
+          "svojen",
+          "svojemen"
+        ],
+        "n_loc_sg": [
+          "svojen",
+          "svojemen"
+        ],
+        "n_nom_sg": "svoje",
+        "n_acc_sg": "svoje",
+        "n_voc_sg": "svoje"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GT21, str. 54; GJ21, §§ 4.22, 5.10",
+    "standard": {
+      "lemma": "naš",
+      "stem": "naš",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "naš",
+        "m_acc_sg": "naš",
+        "m_voc_sg": "naš",
+        "m_gen_sg": [
+          "našeg",
+          "našega"
+        ],
+        "n_gen_sg": [
+          "našeg",
+          "našega"
+        ],
+        "m_acc_sg_live": [
+          "našeg",
+          "našega"
+        ],
+        "m_dat_sg": [
+          "našem",
+          "našemu"
+        ],
+        "n_dat_sg": [
+          "našem",
+          "našemu"
+        ],
+        "m_loc_sg": [
+          "našem",
+          "našemu"
+        ],
+        "n_loc_sg": [
+          "našem",
+          "našemu"
+        ],
+        "n_nom_sg": "naše",
+        "n_acc_sg": "naše",
+        "n_voc_sg": "naše"
+      }
+    },
+    "dialect": {
+      "lemma": "naš",
+      "stem": "naš",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "naš",
+        "m_acc_sg": "naš",
+        "m_voc_sg": "naš",
+        "m_gen_sg": "našega",
+        "n_gen_sg": "našega",
+        "m_acc_sg_live": "našega",
+        "m_dat_sg": [
+          "našen",
+          "našemen"
+        ],
+        "n_dat_sg": [
+          "našen",
+          "našemen"
+        ],
+        "m_loc_sg": [
+          "našen",
+          "našemen"
+        ],
+        "n_loc_sg": [
+          "našen",
+          "našemen"
+        ],
+        "n_nom_sg": "naše",
+        "n_acc_sg": "naše",
+        "n_voc_sg": "naše"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, §§ 5.10, 5.13; analogno naš",
+    "standard": {
+      "lemma": "vaš",
+      "stem": "vaš",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "vaš",
+        "m_acc_sg": "vaš",
+        "m_voc_sg": "vaš",
+        "m_gen_sg": [
+          "vašeg",
+          "vašega"
+        ],
+        "n_gen_sg": [
+          "vašeg",
+          "vašega"
+        ],
+        "m_acc_sg_live": [
+          "vašeg",
+          "vašega"
+        ],
+        "m_dat_sg": [
+          "vašem",
+          "vašemu"
+        ],
+        "n_dat_sg": [
+          "vašem",
+          "vašemu"
+        ],
+        "m_loc_sg": [
+          "vašem",
+          "vašemu"
+        ],
+        "n_loc_sg": [
+          "vašem",
+          "vašemu"
+        ],
+        "n_nom_sg": "vaše",
+        "n_acc_sg": "vaše",
+        "n_voc_sg": "vaše"
+      }
+    },
+    "dialect": {
+      "lemma": "vaš",
+      "stem": "vaš",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "vaš",
+        "m_acc_sg": "vaš",
+        "m_voc_sg": "vaš",
+        "m_gen_sg": "vašega",
+        "n_gen_sg": "vašega",
+        "m_acc_sg_live": "vašega",
+        "m_dat_sg": [
+          "vašen",
+          "vašemen"
+        ],
+        "n_dat_sg": [
+          "vašen",
+          "vašemen"
+        ],
+        "m_loc_sg": [
+          "vašen",
+          "vašemen"
+        ],
+        "n_loc_sg": [
+          "vašen",
+          "vašemen"
+        ],
+        "n_nom_sg": "vaše",
+        "n_acc_sg": "vaše",
+        "n_voc_sg": "vaše"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, § 5.10; GT21, str. 62",
+    "standard": {
+      "lemma": "njegov",
+      "stem": "njegov",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "njegov",
+        "m_acc_sg": "njegov",
+        "m_voc_sg": "njegov"
+      }
+    },
+    "dialect": {
+      "lemma": "njegov",
+      "stem": "njegov",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "njegov",
+        "m_acc_sg": "njegov",
+        "m_voc_sg": "njegov"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "GJ21, § 5.10; GT21, str. 79",
+    "standard": {
+      "lemma": "njezin",
+      "stem": "njezin",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "njezin",
+        "m_acc_sg": "njezin",
+        "m_voc_sg": "njezin"
+      }
+    },
+    "dialect": {
+      "lemma": "njezin",
+      "stem": "njezin",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "njezin",
+        "m_acc_sg": "njezin",
+        "m_voc_sg": "njezin"
+      }
+    }
+  },
+  {
+    "type": "pronoun",
+    "source": "G23, str. 20–26",
+    "standard": {
+      "lemma": "njihov",
+      "stem": "njihov",
+      "pattern": "standard",
+      "forms": {
+        "m_nom_sg": "njihov",
+        "m_acc_sg": "njihov",
+        "m_voc_sg": "njihov"
+      }
+    },
+    "dialect": {
+      "lemma": "njijov",
+      "stem": "njijov",
+      "pattern": "split",
+      "forms": {
+        "m_nom_sg": "njijov",
+        "m_acc_sg": "njijov",
+        "m_voc_sg": "njijov"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A18",
+    "standard": {
+      "lemma": "ocat",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "octa",
+        "dat_sg": "octu",
+        "acc_sg": "ocat",
+        "loc_sg": "octu",
+        "ins_sg": "octom"
+      }
+    },
+    "dialect": {
+      "lemma": "kvasina",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A18",
+    "standard": {
+      "lemma": "slavina",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "špina",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A18",
+    "standard": {
+      "lemma": "tjestenina",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "manistra",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A18",
+    "standard": {
+      "lemma": "gajba",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "kašeta",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A18",
+    "standard": {
+      "lemma": "žličica",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "kučarin",
+      "gender": "m",
+      "forms": {
+        "gen_sg": "kučarina",
+        "dat_sg": "kučarinu",
+        "acc_sg": "kučarin",
+        "loc_sg": "kučarinu",
+        "ins_sg": "kučarinon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21",
+    "standard": {
+      "lemma": "zavjesa",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "koltrina",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A18",
+    "standard": {
+      "lemma": "pregača",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "traversa",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21",
+    "standard": {
+      "lemma": "grožđica",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "suvica",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21",
+    "standard": {
+      "lemma": "šalica",
+      "gender": "f",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "ćikara",
+      "gender": "f",
+      "pattern": "splitA"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "G23, str. 21, 33; GJ21, § 5.21",
+    "transitive": true,
+    "standard": {
+      "lemma": "skupiti",
+      "present": {
+        "pattern": "i",
+        "stem": "skup"
+      },
+      "participle": {
+        "stem": "skupi",
+        "masculine": "skupio"
+      },
+      "imperative": "skupi"
+    },
+    "dialect": {
+      "lemma": "skupit",
+      "present": {
+        "pattern": "in",
+        "stem": "skup"
+      },
+      "participle": {
+        "stem": "skupi",
+        "masculine": "skupija"
+      },
+      "imperative": "skupi",
+      "forms": {
+        "pres_3pl": "skupidu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21, § 4.12; GT21, str. 80",
+    "transitive": false,
+    "reflexive": true,
+    "standard": {
+      "lemma": "uhvatiti se",
+      "present": {
+        "pattern": "i",
+        "stem": "uhvat"
+      },
+      "participle": {
+        "stem": "uhvati",
+        "masculine": "uhvatio"
+      },
+      "imperative": "uhvati"
+    },
+    "dialect": {
+      "lemma": "uvatit se",
+      "present": {
+        "pattern": "in",
+        "stem": "uvat"
+      },
+      "participle": {
+        "stem": "uvati",
+        "masculine": "uvatija"
+      },
+      "imperative": "uvati",
+      "forms": {
+        "pres_3pl": "uvatidu"
       }
     }
   }

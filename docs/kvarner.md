@@ -17,3 +17,16 @@ Nove kastavske potvrde, među njima `bit`, `lep`, `lepji`, `va`, `danaska` i `ra
 Kvarnersko `razjadit se` znači razljutiti se. U standardnom hrvatskom `razjaditi se` označuje žalost. Gramatička provjera čuva tu razliku. [Hrvatski jezični portal](https://hjp.znanje.hr/index.php?id=dltgWRA%3D&show=search_by_id), [Kastavski rječnik](https://kastav.poduckun.net/rjecnik/).
 
 `npm test` provjerava rječničku shemu, problematične natuknice, prijevod u oba smjera, padežne izraze, glagolske oblike, homonime i odabir inačica. Vrsta riječi ili gramatički obrazac dodaju se kad postoji pouzdana potvrda. Izvorni uvoz ima i dalje rjeđe natuknice i regionalne parove bez nezavisne provjere, uz dijelove rječnika bez potvrđenih gramatičkih oznaka.
+
+## Provjera rječničkih parova
+
+U drugome prolazu strojno je pregledano svih 2340 zapisa prethodnoga izdanja. Oznake za očitanje bile su višestruki prijevod istoga ključa, istopisnica među čestim standardnim riječima, višerječna glosa, neprepoznat kratak ekvivalent i odstupanje od kastavske glave. Rubni zapisi provjereni su u oba arhivirana uvoza i u kastavskome rječniku. Učestalost iz hrLexa služi kao redoslijed provjere, uz prag od 5000 zabilježenih pojavnica za čestu istopisnicu. Broj sam po sebi ne utvrđuje značenje. [hrLex 1.3](https://hdl.handle.net/11356/1232), [Miletić, *Rječnik Cvjetane Miletić*](https://kastav.poduckun.net/rjecnik/).
+
+- Uklonjeni su parovi nastali kombiniranjem odvojenih natuknica iz istoga retka. `Kujin` znači bratić, `kujina` sestrična. `Lanpa` je svjetiljka, dok je `lanpat` glagol.
+- Značenja istopisnica pohranjena su u bilješkama kada prijevod traži dodatni kontekst. Rečenica `Kako je bilo?` zadržava glagolski oblik. `Su` ostaje pomoćni glagol u `Kade su deca?`, dok se `su noć` prevodi kao `svu noć`. Potvrđeni izraz `mesec dan` prevodi se kao `mjesec dana`.
+- Opis svojstava ostaje u bilješci. `Umejak` je ograđena livada, a riječ `veće` iz rečenice o zemljištu izuzeta je iz prijevodnog indeksa. Oblici `spred` i `spreda` zasebne su inačice za `ispred`.
+- Dodatne gramatičke oznake, uključujući 145 oznaka usklađenih s neovisnim kastavskim zapisom i jednoznačnom vrstom hrvatskog oblika u hrLexu, olakšavaju pregled rječnika.
+
+Nakon provjere ostala su 2292 zapisa, od kojih je 1916 prijevodnih parova. Česte istopisnice s drukčijim hrvatskim ključem pale su sa 104 na 58 zapisa. U smjeru prema standardu varijante i dalje dijele 227 ključeva, u usporedbi s 274 u prethodnome izdanju. Taj zbroj uključuje i potvrđenu višeznačnost.
+
+Ponovljiva provjera prijevodnog indeksa nalazi se u `tests/kvarner-data.test.mjs`. Pokrenite `node --test tests/kvarner-data.test.mjs` za istopisnice, dvosmjerne fraze i parove iz zajedničkih izvornih redaka. Pojedine rijetke ili mjesno ograničene natuknice oslanjaju se na naslijeđeni izvor. Ove provjere obuhvaćaju rječničko ponašanje u konkretnim rečenicama, a potpuna razdioba svih značenja ovisi o lokalnoj potvrdi i kontekstu.
