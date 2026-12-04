@@ -1,0 +1,2011 @@
+[
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "kuća",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "hiža",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "gen_pl": "hiž"
+      }
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "škola",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "škola",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "trešnja",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "čerešnja",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "djevojka",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "puca",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "ins_pl": [
+          "pucem",
+          "pucami"
+        ]
+      }
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "djevojčica",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "deklica",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "suza",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "soza",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "snaha",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "sneha",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "gen_pl": "sneh"
+      }
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "mladenka",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "mlodenka",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "susjeda",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "soseda",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "večera",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "večerja",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "slama",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "slama",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "juha",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "juha",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "pjesma",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "pesma",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "srijeda",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "sreda",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "guska",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "goska",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "gen_pl": "goski"
+      }
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "patka",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "raca",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "purica",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "pura",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "tikva",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "tikva",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "zvijezda",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "zvezda",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "livada",
+      "pattern": "a"
+    },
+    "dialect": {
+      "lemma": "livada",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 33–34, 61–74 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "stol",
+      "pattern": "consonant",
+      "animate": false,
+      "forms": {
+        "nom_pl": "stolovi",
+        "gen_pl": "stolova",
+        "dat_pl": "stolovima",
+        "loc_pl": "stolovima",
+        "acc_pl": "stolove",
+        "ins_pl": "stolovima"
+      }
+    },
+    "dialect": {
+      "lemma": "stol",
+      "pattern": "medjimurjeConsonant",
+      "animate": false,
+      "forms": {}
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "ručak",
+      "pattern": "consonant",
+      "animate": false,
+      "forms": {
+        "acc_sg": "ručak",
+        "voc_sg": "ruče"
+      },
+      "stem": "ručk"
+    },
+    "dialect": {
+      "lemma": "obed",
+      "pattern": "medjimurjeConsonant",
+      "animate": false,
+      "forms": {}
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "sat",
+      "pattern": "consonant",
+      "animate": false,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "vura",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "gen_pl": "vur"
+      }
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "cvijet",
+      "pattern": "consonant",
+      "animate": false,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "cvet",
+      "pattern": "medjimurjeConsonant",
+      "animate": false,
+      "forms": {}
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "golub",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "golob",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {}
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "puž",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pož",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {}
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "nož",
+      "pattern": "consonant",
+      "animate": false,
+      "forms": {
+        "ins_sg": "nožem"
+      }
+    },
+    "dialect": {
+      "lemma": "nož",
+      "pattern": "medjimurjeConsonant",
+      "animate": false,
+      "forms": {
+        "acc_sg": [
+          "noža",
+          "nož"
+        ],
+        "ins_sg": "nožom"
+      }
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "šešir",
+      "pattern": "consonant",
+      "animate": false,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "škrlok",
+      "pattern": "medjimurjeConsonant",
+      "animate": false,
+      "forms": {
+        "acc_sg": [
+          "škrloka",
+          "škrlok"
+        ]
+      }
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "poštar",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "poštar",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {}
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "susjed",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "sosed",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {
+        "gen_pl": [
+          "sosedof",
+          "sosedi"
+        ]
+      }
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "dječak",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {
+        "nom_pl": "dječaci",
+        "voc_pl": "dječaci",
+        "dat_pl": "dječacima",
+        "loc_pl": "dječacima",
+        "ins_pl": "dječacima"
+      },
+      "stem": "dječak"
+    },
+    "dialect": {
+      "lemma": "dečok",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {
+        "gen_pl": [
+          "dečokof",
+          "dečki"
+        ]
+      }
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "mladoženja",
+      "pattern": "a",
+      "animate": true,
+      "gender": "m"
+    },
+    "dialect": {
+      "lemma": "mlodenec",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {},
+      "stem": "mlodenc"
+    },
+    "source": "E17 31–34, 38, 45, 70–76 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "kukuruz",
+      "pattern": "consonant"
+    },
+    "dialect": {
+      "lemma": "kuruza",
+      "pattern": "medjimurjeA"
+    },
+    "source": "E17 15, 33–34, 61–63 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "dijete",
+      "gender": "n",
+      "forms": {
+        "nom_sg": "dijete",
+        "gen_sg": "djeteta",
+        "dat_sg": "djetetu",
+        "acc_sg": "dijete",
+        "voc_sg": "dijete",
+        "loc_sg": "djetetu",
+        "ins_sg": "djetetom"
+      },
+      "animate": false
+    },
+    "dialect": {
+      "lemma": "dete",
+      "gender": "n",
+      "forms": {
+        "nom_sg": "dete",
+        "gen_sg": "deteta",
+        "dat_sg": "deteto",
+        "acc_sg": "dete",
+        "voc_sg": "dete",
+        "loc_sg": "deteto",
+        "ins_sg": "detetom"
+      },
+      "animate": false
+    },
+    "source": "E17 49, 61–65 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "djeca",
+      "gender": "f",
+      "forms": {
+        "gen_pl": "djece",
+        "dat_pl": "djeci",
+        "acc_pl": "djecu",
+        "voc_pl": "djeco",
+        "loc_pl": "djeci",
+        "ins_pl": "djecom"
+      },
+      "animate": false
+    },
+    "dialect": {
+      "lemma": "deca",
+      "gender": "f",
+      "forms": {
+        "gen_pl": "dece",
+        "dat_pl": "deci",
+        "acc_pl": "deco",
+        "voc_pl": "deca",
+        "loc_pl": "deci",
+        "ins_pl": "decom"
+      },
+      "animate": false
+    },
+    "source": "E17 45–46, 65, 70 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "djed",
+      "gender": "m",
+      "forms": {
+        "nom_sg": "djed",
+        "gen_sg": "djeda",
+        "dat_sg": "djedu",
+        "acc_sg": "djeda",
+        "voc_sg": "djede",
+        "loc_sg": "djedu",
+        "ins_sg": "djedom",
+        "nom_pl": "djedovi",
+        "gen_pl": "djedova",
+        "dat_pl": "djedovima",
+        "acc_pl": "djedove",
+        "voc_pl": "djedovi",
+        "loc_pl": "djedovima",
+        "ins_pl": "djedovima"
+      },
+      "animate": true
+    },
+    "dialect": {
+      "lemma": "deda",
+      "gender": "m",
+      "forms": {
+        "nom_sg": "deda",
+        "gen_sg": "dede",
+        "dat_sg": "dedi",
+        "acc_sg": "dedo",
+        "voc_sg": "deda",
+        "loc_sg": "dedi",
+        "ins_sg": "dedom",
+        "nom_pl": "dede",
+        "gen_pl": "ded",
+        "dat_pl": "dedi",
+        "acc_pl": "dede",
+        "voc_pl": "dede",
+        "loc_pl": "dedaj",
+        "ins_pl": "dedami"
+      },
+      "animate": true
+    },
+    "source": "E17 33–34, 70 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "otac",
+      "gender": "m",
+      "forms": {
+        "nom_sg": "otac",
+        "gen_sg": "oca",
+        "dat_sg": "ocu",
+        "acc_sg": "oca",
+        "voc_sg": "oče",
+        "loc_sg": "ocu",
+        "ins_sg": "ocem",
+        "nom_pl": "očevi",
+        "gen_pl": "očeva",
+        "dat_pl": "očevima",
+        "acc_pl": "očeve",
+        "voc_pl": "očevi",
+        "loc_pl": "očevima",
+        "ins_pl": "očevima"
+      },
+      "animate": true
+    },
+    "dialect": {
+      "lemma": "jotec",
+      "gender": "m",
+      "forms": {
+        "nom_sg": "jotec",
+        "gen_sg": "joca",
+        "dat_sg": "joco",
+        "acc_sg": "joca",
+        "voc_sg": "jotec",
+        "loc_sg": "joco",
+        "ins_sg": "jocom",
+        "nom_pl": "joci",
+        "gen_pl": "jocof",
+        "dat_pl": "jocom",
+        "acc_pl": "joce",
+        "voc_pl": "joci",
+        "loc_pl": "joci",
+        "ins_pl": "jocima"
+      },
+      "animate": true
+    },
+    "source": "E17 31–34, 62, 75 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "snijeg",
+      "gender": "m",
+      "forms": {
+        "nom_sg": "snijeg",
+        "gen_sg": "snijega",
+        "dat_sg": "snijegu",
+        "acc_sg": "snijeg",
+        "loc_sg": "snijegu",
+        "ins_sg": "snijegom"
+      },
+      "animate": false
+    },
+    "dialect": {
+      "lemma": "snek",
+      "gender": "m",
+      "forms": {
+        "nom_sg": "snek",
+        "gen_sg": "snega",
+        "dat_sg": "snego",
+        "acc_sg": "snek",
+        "loc_sg": "snego",
+        "ins_sg": "snegom"
+      },
+      "animate": false
+    },
+    "source": "E17 31, 72 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "more",
+      "gender": "n",
+      "forms": {
+        "nom_sg": "more",
+        "gen_sg": "mora",
+        "dat_sg": "moru",
+        "acc_sg": "more",
+        "voc_sg": "more",
+        "loc_sg": "moru",
+        "ins_sg": "morem",
+        "nom_pl": "mora",
+        "gen_pl": "mora",
+        "dat_pl": "morima",
+        "acc_pl": "mora",
+        "voc_pl": "mora",
+        "loc_pl": "morima",
+        "ins_pl": "morima"
+      },
+      "animate": false
+    },
+    "dialect": {
+      "lemma": "morje",
+      "gender": "n",
+      "forms": {
+        "nom_sg": "morje",
+        "gen_sg": "morja",
+        "dat_sg": [
+          "morjo",
+          "moro"
+        ],
+        "acc_sg": "morje",
+        "voc_sg": "morje",
+        "loc_sg": [
+          "morjo",
+          "moro"
+        ],
+        "ins_sg": "morjem",
+        "nom_pl": "morja",
+        "gen_pl": "morj",
+        "dat_pl": "morjima",
+        "acc_pl": "morja",
+        "voc_pl": "morja",
+        "loc_pl": "morjima",
+        "ins_pl": "morjima"
+      },
+      "animate": false
+    },
+    "source": "E17 32–33, 70 + P"
+  },
+  {
+    "type": "noun",
+    "standard": {
+      "lemma": "polje",
+      "gender": "n",
+      "forms": {
+        "nom_sg": "polje",
+        "gen_sg": "polja",
+        "dat_sg": "polju",
+        "acc_sg": "polje",
+        "voc_sg": "polje",
+        "loc_sg": "polju",
+        "ins_sg": "poljem",
+        "nom_pl": "polja",
+        "gen_pl": "polja",
+        "dat_pl": "poljima",
+        "acc_pl": "polja",
+        "voc_pl": "polja",
+        "loc_pl": "poljima",
+        "ins_pl": "poljima"
+      },
+      "animate": false
+    },
+    "dialect": {
+      "lemma": "polje",
+      "gender": "n",
+      "forms": {
+        "nom_sg": "polje",
+        "gen_sg": "polja",
+        "dat_sg": "poljo",
+        "acc_sg": "polje",
+        "voc_sg": "polje",
+        "loc_sg": "poljo",
+        "ins_sg": "poljem",
+        "nom_pl": "polja",
+        "gen_pl": "polj",
+        "dat_pl": "poljima",
+        "acc_pl": "polja",
+        "voc_pl": "polja",
+        "loc_pl": "poljima",
+        "ins_pl": "poljima"
+      },
+      "animate": false
+    },
+    "source": "E17 32–33, 51 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "lijep",
+      "pattern": "standard",
+      "stem": "lijep"
+    },
+    "dialect": {
+      "lemma": "lepi",
+      "pattern": "medjimurje",
+      "stem": "lep"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "bijel",
+      "pattern": "standard",
+      "stem": "bijel"
+    },
+    "dialect": {
+      "lemma": "beli",
+      "pattern": "medjimurje",
+      "stem": "bel"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "velik",
+      "pattern": "standard",
+      "stem": "velik"
+    },
+    "dialect": {
+      "lemma": "veljki",
+      "pattern": "medjimurje",
+      "stem": "veljk"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "star",
+      "pattern": "standard",
+      "stem": "star"
+    },
+    "dialect": {
+      "lemma": "stori",
+      "pattern": "medjimurje",
+      "stem": "stor"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "nov",
+      "pattern": "standard",
+      "stem": "nov"
+    },
+    "dialect": {
+      "lemma": "novi",
+      "pattern": "medjimurje",
+      "stem": "nov"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "čist",
+      "pattern": "standard",
+      "stem": "čist"
+    },
+    "dialect": {
+      "lemma": "čisti",
+      "pattern": "medjimurje",
+      "stem": "čist"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "cijel",
+      "pattern": "standard",
+      "stem": "cijel"
+    },
+    "dialect": {
+      "lemma": "celi",
+      "pattern": "medjimurje",
+      "stem": "cel"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "mali",
+      "pattern": "standard",
+      "stem": "mal"
+    },
+    "dialect": {
+      "lemma": "mali",
+      "pattern": "medjimurje",
+      "stem": "mal"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "plav",
+      "pattern": "standard",
+      "stem": "plav"
+    },
+    "dialect": {
+      "lemma": "plovi",
+      "pattern": "medjimurje",
+      "stem": "plov"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "tvrd",
+      "pattern": "standard",
+      "stem": "tvrd"
+    },
+    "dialect": {
+      "lemma": "trdi",
+      "pattern": "medjimurje",
+      "stem": "trd"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "crn",
+      "pattern": "standard",
+      "stem": "crn"
+    },
+    "dialect": {
+      "lemma": "črni",
+      "pattern": "medjimurje",
+      "stem": "črn"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "crven",
+      "pattern": "standard",
+      "stem": "crven"
+    },
+    "dialect": {
+      "lemma": "črljeni",
+      "pattern": "medjimurje",
+      "stem": "črljen"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "zelen",
+      "pattern": "standard",
+      "stem": "zelen"
+    },
+    "dialect": {
+      "lemma": "zeleni",
+      "pattern": "medjimurje",
+      "stem": "zelen"
+    },
+    "source": "E17 37–39, 70–74 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "raditi",
+      "forms": {
+        "past_m": "radio",
+        "past_f": "radila",
+        "past_n": "radilo",
+        "past_mpl": "radili",
+        "past_fpl": "radile",
+        "past_npl": "radila",
+        "imp_2sg": "radi",
+        "imp_1pl": "radimo",
+        "imp_2pl": "radite"
+      },
+      "present": {
+        "stem": "rad",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "delati",
+      "forms": {
+        "past_m": "delal",
+        "past_f": "delala",
+        "past_n": "delalo",
+        "past_mpl": "delali",
+        "past_fpl": "delale",
+        "past_npl": "delala",
+        "pres_1sg": "delam",
+        "pres_2sg": "delaš",
+        "pres_3sg": "dela",
+        "pres_1pl": "delamo",
+        "pres_2pl": "delate",
+        "pres_3pl": "delajo",
+        "imp_2sg": "delaj",
+        "imp_1pl": "delajmo",
+        "imp_2pl": "delajte"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "plesati",
+      "forms": {
+        "past_m": "plesao",
+        "past_f": "plesala",
+        "past_n": "plesalo",
+        "past_mpl": "plesali",
+        "past_fpl": "plesale",
+        "past_npl": "plesala",
+        "imp_2sg": "pleši",
+        "imp_1pl": "plešimo",
+        "imp_2pl": "plešite"
+      },
+      "present": {
+        "stem": "pleš",
+        "pattern": "e"
+      }
+    },
+    "dialect": {
+      "lemma": "plesati",
+      "forms": {
+        "past_m": "plesal",
+        "past_f": "plesala",
+        "past_n": "plesalo",
+        "past_mpl": "plesali",
+        "past_fpl": "plesale",
+        "past_npl": "plesala",
+        "pres_1sg": "plešem",
+        "pres_2sg": "plešeš",
+        "pres_3sg": "pleše",
+        "pres_1pl": "plešemo",
+        "pres_2pl": "plešete",
+        "pres_3pl": "plešejo",
+        "imp_2sg": "pleši",
+        "imp_1pl": "plešimo",
+        "imp_2pl": "plešite"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "kuhati",
+      "forms": {
+        "past_m": "kuhao",
+        "past_f": "kuhala",
+        "past_n": "kuhalo",
+        "past_mpl": "kuhali",
+        "past_fpl": "kuhale",
+        "past_npl": "kuhala"
+      },
+      "present": {
+        "stem": "kuh",
+        "pattern": "a"
+      }
+    },
+    "dialect": {
+      "lemma": "kuhati",
+      "forms": {
+        "past_m": "kuhal",
+        "past_f": "kuhala",
+        "past_n": "kuhalo",
+        "past_mpl": "kuhali",
+        "past_fpl": "kuhale",
+        "past_npl": "kuhala",
+        "pres_1sg": "kuham",
+        "pres_2sg": "kuhaš",
+        "pres_3sg": "kuha",
+        "pres_1pl": "kuhamo",
+        "pres_2pl": "kuhate",
+        "pres_3pl": "kuhajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "skuhati",
+      "forms": {
+        "past_m": "skuhao",
+        "past_f": "skuhala",
+        "past_n": "skuhalo",
+        "past_mpl": "skuhali",
+        "past_fpl": "skuhale",
+        "past_npl": "skuhala"
+      },
+      "present": {
+        "stem": "skuh",
+        "pattern": "a"
+      }
+    },
+    "dialect": {
+      "lemma": "skuhati",
+      "forms": {
+        "past_m": "skuhal",
+        "past_f": "skuhala",
+        "past_n": "skuhalo",
+        "past_mpl": "skuhali",
+        "past_fpl": "skuhale",
+        "past_npl": "skuhala",
+        "pres_1sg": "skuham",
+        "pres_2sg": "skuhaš",
+        "pres_3sg": "skuha",
+        "pres_1pl": "skuhamo",
+        "pres_2pl": "skuhate",
+        "pres_3pl": "skuhajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "živjeti",
+      "forms": {
+        "past_m": "živio",
+        "past_f": "živjela",
+        "past_n": "živjelo",
+        "past_mpl": "živjeli",
+        "past_fpl": "živjele",
+        "past_npl": "živjela"
+      },
+      "present": {
+        "stem": "živ",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "živeti",
+      "forms": {
+        "past_m": "živel",
+        "past_f": "živela",
+        "past_n": "živelo",
+        "past_mpl": "živeli",
+        "past_fpl": "živele",
+        "past_npl": "živela",
+        "pres_1sg": "živim",
+        "pres_2sg": "živiš",
+        "pres_3sg": "živi",
+        "pres_1pl": "živimo",
+        "pres_2pl": "živite",
+        "pres_3pl": "živijo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pjevati",
+      "forms": {
+        "past_m": "pjevao",
+        "past_f": "pjevala",
+        "past_n": "pjevalo",
+        "past_mpl": "pjevali",
+        "past_fpl": "pjevale",
+        "past_npl": "pjevala"
+      },
+      "present": {
+        "stem": "pjev",
+        "pattern": "a"
+      }
+    },
+    "dialect": {
+      "lemma": "pevati",
+      "forms": {
+        "past_m": "peval",
+        "past_f": "pevala",
+        "past_n": "pevalo",
+        "past_mpl": "pevali",
+        "past_fpl": "pevale",
+        "past_npl": "pevala",
+        "pres_1sg": "pevam",
+        "pres_2sg": "pevaš",
+        "pres_3sg": "peva",
+        "pres_1pl": "pevamo",
+        "pres_2pl": "pevate",
+        "pres_3pl": "pevajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "učiti",
+      "forms": {
+        "past_m": "učio",
+        "past_f": "učila",
+        "past_n": "učilo",
+        "past_mpl": "učili",
+        "past_fpl": "učile",
+        "past_npl": "učila"
+      },
+      "present": {
+        "stem": "uč",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "vučiti",
+      "forms": {
+        "past_m": "vučil",
+        "past_f": "vučila",
+        "past_n": "vučilo",
+        "past_mpl": "vučili",
+        "past_fpl": "vučile",
+        "past_npl": "vučila",
+        "pres_1sg": "vučim",
+        "pres_2sg": "vučiš",
+        "pres_3sg": "vuči",
+        "pres_1pl": "vučimo",
+        "pres_2pl": "vučite",
+        "pres_3pl": "vučijo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "ispričati",
+      "forms": {
+        "past_m": "ispričao",
+        "past_f": "ispričala",
+        "past_n": "ispričalo",
+        "past_mpl": "ispričali",
+        "past_fpl": "ispričale",
+        "past_npl": "ispričala"
+      },
+      "present": {
+        "stem": "isprič",
+        "pattern": "a"
+      }
+    },
+    "dialect": {
+      "lemma": "povedati",
+      "forms": {
+        "past_m": "povedal",
+        "past_f": "povedala",
+        "past_n": "povedalo",
+        "past_mpl": "povedali",
+        "past_fpl": "povedale",
+        "past_npl": "povedala",
+        "pres_1sg": "povedam",
+        "pres_2sg": "povedaš",
+        "pres_3sg": "poveda",
+        "pres_1pl": "povedamo",
+        "pres_2pl": "povedate",
+        "pres_3pl": "povedajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "kupiti",
+      "forms": {
+        "past_m": "kupio",
+        "past_f": "kupila",
+        "past_n": "kupilo",
+        "past_mpl": "kupili",
+        "past_fpl": "kupile",
+        "past_npl": "kupila"
+      },
+      "present": {
+        "stem": "kup",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "kupiti",
+      "forms": {
+        "past_m": "kupil",
+        "past_f": "kupila",
+        "past_n": "kupilo",
+        "past_mpl": "kupili",
+        "past_fpl": "kupile",
+        "past_npl": "kupila",
+        "pres_1sg": "kupim",
+        "pres_2sg": "kupiš",
+        "pres_3sg": "kupi",
+        "pres_1pl": "kupimo",
+        "pres_2pl": "kupite",
+        "pres_3pl": "kupijo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "nositi",
+      "forms": {
+        "past_m": "nosio",
+        "past_f": "nosila",
+        "past_n": "nosilo",
+        "past_mpl": "nosili",
+        "past_fpl": "nosile",
+        "past_npl": "nosila"
+      },
+      "present": {
+        "stem": "nos",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "nositi",
+      "forms": {
+        "past_m": "nosil",
+        "past_f": "nosila",
+        "past_n": "nosilo",
+        "past_mpl": "nosili",
+        "past_fpl": "nosile",
+        "past_npl": "nosila",
+        "pres_1sg": "nosim",
+        "pres_2sg": "nosiš",
+        "pres_3sg": "nosi",
+        "pres_1pl": "nosimo",
+        "pres_2pl": "nosite",
+        "pres_3pl": "nosijo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "tražiti",
+      "forms": {
+        "past_m": "tražio",
+        "past_f": "tražila",
+        "past_n": "tražilo",
+        "past_mpl": "tražili",
+        "past_fpl": "tražile",
+        "past_npl": "tražila"
+      },
+      "present": {
+        "stem": "traž",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "iskati",
+      "forms": {
+        "past_m": "iskal",
+        "past_f": "iskala",
+        "past_n": "iskalo",
+        "past_mpl": "iskali",
+        "past_fpl": "iskale",
+        "past_npl": "iskala",
+        "pres_1sg": "iščem",
+        "pres_2sg": "iščeš",
+        "pres_3sg": "išče",
+        "pres_1pl": "iščemo",
+        "pres_2pl": "iščete",
+        "pres_3pl": "iščejo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "čekati",
+      "forms": {
+        "past_m": "čekao",
+        "past_f": "čekala",
+        "past_n": "čekalo",
+        "past_mpl": "čekali",
+        "past_fpl": "čekale",
+        "past_npl": "čekala"
+      },
+      "present": {
+        "stem": "ček",
+        "pattern": "a"
+      }
+    },
+    "dialect": {
+      "lemma": "čakati",
+      "forms": {
+        "past_m": "čakal",
+        "past_f": "čakala",
+        "past_n": "čakalo",
+        "past_mpl": "čakali",
+        "past_fpl": "čakale",
+        "past_npl": "čakala",
+        "pres_1sg": "čakam",
+        "pres_2sg": "čakaš",
+        "pres_3sg": "čaka",
+        "pres_1pl": "čakamo",
+        "pres_2pl": "čakate",
+        "pres_3pl": "čakajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "morati",
+      "forms": {
+        "past_m": "morao",
+        "past_f": "morala",
+        "past_n": "moralo",
+        "past_mpl": "morali",
+        "past_fpl": "morale",
+        "past_npl": "morala"
+      },
+      "present": {
+        "stem": "mor",
+        "pattern": "a"
+      }
+    },
+    "dialect": {
+      "lemma": "morati",
+      "forms": {
+        "past_m": "moral",
+        "past_f": "morala",
+        "past_n": "moralo",
+        "past_mpl": "morali",
+        "past_fpl": "morale",
+        "past_npl": "morala",
+        "pres_1sg": "moram",
+        "pres_2sg": "moraš",
+        "pres_3sg": "mora",
+        "pres_1pl": "moramo",
+        "pres_2pl": "morate",
+        "pres_3pl": "morajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "misliti",
+      "forms": {
+        "past_m": "mislio",
+        "past_f": "mislila",
+        "past_n": "mislilo",
+        "past_mpl": "mislili",
+        "past_fpl": "mislile",
+        "past_npl": "mislila"
+      },
+      "present": {
+        "stem": "misl",
+        "pattern": "i"
+      }
+    },
+    "dialect": {
+      "lemma": "misliti",
+      "forms": {
+        "past_m": "mislil",
+        "past_f": "mislila",
+        "past_n": "mislilo",
+        "past_mpl": "mislili",
+        "past_fpl": "mislile",
+        "past_npl": "mislila",
+        "pres_1sg": "mislim",
+        "pres_2sg": "misliš",
+        "pres_3sg": "misli",
+        "pres_1pl": "mislimo",
+        "pres_2pl": "mislite",
+        "pres_3pl": "mislijo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "ići",
+      "forms": {
+        "pres_1sg": "idem",
+        "pres_2sg": "ideš",
+        "pres_3sg": "ide",
+        "pres_1pl": "idemo",
+        "pres_2pl": "idete",
+        "pres_3pl": "idu",
+        "past_m": "išao",
+        "past_f": "išla",
+        "past_n": "išlo",
+        "past_mpl": "išli",
+        "past_fpl": "išle",
+        "past_npl": "išla",
+        "imp_2sg": "idi"
+      }
+    },
+    "dialect": {
+      "lemma": "iti",
+      "forms": {
+        "pres_1sg": "idem",
+        "pres_2sg": "ideš",
+        "pres_3sg": "ide",
+        "pres_1pl": "idemo",
+        "pres_2pl": "idete",
+        "pres_3pl": "idejo",
+        "past_m": "išel",
+        "past_f": "išla",
+        "past_n": "išlo",
+        "past_mpl": "išli",
+        "past_fpl": "išle",
+        "past_npl": "išla",
+        "imp_2sg": "idi"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "doći",
+      "forms": {
+        "pres_1sg": "dođem",
+        "pres_2sg": "dođeš",
+        "pres_3sg": "dođe",
+        "pres_1pl": "dođemo",
+        "pres_2pl": "dođete",
+        "pres_3pl": "dođu",
+        "past_m": "došao",
+        "past_f": "došla",
+        "past_n": "došlo",
+        "past_mpl": "došli",
+        "past_fpl": "došle",
+        "past_npl": "došla",
+        "imp_2sg": "dođi",
+        "imp_2pl": "dođite"
+      }
+    },
+    "dialect": {
+      "lemma": "dojti",
+      "forms": {
+        "pres_1sg": "dojdem",
+        "pres_2sg": "dojdeš",
+        "pres_3sg": "dojde",
+        "pres_1pl": "dojdemo",
+        "pres_2pl": "dojdete",
+        "pres_3pl": "dojdejo",
+        "past_m": "došel",
+        "past_f": "došla",
+        "past_n": "došlo",
+        "past_mpl": "došli",
+        "past_fpl": "došle",
+        "past_npl": "došla",
+        "imp_2sg": "dojdi",
+        "imp_2pl": "dojdite"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "otići",
+      "forms": {
+        "past_m": "otišao",
+        "past_f": "otišla",
+        "past_n": "otišlo",
+        "past_mpl": "otišli",
+        "past_fpl": "otišle",
+        "past_npl": "otišla"
+      }
+    },
+    "dialect": {
+      "lemma": "diti",
+      "forms": {
+        "past_m": "dišel",
+        "past_f": "dišla",
+        "past_n": "dišlo",
+        "past_mpl": "dišli",
+        "past_fpl": "dišle",
+        "past_npl": "dišla"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "izaći",
+      "forms": {
+        "past_m": "izašao",
+        "past_f": "izašla",
+        "past_n": "izašlo",
+        "past_mpl": "izašli",
+        "past_fpl": "izašle",
+        "past_npl": "izašla"
+      }
+    },
+    "dialect": {
+      "lemma": "ziti",
+      "forms": {
+        "past_m": "zišel",
+        "past_f": "zišla",
+        "past_n": "zišlo",
+        "past_mpl": "zišli",
+        "past_fpl": "zišle",
+        "past_npl": "zišla"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "biti",
+      "forms": {
+        "past_m": "bio",
+        "past_f": "bila",
+        "past_n": "bilo",
+        "past_mpl": "bili",
+        "past_fpl": "bile",
+        "past_npl": "bila"
+      }
+    },
+    "dialect": {
+      "lemma": "biti",
+      "forms": {
+        "past_m": "bil",
+        "past_f": "bila",
+        "past_n": "bilo",
+        "past_mpl": "bili",
+        "past_fpl": "bile",
+        "past_npl": "bila"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "reći",
+      "forms": {
+        "past_m": "rekao",
+        "past_f": "rekla",
+        "past_n": "reklo",
+        "past_mpl": "rekli",
+        "past_fpl": "rekle",
+        "past_npl": "rekla",
+        "imp_2sg": "reci",
+        "imp_2pl": "recite"
+      }
+    },
+    "dialect": {
+      "lemma": "reči",
+      "forms": {
+        "past_m": "rekel",
+        "past_f": "rekla",
+        "past_n": "reklo",
+        "past_mpl": "rekli",
+        "past_fpl": "rekle",
+        "past_npl": "rekla",
+        "imp_2sg": "reči",
+        "imp_2pl": "rečite"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "vidjeti",
+      "forms": {
+        "past_m": "vidio",
+        "past_f": "vidjela",
+        "past_n": "vidjelo",
+        "past_mpl": "vidjeli",
+        "past_fpl": "vidjele",
+        "past_npl": "vidjela"
+      }
+    },
+    "dialect": {
+      "lemma": "videti",
+      "forms": {
+        "past_m": "videl",
+        "past_f": "videla",
+        "past_n": "videlo",
+        "past_mpl": "videli",
+        "past_fpl": "videle",
+        "past_npl": "videla"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "moći",
+      "forms": {
+        "pres_1sg": "mogu",
+        "pres_2sg": "možeš",
+        "pres_3sg": "može",
+        "pres_1pl": "možemo",
+        "pres_2pl": "možete",
+        "pres_3pl": "mogu",
+        "past_m": "mogao",
+        "past_f": "mogla",
+        "past_n": "moglo",
+        "past_mpl": "mogli",
+        "past_fpl": "mogle",
+        "past_npl": "mogla"
+      },
+      "modalVerb": true,
+      "context": {
+        "mogu": "modal"
+      }
+    },
+    "dialect": {
+      "lemma": "moči",
+      "forms": {
+        "pres_1sg": "morem",
+        "pres_2sg": "moreš",
+        "pres_3sg": "more",
+        "pres_1pl": "moremo",
+        "pres_2pl": "morete",
+        "pres_3pl": [
+          "moro",
+          "morejo"
+        ],
+        "past_m": "mogel",
+        "past_f": "mogla",
+        "past_n": "moglo",
+        "past_mpl": "mogli",
+        "past_fpl": "mogle",
+        "past_npl": "mogla"
+      },
+      "modalVerb": true,
+      "context": {
+        "more": "modal"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "znati",
+      "forms": {
+        "pres_1sg": "znam",
+        "pres_2sg": "znaš",
+        "pres_3sg": "zna",
+        "pres_1pl": "znamo",
+        "pres_2pl": "znate",
+        "pres_3pl": "znaju"
+      }
+    },
+    "dialect": {
+      "lemma": "znati",
+      "forms": {
+        "pres_1sg": "znam",
+        "pres_2sg": "znaš",
+        "pres_3sg": "zna",
+        "pres_1pl": "znamo",
+        "pres_2pl": "znate",
+        "pres_3pl": "znajo"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "imati",
+      "forms": {
+        "pres_1sg": "imam",
+        "pres_2sg": "imaš",
+        "pres_3sg": "ima",
+        "pres_1pl": "imamo",
+        "pres_2pl": "imate",
+        "pres_3pl": "imaju",
+        "past_m": "imao",
+        "past_f": "imala",
+        "past_n": "imalo",
+        "past_mpl": "imali",
+        "past_fpl": "imale",
+        "past_npl": "imala"
+      }
+    },
+    "dialect": {
+      "lemma": "imeti",
+      "forms": {
+        "pres_1sg": "imam",
+        "pres_2sg": "imaš",
+        "pres_3sg": "ima",
+        "pres_1pl": "imamo",
+        "pres_2pl": "imate",
+        "pres_3pl": "imajo",
+        "past_m": "mel",
+        "past_f": "mela",
+        "past_n": "melo",
+        "past_mpl": "meli",
+        "past_fpl": "mele",
+        "past_npl": "mela"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "dati",
+      "forms": {
+        "past_m": "dao",
+        "past_f": "dala",
+        "past_n": "dalo",
+        "past_mpl": "dali",
+        "past_fpl": "dale",
+        "past_npl": "dala",
+        "imp_2sg": "daj",
+        "imp_2pl": "dajte"
+      }
+    },
+    "dialect": {
+      "lemma": "dati",
+      "forms": {
+        "past_m": "dal",
+        "past_f": "dala",
+        "past_n": "dalo",
+        "past_mpl": "dali",
+        "past_fpl": "dale",
+        "past_npl": "dala",
+        "imp_2sg": "dej",
+        "imp_2pl": "dejte"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "uzeti",
+      "forms": {
+        "past_m": "uzeo",
+        "past_f": "uzela",
+        "past_n": "uzelo",
+        "past_mpl": "uzeli",
+        "past_fpl": "uzele",
+        "past_npl": "uzela",
+        "imp_2sg": "uzmi",
+        "imp_2pl": "uzmite"
+      }
+    },
+    "dialect": {
+      "lemma": "zeti",
+      "forms": {
+        "past_m": "zel",
+        "past_f": "zela",
+        "past_n": "zelo",
+        "past_mpl": "zeli",
+        "past_fpl": "zele",
+        "past_npl": "zela",
+        "imp_2sg": "zemi",
+        "imp_2pl": "zemite"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "donijeti",
+      "forms": {
+        "past_m": "donio",
+        "past_f": "donijela",
+        "past_n": "donijelo",
+        "past_mpl": "donijeli",
+        "past_fpl": "donijele",
+        "past_npl": "donijela",
+        "imp_2sg": "donesi"
+      }
+    },
+    "dialect": {
+      "lemma": "donesti",
+      "forms": {
+        "past_m": "donesel",
+        "past_f": "donesla",
+        "past_n": "doneslo",
+        "past_mpl": "donesli",
+        "past_fpl": "donesle",
+        "past_npl": "donesla",
+        "imp_2sg": "donesi"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "staviti",
+      "forms": {
+        "past_m": "stavio",
+        "past_f": "stavila",
+        "past_n": "stavilo",
+        "past_mpl": "stavili",
+        "past_fpl": "stavile",
+        "past_npl": "stavila",
+        "imp_2sg": "stavi"
+      }
+    },
+    "dialect": {
+      "lemma": "deti",
+      "forms": {
+        "past_m": "del",
+        "past_f": "dela",
+        "past_n": "delo",
+        "past_mpl": "deli",
+        "past_fpl": "dele",
+        "past_npl": "dela",
+        "imp_2sg": "deni"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "otvoriti",
+      "forms": {
+        "imp_2sg": "otvori",
+        "imp_2pl": "otvorite"
+      }
+    },
+    "dialect": {
+      "lemma": "opreti",
+      "forms": {
+        "imp_2sg": "opri",
+        "imp_2pl": "oprite"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "pasti",
+      "forms": {
+        "past_m": "pao",
+        "past_f": "pala",
+        "past_n": "palo",
+        "past_mpl": "pali",
+        "past_fpl": "pale",
+        "past_npl": "pala"
+      }
+    },
+    "dialect": {
+      "lemma": "opasti",
+      "forms": {
+        "past_m": "opal",
+        "past_f": "opala",
+        "past_n": "opalo",
+        "past_mpl": "opali",
+        "past_fpl": "opale",
+        "past_npl": "opala"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "verb",
+    "standard": {
+      "lemma": "voljeti",
+      "forms": {
+        "pres_1sg": "volim",
+        "pres_2sg": "voliš",
+        "pres_3sg": "voli",
+        "pres_1pl": "volimo",
+        "pres_2pl": "volite",
+        "pres_3pl": "vole",
+        "past_m": "volio",
+        "past_f": "voljela",
+        "past_n": "voljelo",
+        "past_mpl": "voljeli",
+        "past_fpl": "voljele",
+        "past_npl": "voljela"
+      }
+    },
+    "dialect": {
+      "lemma": "voleti",
+      "forms": {
+        "pres_1sg": "volim",
+        "pres_2sg": "voliš",
+        "pres_3sg": "voli",
+        "pres_1pl": "volimo",
+        "pres_2pl": "volite",
+        "pres_3pl": "vole",
+        "past_m": "volel",
+        "past_f": "volela",
+        "past_n": "volelo",
+        "past_mpl": "voleli",
+        "past_fpl": "volele",
+        "past_npl": "volela"
+      }
+    },
+    "source": "E17 47–51, 61–76 + P"
+  }
+]

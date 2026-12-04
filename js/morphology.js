@@ -21,6 +21,14 @@ const NOUN_PATTERNS = {
     stem: 0, gender: 'm',
     endings: ['', 'a', 'u', '', '', 'i', 'on', 'i', '', 'on', 'e', 'i', 'ih', 'i'],
   },
+  medjimurjeA: {
+    stem: 1, gender: 'f',
+    endings: ['a', 'e', 'i', 'o', 'a', 'i', 'om', 'e', '', 'am', 'e', 'e', 'aj', 'ami'],
+  },
+  medjimurjeConsonant: {
+    stem: 0, gender: 'm', pluralCount: true,
+    endings: ['', 'a', 'o', '', '', 'o', 'om', 'i', 'of', 'om', 'e', 'i', 'ima', 'ima'],
+  },
 };
 
 const CASES = ['nom', 'gen', 'dat', 'acc', 'voc', 'loc', 'ins'];
@@ -44,6 +52,11 @@ const ADJECTIVE_ENDINGS = {
     f: ['a', 'e', 'on', 'u', 'a', 'on', 'on', 'e', 'ih', 'in', 'e', 'e', 'in', 'in'],
     n: ['o', 'oga', 'omen', 'o', 'o', 'on', 'in', 'a', 'ih', 'in', 'a', 'a', 'in', 'in'],
   },
+  medjimurje: {
+    m: ['i', 'oga', 'omo', 'i', 'i', 'om', 'im', 'i', 'ih', 'im', 'e', 'i', 'im', 'im'],
+    f: ['a', 'e', 'i', 'o', 'a', 'i', 'om', 'e', 'ih', 'im', 'e', 'e', 'im', 'im'],
+    n: ['o', 'oga', 'omo', 'o', 'o', 'om', 'im', 'a', 'ih', 'im', 'a', 'a', 'im', 'im'],
+  },
 };
 
 const PRESENT_SLOTS = ['pres_1sg', 'pres_2sg', 'pres_3sg', 'pres_1pl', 'pres_2pl', 'pres_3pl'];
@@ -64,8 +77,8 @@ const GOVERNED_CASES = {
   priko: ['gen'], poza: ['gen'], izvanka: ['gen'], zaraj: ['gen'],
   k: ['dat'], ka: ['dat'], prema: ['dat'], prama: ['dat'], prima: ['dat'], nasuprot: ['dat'],
   kroz: ['acc'], niz: ['acc'], uz: ['acc'],
-  pri: ['loc'], o: ['loc'], po: ['loc', 'acc'],
-  u: ['loc', 'acc'], va: ['loc', 'acc'], v: ['loc', 'acc'], na: ['loc', 'acc'],
+  pri: ['loc'], pre: ['loc'], o: ['loc'], po: ['loc', 'acc'],
+  u: ['loc', 'acc'], va: ['loc', 'acc'], v: ['loc', 'acc'], f: ['loc', 'acc'], na: ['loc', 'acc'],
   s: ['ins', 'gen'], sa: ['ins', 'gen'], z: ['ins', 'gen'], ze: ['ins', 'gen'],
   pred: ['ins', 'acc'], pod: ['ins', 'acc'], nad: ['ins', 'acc'], za: ['acc', 'ins', 'gen'],
   među: ['ins', 'acc'], med: ['ins', 'acc'], oj: ['voc'], ej: ['voc'],
@@ -77,7 +90,7 @@ const MOTION = new Set([
   'krenuo', 'krenula', 'stavim', 'stavi', 'stavio', 'stavila', 'stavili', 'stavit',
   'gren', 'greš', 'gre', 'gremo', 'gredu', 'greju', 'šal', 'šla', 'šli',
   'priden', 'prideš', 'pride', 'pridu', 'prišal', 'prišla', 'prišli',
-  'iša', 'doša', 'otiša', 'stavil', 'stavija',
+  'iša', 'doša', 'otiša', 'stavil', 'stavija', 'išel', 'došel', 'dišel', 'dojdi',
 ]);
 const OBJECT_VERBS = new Set([
   'vidim', 'vidiš', 'vidi', 'vidimo', 'vide', 'vidio', 'vidjela', 'videl', 'videla', 'vidija',
@@ -102,7 +115,7 @@ const OBJECT_LEMMAS = new Set([
 ]);
 const OBJECT_CUE_HOMOGRAPHS = new Set(['da', 'dan', 'je', 'li', 'more', 'se', 'su', 'te']);
 const QUANTIFIERS = new Set([
-  'pet', 'šest', 'sedam', 'sedan', 'osam', 'osan', 'devet', 'deset', 'mnogo', 'dosta', 'dovoljno',
+  'pet', 'šest', 'sedam', 'sedan', 'sedem', 'osam', 'osan', 'osem', 'devet', 'deset', 'mnogo', 'dosta', 'dovoljno',
   'čaša', 'čašu', 'žmuj', 'boca', 'bocu', 'vreća', 'vreću', 'vrećica', 'vrećicu',
   'kilogram', 'kilograma', 'kilograme', 'kila', 'kile', 'kilu',
 ]);
@@ -112,15 +125,15 @@ const LOCATION = new Set([
   'sedin', 'sediš', 'sedi', 'sedimo', 'sede', 'stojin', 'sidin', 'sidi', 'osta',
 ]);
 const AUXILIARIES = new Set([
-  'sam', 'san', 'sem', 'si', 'je', 'smo', 'ste', 'su',
-  'nisam', 'nisan', 'nisi', 'nije', 'ni', 'nismo', 'niste', 'nisu',
+  'sam', 'san', 'sem', 'si', 'je', 'smo', 'ste', 'su', 'so',
+  'nisam', 'nisan', 'nisi', 'nije', 'neje', 'ni', 'nismo', 'niste', 'nisu', 'neso',
   'ću', 'ćeš', 'će', 'ćemo', 'ćete', 'bi', 'bih', 'bismo', 'biste',
 ]);
 const PRONOUN_CLITICS = new Set(['ga', 'ju', 'me', 'te', 'nas', 'vas', 'ih', 'jih', 'mi', 'ti', 'mu', 'joj', 'nam', 'vam', 'im', 'nan', 'van', 'njin']);
 const OBJECT_CLITICS = new Set([...PRONOUN_CLITICS, 'se', 'je']);
 const FUTURE_CLITICS = new Set(['ću', 'ćeš', 'će', 'ćemo', 'ćete']);
-const COPULAS = new Set(['sam', 'san', 'sem', 'si', 'je', 'smo', 'ste', 'su', 'siju', 'jesu', 'nije', 'nisu']);
-const TWO_FORMS = new Set(['dva', 'dvije', 'dve', 'dvi']);
+const COPULAS = new Set(['sam', 'san', 'sem', 'si', 'je', 'smo', 'ste', 'su', 'so', 'siju', 'jesu', 'nije', 'neje', 'nisu', 'neso']);
+const TWO_FORMS = new Set(['dva', 'dvo', 'dvije', 'dve', 'dvi']);
 const FEMININE_TWO_FORMS = new Set(['dvije', 'dve', 'dvi']);
 const SMALL_COUNTS = new Set([...TWO_FORMS, 'tri', 'četiri', 'četire']);
 
@@ -143,7 +156,9 @@ function nounForms(spec) {
   const forms = pattern ? endingForms(NOMINAL_SLOTS, pattern.endings, stem) : {};
   const gender = spec.gender ?? pattern?.gender;
   if (spec.animate && gender === 'm' && forms.gen_sg) forms.acc_sg = forms.gen_sg;
-  return { forms: { ...forms, nom_sg: spec.lemma, ...spec.forms }, gender };
+  const resolved = { ...forms, nom_sg: spec.lemma, ...spec.forms };
+  if (pattern?.pluralCount && !resolved.count) resolved.count = resolved.nom_pl;
+  return { forms: resolved, gender, pluralCount: Boolean(pattern?.pluralCount) };
 }
 
 function adjectiveForms(spec) {
@@ -227,6 +242,8 @@ export function buildMorphology(paradigms, entries, from, to) {
           objectVerb: type === 'verb' && !reflexive && (transitive ?? OBJECT_LEMMAS.has(standard.lemma)),
           sourceGender: source.gender,
           targetGender: target.gender,
+          sourcePluralCount: source.pluralCount,
+          targetPluralCount: target.pluralCount,
           sourceAnimate: Boolean(sides[from].animate),
           targetAnimate: Boolean(sides[to].animate),
           targetForms: target.forms,
@@ -302,9 +319,10 @@ function countedNounCandidates(parts, index, morphology, numeral) {
 }
 
 function countedAdjectiveOptions(morphology, parts, index, noun) {
-  const { sourceGender, targetGender } = noun;
-  const sourceSlots = sourceGender === 'f' ? ['f_nom_pl', 'f_acc_pl'] : ['n_nom_pl', 'n_acc_pl', 'm_nom_pl'];
-  const targetSlot = targetGender === 'f' ? 'f_nom_pl' : 'n_nom_pl';
+  const { sourceGender, targetGender, sourcePluralCount, targetPluralCount } = noun;
+  const sourceSlots = sourceGender === 'f' ? ['f_nom_pl', 'f_acc_pl']
+    : sourcePluralCount ? ['m_nom_pl'] : ['n_nom_pl', 'n_acc_pl', 'm_nom_pl'];
+  const targetSlot = targetGender === 'f' ? 'f_nom_pl' : targetPluralCount ? 'm_nom_pl' : 'n_nom_pl';
   return candidatesAt(parts, index, morphology).flatMap((candidate) => {
     const degree = candidate.slot.match(/^(?:cmp|sup)_/u)?.[0] ?? '';
     if (!sourceSlots.includes(candidate.slot.slice(degree.length))) return [];
@@ -315,7 +333,7 @@ function countedAdjectiveOptions(morphology, parts, index, noun) {
 // The common count construction after 2–4 needs its own agreement.
 // https://gramatika.hr/pravilo/brojevi/32/
 // A reviewed exceptional noun can supply a count form (e.g. "tri dni").
-export function countedGroupOptions(parts, morphology, feminineTwo) {
+export function countedGroupOptions(parts, morphology, two) {
   const replacements = new Map();
   for (let index = 0; index < parts.length; index += 1) {
     const numeral = parts[index].key;
@@ -329,7 +347,7 @@ export function countedGroupOptions(parts, morphology, feminineTwo) {
         const noun = nouns[0];
         const agreement = modifiers.map((modifier) => countedAdjectiveOptions(morphology, parts, modifier, noun));
         if (agreement.every((options) => options.length)) {
-          if (TWO_FORMS.has(numeral)) replacements.set(index, [noun.targetGender === 'f' ? feminineTwo : 'dva']);
+          if (TWO_FORMS.has(numeral)) replacements.set(index, [noun.targetGender === 'f' ? two.feminine : two.other]);
           const targetSlot = noun.targetGender === 'f' ? 'nom_pl' : 'gen_sg';
           replacements.set(next, list(noun.targetForms.count ?? noun.targetForms[targetSlot]));
           modifiers.forEach((modifier, i) => replacements.set(modifier, preferredFirst(agreement[i], parts[modifier].key)));
@@ -463,7 +481,8 @@ function nearReflexiveClitic(parts, index) {
   });
 }
 
-const SUBJECT_PRONOUNS = new Set(['ja', 'jas', 'ti', 'on', 'ona', 'ono', 'mi', 'vi', 'oni', 'one']);
+const FIRST_PERSON_SUBJECTS = new Set(['ja', 'jas', 'jo']);
+const SUBJECT_PRONOUNS = new Set([...FIRST_PERSON_SUBJECTS, 'ti', 'on', 'ona', 'ono', 'mi', 'vi', 'oni', 'one']);
 const PERSONAL_AUXILIARIES = new Set(['sam', 'san', 'sem', 'si', 'smo', 'ste']);
 
 export function canUseAuxiliary(parts, index, morphology) {
@@ -473,7 +492,7 @@ export function canUseAuxiliary(parts, index, morphology) {
   // fills the auxiliary slot. "Sam sam došao" keeps its second clitic.
   const firstPerson = ['sam', 'san', 'sem'];
   if ([previous, next].some((word) => COPULAS.has(word) && !firstPerson.includes(word))) return false;
-  if (['ja', 'jas'].includes(previous)) return true;
+  if (FIRST_PERSON_SUBJECTS.has(previous)) return true;
   return [-1, 1].some((step) => {
     let cursor = index;
     for (let distance = 0; distance < 3; distance += 1) {

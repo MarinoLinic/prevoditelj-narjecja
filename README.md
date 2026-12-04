@@ -2,13 +2,13 @@
 
 [Otvori prevoditelj](https://marinolinic.github.io/prevoditelj-narjecja/)
 
-Prevoditelj obrađuje standardni hrvatski, kvarnerski čakavski, tradicionalni splitski, suvremeni zadarski, zagrebački kajkavski i ekavski srpski. Odaberite govor i pismo za svaku stranu. Pokriveni izrazi i gramatički oblici prevode se u oba smjera. Ako prevoditelj ne prepozna riječ, ona ostaje u tekstu.
+Prevoditelj obrađuje standardni hrvatski, kvarnerski čakavski, tradicionalni splitski, suvremeni zadarski, zagrebački kajkavski, međimurski i ekavski srpski. Odaberite govor i pismo za svaku stranu. Pokriveni izrazi i gramatički oblici prevode se u oba smjera. Ako prevoditelj ne prepozna riječ, ona ostaje u tekstu.
 
-| Zadarski prijevod | Splitski prijevod |
-| --- | --- |
-| ![Prijevod na zadarski s označenim promjenama](docs/screenshots/zadarski.png) | ![Prijevod na splitski s označenim promjenama](docs/screenshots/splitski.png) |
+| Međimurski prijevod | Zadarski prijevod | Splitski prijevod |
+| --- | --- | --- |
+| ![Prijevod na međimurski s označenim promjenama](docs/screenshots/medjimurski.png) | ![Prijevod na zadarski s označenim promjenama](docs/screenshots/zadarski.png) | ![Prijevod na splitski s označenim promjenama](docs/screenshots/splitski.png) |
 
-[Glagoljica na telefonu](docs/screenshots/glagoljica-mobitel.png)
+[Međimurski na telefonu](docs/screenshots/medjimurski-mobitel.png) · [Glagoljica na telefonu](docs/screenshots/glagoljica-mobitel.png)
 
 ## Pokretanje i provjera
 
@@ -50,6 +50,7 @@ Noto Sans Glagolitic i Noto Naskh Arabic učitavaju se iz `assets/fonts/`. Tamo 
 - [Kvarnerski čakavski](docs/kvarner.md) obuhvaća kvarnerski rječnik, kastavske dopune i gramatičke izvore.
 - [Splitski](docs/dalmatian.md) sadrži opis profila, opseg, frekvencijski presjek i izvore.
 - [Zadarski](docs/zadar.md) opisuje suvremeni gradski govor Zadra i izvore uz svaki par.
+- [Međimurski](docs/medjimurje.md) ima kao osnovu govor Svete Marije u Donjem Međimurju.
 - [Zagrebačka kajkavština i ekavski srpski](docs/additional-profiles.md) sadrži izvore i uvjete uporabe morfoloških podataka.
 - [Arhiv](graveyard/) sadrži uvezene izvore kvarnerskog rječnika i jednokratne skripte kojima su očišćeni.
 - [Provjere i frekvencijski presjek](docs/verification.md) opisuju automatske provjere svih profila, uključujući prvih 5000 standardnih lema.

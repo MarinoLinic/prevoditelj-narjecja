@@ -68,8 +68,11 @@ function buildIndex(entries, grammar, from, to, random) {
   }
 
   const morphology = buildMorphology(grammar, entries, from, to);
-  const feminineTwo = from === 'standard' ? lexical.get('dvije')?.[0] ?? 'dvije' : 'dvije';
-  return { lexical, particles, auxiliaries, maxPhraseWords, morphology, feminineTwo };
+  const two = {
+    feminine: from === 'standard' ? lexical.get('dvije')?.[0] ?? 'dvije' : 'dvije',
+    other: from === 'standard' ? lexical.get('dva')?.[0] ?? 'dva' : 'dva',
+  };
+  return { lexical, particles, auxiliaries, maxPhraseWords, morphology, two };
 }
 
 function findPhrase(parts, start, { maxPhraseWords, lexical }) {
@@ -145,7 +148,7 @@ function convert(parts, lookups, alternativeOffset) {
   const standalone = parts.filter((part) => part.type === 'word').length === 1
     && parts.every((part) => part.type === 'word' || /^[\s\p{P}]*$/u.test(part.text));
   const singleLetterIsInitial = parts.some((part) => part.type === 'word' && part.text !== part.text.toUpperCase());
-  const counted = countedGroupOptions(parts, lookups.morphology, lookups.feminineTwo);
+  const counted = countedGroupOptions(parts, lookups.morphology, lookups.two);
   let index = 0;
   let matched = 0;
   let hasAlternatives = false;
