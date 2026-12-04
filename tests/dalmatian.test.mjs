@@ -108,5 +108,5 @@ test('kazalo izvora prati sve splitske parove', () => {
   const records = sources.trimEnd().split(/\r?\n/u).slice(1);
   assert.deepEqual(records.map((record) => record.split('\t').slice(0, 2)),
     dalmatian.map((row) => [row.dialect, row.standard]));
-  assert.ok(records.every((record) => /\t(?:GJ21|GT21|G23|G14|G15|T00|M17|D08|M0|A|G13|TP15|A18|B21|VB23|R25|TR08)$/u.test(record)));
+  assert.ok(records.every((record) => /\t(?:GJ21|GT21|G23|G14|G15|T00|M17|D08|M0|A|G13|TP15|A18|B21|VB23|R25|TR08|DP19|P04)$/u.test(record)));
 });

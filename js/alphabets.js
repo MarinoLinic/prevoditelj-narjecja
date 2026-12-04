@@ -1,3 +1,5 @@
+import { plainCroatian } from './text.js';
+
 export const ALPHABETS = Object.freeze(['latin', 'glagolitic', 'cyrillic', 'arebica']);
 
 export const ALPHABET_LABELS = Object.freeze({
@@ -99,7 +101,7 @@ function latinToAlphabet(text, alphabet) {
   if (alphabet === 'latin') return text;
   const mapping = ALPHABETS.includes(alphabet) ? MAPS[alphabet] : null;
   if (!mapping) return text;
-  return text.normalize('NFC').replace(/\p{L}+/gu, (word) => {
+  return plainCroatian(text).replace(/\p{L}+/gu, (word) => {
     const points = [...word];
     const stem = word.match(SPLIT_DIGRAPH_STEM)?.[0];
     const splitIndex = stem ? stem.length - 1 : -1;

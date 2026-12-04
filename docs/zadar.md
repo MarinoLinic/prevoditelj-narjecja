@@ -10,8 +10,9 @@ Primjeri u oba smjera.
 | Vidim bijelu stolicu u kuhinji. | Vidin bilu katrigu u kužini. |
 | Stavio sam ručnik kraj prozora. | Stavija san šugaman kraj ponistre. |
 | Donesi dvije rajčice. | Donesi dva pomidora. |
+| Vidim brodove. Prozor je bio otvoren. | Vidin brodi. Ponistra je bila otvorena. |
 
-[Rječnik](../data/zadar.json) sadrži 210 redaka i 200 prijevodnih parova. [Gramatika](../data/zadar-grammar.json) sadrži 105 paradigmi s vezama na izvore. [Kazalo](zadar-sources.tsv) uz svaki redak navodi izvor. Oznaka `P` znači da je oblik izveden iz zabilježenog leksema ili osnove i opisanog mjesnog obrasca. Zabilježeni oblici imaju prednost pri izboru, a svi parovi nose oznaku projektnog podrijetla. Tekstovi, snimke i izvorni rječnici dostupni su kod svojih izdavača.
+[Rječnik](../data/zadar.json) sadrži 221 redak i 211 prijevodnih parova. [Gramatika](../data/zadar-grammar.json) sadrži 112 paradigmi s vezama na izvore. [Kazalo](zadar-sources.tsv) uz svaki redak navodi izvor. Oznaka `P` znači da je oblik izveden iz zabilježenog leksema ili osnove i opisanog mjesnog obrasca. Zabilježeni oblici imaju prednost pri izboru, a svi parovi nose oznaku projektnog podrijetla. Tekstovi, snimke i izvorni rječnici dostupni su kod svojih izdavača.
 
 ## Izvori
 

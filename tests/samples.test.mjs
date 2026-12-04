@@ -40,14 +40,17 @@ test('uobičajene kvarnerske riječi biraju potvrđeni oblik umjesto užeg znač
   assert.equal(translator.translate('Da, gren va kuću.', 'chakavian', 'standard'), 'Da, idem u kuću.');
 });
 
-test('svi jezični smjerovi završavaju s potpunim segmentima i izvornom interpunkcijom', () => {
-  const phrase = 'Gdje si bio? Što si radio? U srijedu sam čitao novu knjigu.';
-  for (const source of LANGUAGES) {
-    const example = translator.translate(phrase, 'standard', source);
-    for (const target of LANGUAGES) {
-      const { text, segments } = translator.inspect(example, source, target);
-      assert.equal(segments.map((segment) => segment.text).join(''), text);
-      assert.equal(punctuation(text), punctuation(phrase), `${source} → ${target}`);
+test('svih 20 primjera u 49 smjerova zadržava segmente, razmake redaka i interpunkciju', () => {
+  for (const sample of samples) {
+    for (const source of LANGUAGES) {
+      const example = translator.translate(sample.text, 'standard', source);
+      for (const target of LANGUAGES) {
+        const label = `${sample.title} (${source} → ${target})`;
+        const { text, segments } = translator.inspect(example, source, target);
+        assert.equal(segments.map((segment) => segment.text).join(''), text, label);
+        assert.equal(punctuation(text), punctuation(sample.text), label);
+        assert.equal(text.match(/\r?\n/g)?.length, sample.text.match(/\r?\n/g)?.length, label);
+      }
     }
   }
 });

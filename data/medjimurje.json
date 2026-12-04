@@ -1412,5 +1412,173 @@
     "note": "",
     "type": "phrase",
     "origin": "synthetic"
+  },
+  {
+    "dialect": "roka",
+    "standard": "ruka",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oreh",
+    "standard": "orah",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čavel",
+    "standard": "čavao",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "polnoč",
+    "standard": "ponoć",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "spati",
+    "standard": "spavati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čakati",
+    "standard": "čekati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "v roki",
+    "standard": "u ruci",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "v roko",
+    "standard": "u ruku",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "na nogaj",
+    "standard": "na nogama",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ne smem",
+    "standard": "ne smijem",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nemrem",
+    "standard": "ne mogu",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nemreš",
+    "standard": "ne možeš",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nemre",
+    "standard": "ne može",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nemremo",
+    "standard": "ne možemo",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nemrete",
+    "standard": "ne možete",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dober",
+    "standard": "dobar",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "naj gledati",
+    "standard": "ne gledaj",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "naj iti",
+    "standard": "ne idi",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "naj diti",
+    "standard": "nemoj otići",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pozovati",
+    "standard": "pozvati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obedvo",
+    "standard": "oba",
+    "note": "Za muški i srednji rod.",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obedve",
+    "standard": "obje",
+    "note": "Za ženski rod.",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "saki",
+    "standard": "svaki",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "koj",
+    "standard": "koji",
+    "note": "",
+    "type": "pronoun",
+    "origin": "synthetic"
   }
 ]

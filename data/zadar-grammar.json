@@ -2315,5 +2315,214 @@
       }
     },
     "source": "S24 141 + P"
+  },
+  {
+    "type": "noun",
+    "source": "V15 142; M12 321–322 + P",
+    "standard": {
+      "lemma": "noga",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "nozi",
+        "loc_sg": "nozi",
+        "gen_pl": "nogu"
+      }
+    },
+    "dialect": {
+      "lemma": "noga",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "nozi",
+        "loc_sg": "nozi",
+        "gen_pl": "nogu",
+        "ins_sg": [
+          "nogon",
+          "nogom"
+        ],
+        "dat_pl": [
+          "nogama",
+          "nogon"
+        ]
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "V15 141 + P",
+    "standard": {
+      "lemma": "pčela",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "čela",
+      "pattern": "a",
+      "forms": {
+        "ins_sg": [
+          "čelon",
+          "čelom"
+        ]
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "V15 142; M12 321–322 + P",
+    "standard": {
+      "lemma": "nož",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "nožem",
+        "gen_pl": "noževa",
+        "nom_pl": "noževi",
+        "acc_pl": "noževe",
+        "loc_pl": "noževima",
+        "ins_pl": "noževima",
+        "dat_pl": "noževima"
+      }
+    },
+    "dialect": {
+      "lemma": "nož",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": [
+          "nožon",
+          "nožem"
+        ],
+        "gen_pl": "noževa",
+        "nom_pl": "noževi",
+        "acc_pl": "noževe",
+        "loc_pl": "noževima",
+        "ins_pl": "noževima",
+        "dat_pl": "noževima"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "V15 142; M12 321–322 + P",
+    "standard": {
+      "lemma": "nov",
+      "pattern": "standard",
+      "stem": "nov"
+    },
+    "dialect": {
+      "lemma": "nov",
+      "pattern": "split",
+      "stem": "nov"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "V15 142 + P",
+    "standard": {
+      "lemma": "poludjeti",
+      "forms": {
+        "past_m": "poludio",
+        "past_f": "poludjela",
+        "past_n": "poludjelo",
+        "past_mpl": "poludjeli",
+        "past_fpl": "poludjele",
+        "past_npl": "poludjela",
+        "pres_1sg": "poludim",
+        "pres_2sg": "poludiš",
+        "pres_3sg": "poludi",
+        "pres_1pl": "poludimo",
+        "pres_2pl": "poludite",
+        "pres_3pl": "polude"
+      }
+    },
+    "dialect": {
+      "lemma": "poluditi",
+      "forms": {
+        "past_m": "poludija",
+        "past_f": "poludila",
+        "past_n": "poludilo",
+        "past_mpl": "poludili",
+        "past_fpl": "poludile",
+        "past_npl": "poludila",
+        "pres_1sg": "poludin",
+        "pres_2sg": "poludiš",
+        "pres_3sg": "poludi",
+        "pres_1pl": "poludimo",
+        "pres_2pl": "poludite",
+        "pres_3pl": "polude"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "V15 142 + P",
+    "standard": {
+      "lemma": "boljeti",
+      "forms": {
+        "past_m": "bolio",
+        "past_f": "boljela",
+        "past_n": "boljelo",
+        "past_mpl": "boljeli",
+        "past_fpl": "boljele",
+        "past_npl": "boljela",
+        "pres_1sg": "bolim",
+        "pres_2sg": "boliš",
+        "pres_3sg": "boli",
+        "pres_1pl": "bolimo",
+        "pres_2pl": "bolite",
+        "pres_3pl": "bole"
+      }
+    },
+    "dialect": {
+      "lemma": "boliti",
+      "forms": {
+        "past_m": "bolija",
+        "past_f": "bolila",
+        "past_n": "bolilo",
+        "past_mpl": "bolili",
+        "past_fpl": "bolile",
+        "past_npl": "bolila",
+        "pres_1sg": "bolin",
+        "pres_2sg": "boliš",
+        "pres_3sg": "boli",
+        "pres_1pl": "bolimo",
+        "pres_2pl": "bolite",
+        "pres_3pl": [
+          "bolu",
+          "bole"
+        ]
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "V15 142–143; M12 321–322 + P",
+    "standard": {
+      "lemma": "jedan",
+      "pattern": "standard",
+      "stem": "jedn",
+      "forms": {
+        "m_nom_sg": "jedan",
+        "m_acc_sg": "jedan",
+        "m_acc_sg_live": [
+          "jednog",
+          "jednoga"
+        ],
+        "n_nom_sg": "jedno",
+        "n_acc_sg": "jedno"
+      }
+    },
+    "dialect": {
+      "lemma": "jedan",
+      "pattern": "standard",
+      "stem": "jedn",
+      "forms": {
+        "m_nom_sg": "jedan",
+        "m_acc_sg": "jedan",
+        "m_acc_sg_live": [
+          "jednog",
+          "jednoga"
+        ],
+        "n_nom_sg": "jedno",
+        "n_acc_sg": "jedno"
+      }
+    }
   }
 ]

@@ -8,8 +8,9 @@ Profil **Međimurski** (`medjimurje` u poveznicama) temelji se na zabilježenom 
 | Što si radio jučer? Dođi sa mnom u kuću. | Kaj si delal fčera? Dojdi z menom f hižo. |
 | Bijela kuća, u bijeloj kući, s bijelom kućom. | Bela hiža, v beli hiži, z belom hižom. |
 | Susjedi su došli kući. | Sosedi so došli dimo. |
+| Ide spavati. Mora spavati. | Ide spat. Mora spati. |
 
-[Rječnik](../data/medjimurje.json) ima 202 retka, od kojih 201 ima prijevodni par. [Gramatika](../data/medjimurje-grammar.json) ima 84 paradigme. One obuhvaćaju padeže, pridjevsku sklonidbu, slaganje u brojnoj skupini te oblike prezenta, perfekta i imperativa. Primjeri futura obuhvaćaju česte izraze s glagolima `delati` i `dojti`. Kod dvojbe značenje može odrediti kontekst, primjerice u paru `morje` (more) i `more delati` (može raditi).
+[Rječnik](../data/medjimurje.json) ima 226 redaka, od kojih 225 ima prijevodni par. [Gramatika](../data/medjimurje-grammar.json) ima 100 paradigmi. Obuhvaća padeže, pridjevsku sklonidbu, slaganje u brojnoj skupini te oblike prezenta, perfekta i imperativa. Za uvrštene glagole futur spaja oblike `bom/boš/bo` s glagolskim pridjevom radnim, a glagoli kretanja mogu uvesti supin. Kod dvojbe značenje može odrediti kontekst, primjerice u paru `morje` (more) i `more delati` (može raditi). [Erdelji 2017, str. 45–50](https://repozitorij.unipu.hr/theses/unipu%3A1766/download?file_number=0#page=48)
 
 [Kazalo izvora](medjimurje-sources.tsv) prati rječničke retke, a oznaka izvora nalazi se i u svakoj paradigmi. Oznaka `P` upućuje na oblik ili izraz sastavljen prema opisanom obrascu. Posebni mjesni likovi i inačice mogu se razlikovati među govornicima. Profil radi s pokrivenim pisanim oblicima i odabranim višerječnim izrazima. `node --test tests/medjimurje.test.mjs` provjerava primjere u oba smjera, uključujući prijelaz u zagrebačku kajkavštinu preko standardnoga hrvatskog. [Frekvencijski presjek](verification.md)
 

@@ -29,4 +29,6 @@ U drugome prolazu strojno je pregledano svih 2340 zapisa prethodnoga izdanja. Oz
 
 Nakon provjere ostala su 2292 zapisa, od kojih je 1916 prijevodnih parova. Česte istopisnice s drukčijim hrvatskim ključem pale su sa 104 na 58 zapisa. U smjeru prema standardu varijante i dalje dijele 227 ključeva, u usporedbi s 274 u prethodnome izdanju. Taj zbroj uključuje i potvrđenu višeznačnost.
 
+Sljedećom dopunom rječnik je proširen na 2385 zapisa i 2009 prijevodnih parova, uz 125 gramatičkih paradigmi. Uvršteni su, među ostalima, `četrtak`, `komun` i `čitat`. U prijevodu `Tavola ka je va kući je vela` pridjev i odnosna zamjenica slažu se s glavnom imenicom. [Kastavski rječnik](https://kastav.poduckun.net/rjecnik/), [Provjere](verification.md)
+
 Ponovljiva provjera prijevodnog indeksa nalazi se u `tests/kvarner-data.test.mjs`. Pokrenite `node --test tests/kvarner-data.test.mjs` za istopisnice, dvosmjerne fraze i parove iz zajedničkih izvornih redaka. Pojedine rijetke ili mjesno ograničene natuknice oslanjaju se na naslijeđeni izvor. Ove provjere obuhvaćaju rječničko ponašanje u konkretnim rečenicama, a potpuna razdioba svih značenja ovisi o lokalnoj potvrdi i kontekstu.

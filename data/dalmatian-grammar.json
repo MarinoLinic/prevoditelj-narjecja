@@ -2874,6 +2874,7 @@
     "transitive": false,
     "standard": {
       "lemma": "trebati",
+      "modalVerb": true,
       "present": {
         "pattern": "a",
         "stem": "treb"
@@ -2886,6 +2887,7 @@
     },
     "dialect": {
       "lemma": "tribat",
+      "modalVerb": true,
       "present": {
         "pattern": "an",
         "stem": "trib"
@@ -4515,13 +4517,17 @@
   },
   {
     "type": "verb",
-    "source": "GT21, str. 64; G15, str. 86",
+    "source": "GT21, str. 64; G15, str. 86; P04, str. 279 + P",
     "transitive": true,
     "standard": {
       "lemma": "naći",
       "present": {
         "pattern": "e",
         "stem": "nađ"
+      },
+      "participle": {
+        "stem": "naš",
+        "masculine": "našao"
       },
       "imperative": "nađi"
     },
@@ -4530,6 +4536,10 @@
       "present": {
         "pattern": "en",
         "stem": "najd"
+      },
+      "participle": {
+        "stem": "naš",
+        "masculine": "naša"
       },
       "imperative": "najdi"
     }
@@ -6700,6 +6710,393 @@
       "imperative": "uvati",
       "forms": {
         "pres_3pl": "uvatidu"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "DP19; GJ21 49–53 + P",
+    "standard": {
+      "lemma": "pivo",
+      "pattern": null,
+      "gender": "n",
+      "forms": {
+        "gen_sg": "piva",
+        "dat_sg": "pivu",
+        "acc_sg": "pivo",
+        "nom_pl": "piva",
+        "gen_pl": "piva",
+        "acc_pl": "piva",
+        "loc_sg": "pivu",
+        "ins_sg": "pivom"
+      }
+    },
+    "dialect": {
+      "lemma": "piva",
+      "pattern": "splitA",
+      "forms": {
+        "gen_sg": "pive",
+        "acc_sg": "pivu",
+        "nom_pl": "pive",
+        "gen_pl": "pivi",
+        "acc_pl": "pive",
+        "ins_sg": [
+          "pivon",
+          "pivom"
+        ]
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G15; GJ21 49–53 + P",
+    "standard": {
+      "lemma": "pile",
+      "pattern": null,
+      "gender": "n",
+      "forms": {
+        "gen_sg": "pileta",
+        "dat_sg": "piletu",
+        "acc_sg": "pile",
+        "loc_sg": "piletu",
+        "ins_sg": "piletom"
+      }
+    },
+    "dialect": {
+      "lemma": "pulastar",
+      "pattern": "consonant",
+      "stem": "pulastr",
+      "animate": true,
+      "forms": {
+        "gen_sg": "pulastra",
+        "dat_sg": "pulastro",
+        "acc_sg": [
+          "pulastra",
+          "pulastar"
+        ],
+        "loc_sg": "pulastru",
+        "ins_sg": "pulastron",
+        "gen_pl": "pulastri"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "TR08; G13; GJ21 49–53 + P",
+    "standard": {
+      "lemma": "pjesma",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "pisma",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "noun",
+    "source": "G23; TP15; GJ21 49–53 + P",
+    "standard": {
+      "lemma": "hotel",
+      "pattern": "consonant",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "otel",
+      "pattern": "consonant",
+      "forms": {
+        "ins_sg": "otelon"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GT21; GJ21 49–53 + P",
+    "standard": {
+      "lemma": "šteta",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "šćeta",
+      "pattern": "splitA",
+      "forms": {}
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GT21; GJ21 55–62 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "zvati",
+      "forms": {
+        "past_m": "zvao",
+        "past_f": "zvala",
+        "past_n": "zvalo",
+        "past_mpl": "zvali",
+        "past_fpl": "zvale",
+        "past_npl": "zvala",
+        "pres_1sg": "zovem",
+        "pres_2sg": "zoveš",
+        "pres_3sg": "zove",
+        "pres_1pl": "zovemo",
+        "pres_2pl": "zovete",
+        "pres_3pl": "zovu"
+      }
+    },
+    "dialect": {
+      "lemma": "zvat",
+      "forms": {
+        "past_m": "zva",
+        "past_f": "zvala",
+        "past_n": "zvalo",
+        "past_mpl": "zvali",
+        "past_fpl": "zvale",
+        "past_npl": "zvala",
+        "pres_1sg": "zoven",
+        "pres_2sg": "zoveš",
+        "pres_3sg": "zove",
+        "pres_1pl": "zovemo",
+        "pres_2pl": "zovete",
+        "pres_3pl": [
+          "zovu",
+          "zovedu"
+        ]
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "GJ21; GT21 + P",
+    "standard": {
+      "lemma": "lagati",
+      "forms": {
+        "past_m": "lagao",
+        "past_f": "lagala",
+        "past_n": "lagalo",
+        "past_mpl": "lagali",
+        "past_fpl": "lagale",
+        "past_npl": "lagala",
+        "pres_1sg": "lažem",
+        "pres_2sg": "lažeš",
+        "pres_3sg": "laže",
+        "pres_1pl": "lažemo",
+        "pres_2pl": "lažete",
+        "pres_3pl": "lažu"
+      }
+    },
+    "dialect": {
+      "lemma": "lagat",
+      "forms": {
+        "past_m": "laga",
+        "past_f": "lagala",
+        "past_n": "lagalo",
+        "past_mpl": "lagali",
+        "past_fpl": "lagale",
+        "past_npl": "lagala",
+        "pres_1sg": "lažen",
+        "pres_2sg": "lažeš",
+        "pres_3sg": "laže",
+        "pres_1pl": "lažemo",
+        "pres_2pl": "lažete",
+        "pres_3pl": "lažu"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "TR08; GJ21 55–62 + P",
+    "standard": {
+      "lemma": "odgovoriti",
+      "forms": {
+        "past_m": "odgovorio",
+        "past_f": "odgovorila",
+        "past_n": "odgovorilo",
+        "past_mpl": "odgovorili",
+        "past_fpl": "odgovorile",
+        "past_npl": "odgovorila",
+        "pres_1sg": "odgovorim",
+        "pres_2sg": "odgovoriš",
+        "pres_3sg": "odgovori",
+        "pres_1pl": "odgovorimo",
+        "pres_2pl": "odgovorite",
+        "pres_3pl": "odgovore"
+      }
+    },
+    "dialect": {
+      "lemma": "odgovorit",
+      "forms": {
+        "past_m": "odgovorija",
+        "past_f": "odgovorila",
+        "past_n": "odgovorilo",
+        "past_mpl": "odgovorili",
+        "past_fpl": "odgovorile",
+        "past_npl": "odgovorila",
+        "pres_1sg": "odgovorin",
+        "pres_2sg": "odgovoriš",
+        "pres_3sg": "odgovori",
+        "pres_1pl": "odgovorimo",
+        "pres_2pl": "odgovorite",
+        "pres_3pl": "odgovore"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "A; GT21; GJ21 55–62 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "peći",
+      "forms": {
+        "past_m": "pekao",
+        "past_f": "pekla",
+        "past_n": "peklo",
+        "past_mpl": "pekli",
+        "past_fpl": "pekle",
+        "past_npl": "pekla",
+        "pres_1sg": "pečem",
+        "pres_2sg": "pečeš",
+        "pres_3sg": "peče",
+        "pres_1pl": "pečemo",
+        "pres_2pl": "pečete",
+        "pres_3pl": "peku"
+      }
+    },
+    "dialect": {
+      "lemma": "peć",
+      "forms": {
+        "past_m": "peka",
+        "past_f": "pekla",
+        "past_n": "peklo",
+        "past_mpl": "pekli",
+        "past_fpl": "pekle",
+        "past_npl": "pekla",
+        "pres_1sg": "pečen",
+        "pres_2sg": "pečeš",
+        "pres_3sg": "peče",
+        "pres_1pl": "pečemo",
+        "pres_2pl": "pečete",
+        "pres_3pl": "peku"
+      },
+      "context": {
+        "peć": "infinitive"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "P04, str. 278–279 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "čitati",
+      "present": { "pattern": "a", "stem": "čit" },
+      "participle": { "stem": "čita", "masculine": "čitao" },
+      "imperative": "čitaj"
+    },
+    "dialect": {
+      "lemma": "čitat",
+      "present": { "pattern": "an", "stem": "čit" },
+      "participle": { "stem": "čita", "masculine": "čita" },
+      "imperative": "čitaj",
+      "context": { "čita": "participle" }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "A; GJ21 49–53 + P",
+    "standard": {
+      "lemma": "peć",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "peći",
+        "dat_sg": "peći",
+        "acc_sg": "peć",
+        "loc_sg": "peći",
+        "ins_sg": [
+          "peći",
+          "pećju"
+        ]
+      }
+    },
+    "dialect": {
+      "lemma": "peć",
+      "gender": "f",
+      "forms": {
+        "gen_sg": "peći",
+        "dat_sg": "peći",
+        "acc_sg": "peć",
+        "loc_sg": "peći",
+        "ins_sg": "peći"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "GJ21 49–53 + P",
+    "standard": {
+      "lemma": "pismo",
+      "pattern": null,
+      "gender": "n",
+      "forms": {
+        "gen_sg": "pisma",
+        "dat_sg": "pismu",
+        "acc_sg": "pismo",
+        "loc_sg": "pismu",
+        "ins_sg": "pismom",
+        "nom_pl": "pisma",
+        "acc_pl": "pisma"
+      }
+    },
+    "dialect": {
+      "lemma": "pismo",
+      "pattern": null,
+      "gender": "n",
+      "forms": {
+        "gen_sg": "pisma",
+        "dat_sg": "pismu",
+        "acc_sg": "pismo",
+        "loc_sg": "pismu",
+        "ins_sg": [
+          "pismon",
+          "pismom"
+        ],
+        "nom_pl": "pisma",
+        "acc_pl": "pisma"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "P04, str. 276, 279; GJ21, str. 49–53 + P",
+    "standard": {
+      "lemma": "jedan",
+      "pattern": "standard",
+      "stem": "jedn",
+      "forms": {
+        "m_nom_sg": "jedan",
+        "m_acc_sg": "jedan",
+        "m_acc_sg_live": [
+          "jednog",
+          "jednoga"
+        ],
+        "n_nom_sg": "jedno",
+        "n_acc_sg": "jedno"
+      }
+    },
+    "dialect": {
+      "lemma": "jedan",
+      "pattern": "standard",
+      "stem": "jedn",
+      "forms": {
+        "m_nom_sg": "jedan",
+        "m_acc_sg": "jedan",
+        "m_acc_sg_live": [
+          "jednog",
+          "jednoga"
+        ],
+        "n_nom_sg": "jedno",
+        "n_acc_sg": "jedno"
       }
     }
   }

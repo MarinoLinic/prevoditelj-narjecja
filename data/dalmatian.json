@@ -2934,6 +2934,13 @@
   },
   {
     "dialect": "peć",
+    "standard": "peć",
+    "note": "Imenica. U izrazu triban peć glagolska je uporaba.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "peć",
     "standard": "peći",
     "note": "",
     "type": "verb",
@@ -5044,6 +5051,328 @@
     "standard": "ići u luku",
     "note": "",
     "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dilo",
+    "standard": "djelo",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pisma",
+    "standard": "pjesma",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poje",
+    "standard": "polje",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "big",
+    "standard": "bijeg",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "otel",
+    "standard": "hotel",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "šćeta",
+    "standard": "šteta",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pisnik",
+    "standard": "pjesnik",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mejutim",
+    "standard": "međutim",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "unaprid",
+    "standard": "unaprijed",
+    "note": "",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "smišan",
+    "standard": "smiješan",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jubavni",
+    "standard": "ljubavni",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prijatejski",
+    "standard": "prijateljski",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dičji",
+    "standard": "dječji",
+    "note": "",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dogodit se",
+    "standard": "dogoditi se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "stat",
+    "standard": "stati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mučit",
+    "standard": "mučiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čudit se",
+    "standard": "čuditi se",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nastavit",
+    "standard": "nastaviti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poznat",
+    "standard": "poznati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mirit",
+    "standard": "mjeriti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "falit",
+    "standard": "faliti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lagat",
+    "standard": "lagati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "maknut",
+    "standard": "maknuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "stisnut",
+    "standard": "stisnuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zamislit",
+    "standard": "zamisliti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ličit",
+    "standard": "liječiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zaposlit",
+    "standard": "zaposliti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "odgovorit",
+    "standard": "odgovoriti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "obranit",
+    "standard": "obraniti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tužit",
+    "standard": "tužiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "skakat",
+    "standard": "skakati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "očekivat",
+    "standard": "očekivati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "izgubit",
+    "standard": "izgubiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "razvit",
+    "standard": "razviti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "uvirit",
+    "standard": "uvjeriti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dočekat",
+    "standard": "dočekati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "oslobodit",
+    "standard": "osloboditi",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "poginut",
+    "standard": "poginuti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "parkirat",
+    "standard": "parkirati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pokazat",
+    "standard": "pokazati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "sagradit",
+    "standard": "sagraditi",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "stajat",
+    "standard": "stajati",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "snimit",
+    "standard": "snimiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "zaustavit",
+    "standard": "zaustaviti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "glasit",
+    "standard": "glasiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čitat",
+    "standard": "čitati",
+    "note": "",
+    "type": "verb",
     "origin": "synthetic"
   }
 ]

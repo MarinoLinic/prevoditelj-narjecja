@@ -1468,5 +1468,82 @@
     "note": "",
     "type": "noun",
     "origin": "synthetic"
+  },
+  {
+    "dialect": "čela",
+    "standard": "pčela",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "stra",
+    "standard": "strah",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "podi",
+    "standard": "podovi",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "s čin",
+    "standard": "s čime",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bolu me noge",
+    "standard": "bole me noge",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "tužu se",
+    "standard": "tuže se",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "mrzu se",
+    "standard": "mrze se",
+    "note": "",
+    "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "uvatit",
+    "standard": "uhvatiti",
+    "note": "",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bićerin",
+    "standard": "čašica",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "facolić",
+    "standard": "ubrus",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "štraca",
+    "standard": "kuhinjska krpa",
+    "note": "",
+    "type": "noun",
+    "origin": "synthetic"
   }
 ]

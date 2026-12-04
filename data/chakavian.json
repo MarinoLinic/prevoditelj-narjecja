@@ -5671,9 +5671,9 @@
   },
   {
     "dialect": "kantal",
-    "standard": "pjevač",
-    "note": "",
-    "type": "",
+    "standard": "pjevao",
+    "note": "Prošli oblik glagola kantat.",
+    "type": "participle",
     "origin": "original"
   },
   {
@@ -16041,6 +16041,657 @@
     "standard": "bijelo vino",
     "note": "Kvarnersko bel i zajedničko vino.",
     "type": "phrase",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čovik",
+    "standard": "čovjek",
+    "note": "Ikavski oblik.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čovek",
+    "standard": "čovjek",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "želet",
+    "standard": "željeti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "puk",
+    "standard": "narod",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "hijada",
+    "standard": "tisuća",
+    "note": "Broj tisuću u kastavskome rječniku.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kanat",
+    "standard": "pjesma",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kantuneta",
+    "standard": "pjesma",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dožontat",
+    "standard": "dodati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "krepak",
+    "standard": "jak",
+    "note": "Kastav.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prosit",
+    "standard": "moliti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "delavac",
+    "standard": "radnik",
+    "note": "Osoba koja radi.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "komun",
+    "standard": "općina",
+    "note": "Općina kao mjesna jedinica.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "punat",
+    "standard": "bod",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kancelarija",
+    "standard": "ured",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kaštig",
+    "standard": "kazna",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "finalmente",
+    "standard": "konačno",
+    "note": "Kastav.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "debul",
+    "standard": "slab",
+    "note": "Kastav.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "božićnjak",
+    "standard": "prosinac",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prosunac",
+    "standard": "prosinac",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lištra",
+    "standard": "popis",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "četrtak",
+    "standard": "četvrtak",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "delit",
+    "standard": "dijeliti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fajda",
+    "standard": "korist",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "branit",
+    "standard": "braniti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "žontat",
+    "standard": "dodavati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "birat",
+    "standard": "birati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "hitit",
+    "standard": "baciti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čuvat",
+    "standard": "čuvati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "indiric",
+    "standard": "adresa",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "falet",
+    "standard": "nedostajati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "albokat",
+    "standard": "odvjetnik",
+    "note": "Pravni zastupnik.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "biškup",
+    "standard": "biskup",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ležat",
+    "standard": "ležati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fondo",
+    "standard": "dno",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "libero",
+    "standard": "slobodno",
+    "note": "Kastav.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bolet",
+    "standard": "boljeti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pumpijer",
+    "standard": "vatrogasac",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "punpijer",
+    "standard": "vatrogasac",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lagak",
+    "standard": "lagan",
+    "note": "Kastav.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lagat",
+    "standard": "lagati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bira",
+    "standard": "pivo",
+    "note": "Naziv za pivo.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "altroke",
+    "standard": "itekako",
+    "note": "Kastav.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "antroke",
+    "standard": "itekako",
+    "note": "Kastav.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fufa",
+    "standard": "vlak",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kjuč",
+    "standard": "ključ",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kanturica",
+    "standard": "pjevačica",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "živež",
+    "standard": "namirnica",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kapitul",
+    "standard": "poglavlje",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "doleka",
+    "standard": "dolje",
+    "note": "Kastav.",
+    "type": "adverb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "lovit",
+    "standard": "loviti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bežat",
+    "standard": "bježati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "drit",
+    "standard": "ravan",
+    "note": "Kastav.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "avancat",
+    "standard": "napredovati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kloštar",
+    "standard": "samostan",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "koren",
+    "standard": "korijen",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "falinga",
+    "standard": "mana",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kalmo",
+    "standard": "mirno",
+    "note": "Kastav.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dofinit",
+    "standard": "dovršiti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "cesar",
+    "standard": "car",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "prška",
+    "standard": "sitnica",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "pokvarit",
+    "standard": "pokvariti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "gut",
+    "standard": "grlo",
+    "note": "Grlo u anatomskom značenju.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kolendar",
+    "standard": "kalendar",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "biškupija",
+    "standard": "biskupija",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "žveg",
+    "standard": "narav",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "falit",
+    "standard": "pogriješiti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "defekt",
+    "standard": "kvar",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "krivit",
+    "standard": "optuživati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "halduni",
+    "standard": "pluća",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kompir",
+    "standard": "krumpir",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "konpir",
+    "standard": "krumpir",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "debuleca",
+    "standard": "slabost",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kasa",
+    "standard": "blagajna",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "ćapevat",
+    "standard": "hvatati",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dišenj",
+    "standard": "nacrt",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "goret",
+    "standard": "gorjeti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "fulat",
+    "standard": "promašiti",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "direhtiva",
+    "standard": "naredba",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "živina",
+    "standard": "stoka",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "jadina",
+    "standard": "bijes",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kuhnjada",
+    "standard": "kuhanje",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bubreh",
+    "standard": "bubreg",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dišturba",
+    "standard": "smetnja",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "balota",
+    "standard": "kugla",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "grunat",
+    "standard": "imanje",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "facada",
+    "standard": "fasada",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dvanajst",
+    "standard": "dvanaest",
+    "note": "Kastav.",
+    "type": "numeral",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "bokunić",
+    "standard": "komadić",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "kelner",
+    "standard": "konobar",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "falšarija",
+    "standard": "prijevara",
+    "note": "Kastav.",
+    "type": "noun",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "dešperan",
+    "standard": "razočaran",
+    "note": "Kastav.",
+    "type": "adjective",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "nać",
+    "standard": "naći",
+    "note": "Kastav.",
+    "type": "verb",
+    "origin": "synthetic"
+  },
+  {
+    "dialect": "čitat",
+    "standard": "čitati",
+    "note": "Kastav.",
+    "type": "verb",
     "origin": "synthetic"
   }
 ]

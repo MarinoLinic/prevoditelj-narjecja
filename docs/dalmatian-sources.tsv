@@ -412,12 +412,13 @@ divojčica	djevojčica	A
 dvi ure	dva sata	A
 ura	sat	GT21
 guštat	uživati	GJ21
-piva	pivo	G23
+piva	pivo	DP19
 pijat	tanjur	A
 pitat	pitati	GT21
 pričekat	pričekati	A
 poć	poći	GJ21
 reć	reći	G23
+peć	peć	A
 peć	peći	A
 odit	hodati	T00
 pobignit	pobjeći	A
@@ -720,3 +721,49 @@ puna vrića	puna vreća	M0
 gren u porat	idem u luku	M0
 greš u porat	ideš u luku	M0
 ić u porat	ići u luku	M0
+dilo	djelo	G15
+pisma	pjesma	G15
+poje	polje	G15
+big	bijeg	GJ21
+otel	hotel	G23
+šćeta	šteta	GT21
+pisnik	pjesnik	T00
+mejutim	međutim	T00
+unaprid	unaprijed	T00
+smišan	smiješan	GJ21
+jubavni	ljubavni	G15
+prijatejski	prijateljski	G15
+dičji	dječji	R25
+dogodit se	dogoditi se	GT21
+stat	stati	GT21
+mučit	mučiti	GT21
+čudit se	čuditi se	GT21
+nastavit	nastaviti	G23
+poznat	poznati	G23
+mirit	mjeriti	G23
+falit	faliti	G23
+lagat	lagati	GJ21
+maknut	maknuti	GJ21
+stisnut	stisnuti	GJ21
+zamislit	zamisliti	G15
+ličit	liječiti	G15
+zaposlit	zaposliti	G15
+odgovorit	odgovoriti	TR08
+obranit	obraniti	TR08
+tužit	tužiti	TR08
+skakat	skakati	TR08
+očekivat	očekivati	TP15
+izgubit	izgubiti	TP15
+razvit	razviti	TP15
+uvirit	uvjeriti	TP15
+dočekat	dočekati	TP15
+oslobodit	osloboditi	TP15
+poginut	poginuti	TP15
+parkirat	parkirati	TP15
+pokazat	pokazati	VB23
+sagradit	sagraditi	VB23
+stajat	stajati	M17
+snimit	snimiti	M17
+zaustavit	zaustaviti	M17
+glasit	glasiti	M17
+čitat	čitati	P04

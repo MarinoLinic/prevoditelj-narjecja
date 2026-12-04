@@ -2007,5 +2007,495 @@
       }
     },
     "source": "E17 47–51, 61–76 + P"
+  },
+  {
+    "type": "noun",
+    "source": "E17 33–34, 69–73 + P",
+    "standard": {
+      "lemma": "ruka",
+      "pattern": "a",
+      "forms": {
+        "dat_sg": "ruci",
+        "loc_sg": "ruci",
+        "gen_pl": "ruku"
+      }
+    },
+    "dialect": {
+      "lemma": "roka",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "gen_pl": [
+          "rok",
+          "roki"
+        ]
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "E17 19, 34, 38 + P",
+    "standard": {
+      "lemma": "voda",
+      "pattern": "a",
+      "forms": {}
+    },
+    "dialect": {
+      "lemma": "voda",
+      "pattern": "medjimurjeA",
+      "forms": {
+        "gen_pl": "vod"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "E17 32–34, 65 + P",
+    "standard": {
+      "lemma": "orah",
+      "pattern": "consonant",
+      "forms": {
+        "nom_pl": "orasi",
+        "acc_pl": "orahe",
+        "gen_pl": "oraha",
+        "loc_pl": "orasima",
+        "dat_pl": "orasima",
+        "ins_pl": "orasima"
+      }
+    },
+    "dialect": {
+      "lemma": "oreh",
+      "pattern": "medjimurjeConsonant",
+      "forms": {
+        "loc_pl": "orehi",
+        "ins_pl": [
+          "orehi",
+          "orehima"
+        ]
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "E17 31–34, 75–76 + P",
+    "standard": {
+      "lemma": "prijatelj",
+      "pattern": "consonant",
+      "animate": true,
+      "forms": {
+        "ins_sg": "prijateljem",
+        "nom_pl": "prijatelji",
+        "dat_pl": "prijateljima",
+        "ins_pl": "prijateljima"
+      }
+    },
+    "dialect": {
+      "lemma": "prijatelj",
+      "pattern": "medjimurjeConsonant",
+      "animate": true,
+      "forms": {
+        "dat_pl": [
+          "prijateljom",
+          "prijateljima"
+        ],
+        "loc_pl": "prijateljima",
+        "ins_pl": "prijateljima"
+      }
+    }
+  },
+  {
+    "type": "adjective",
+    "standard": {
+      "lemma": "dobar",
+      "pattern": "standard",
+      "stem": "dobr"
+    },
+    "dialect": {
+      "lemma": "dober",
+      "pattern": "medjimurje",
+      "stem": "dobr"
+    },
+    "source": "E17 37–39; FM20 263 + P"
+  },
+  {
+    "type": "verb",
+    "source": "E17 47, 65, 72 + P",
+    "standard": {
+      "lemma": "spavati",
+      "forms": {
+        "past_m": "spavao",
+        "past_f": "spavala",
+        "past_n": "spavalo",
+        "past_mpl": "spavali",
+        "past_fpl": "spavale",
+        "past_npl": "spavala"
+      }
+    },
+    "dialect": {
+      "lemma": "spati",
+      "forms": {
+        "past_m": "spal",
+        "past_f": "spala",
+        "past_n": "spalo",
+        "past_mpl": "spali",
+        "past_fpl": "spale",
+        "past_npl": "spala"
+      },
+      "supine": "spat"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 47–49, 72–75 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "gledati",
+      "forms": {
+        "past_m": "gledao",
+        "past_f": "gledala",
+        "past_n": "gledalo",
+        "past_mpl": "gledali",
+        "past_fpl": "gledale",
+        "past_npl": "gledala",
+        "pres_1sg": "gledam",
+        "pres_2sg": "gledaš",
+        "pres_3sg": "gleda",
+        "pres_1pl": "gledamo",
+        "pres_2pl": "gledate",
+        "pres_3pl": "gledaju"
+      }
+    },
+    "dialect": {
+      "lemma": "gledati",
+      "forms": {
+        "past_m": "gledal",
+        "past_f": "gledala",
+        "past_n": "gledalo",
+        "past_mpl": "gledali",
+        "past_fpl": "gledale",
+        "past_npl": "gledala",
+        "pres_1sg": [
+          "gledim",
+          "gledam"
+        ],
+        "pres_2sg": [
+          "glediš",
+          "gledaš"
+        ],
+        "pres_3sg": [
+          "gledi",
+          "gleda"
+        ],
+        "pres_1pl": [
+          "gledimo",
+          "gledamo"
+        ],
+        "pres_2pl": [
+          "gledite",
+          "gledate"
+        ],
+        "pres_3pl": [
+          "gledijo",
+          "gledajo"
+        ]
+      },
+      "supine": "gledat"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 47–48 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "kositi",
+      "forms": {
+        "past_m": "kosio",
+        "past_f": "kosila",
+        "past_n": "kosilo",
+        "past_mpl": "kosili",
+        "past_fpl": "kosile",
+        "past_npl": "kosila",
+        "pres_1sg": "kosim",
+        "pres_2sg": "kosiš",
+        "pres_3sg": "kosi",
+        "pres_1pl": "kosimo",
+        "pres_2pl": "kosite",
+        "pres_3pl": "kose"
+      }
+    },
+    "dialect": {
+      "lemma": "kositi",
+      "forms": {
+        "past_m": "kosil",
+        "past_f": "kosila",
+        "past_n": "kosilo",
+        "past_mpl": "kosili",
+        "past_fpl": "kosile",
+        "past_npl": "kosila",
+        "pres_1sg": "kosim",
+        "pres_2sg": "kosiš",
+        "pres_3sg": "kosi",
+        "pres_1pl": "kosimo",
+        "pres_2pl": "kosite",
+        "pres_3pl": [
+          "kosijo",
+          "kose"
+        ]
+      },
+      "supine": "kosit"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 70 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "orati",
+      "forms": {
+        "past_m": "orao",
+        "past_f": "orala",
+        "past_n": "oralo",
+        "past_mpl": "orali",
+        "past_fpl": "orale",
+        "past_npl": "orala",
+        "pres_1sg": "orem",
+        "pres_2sg": "oreš",
+        "pres_3sg": "ore",
+        "pres_1pl": "oremo",
+        "pres_2pl": "orete",
+        "pres_3pl": "oru"
+      }
+    },
+    "dialect": {
+      "lemma": "orati",
+      "forms": {
+        "past_m": "oral",
+        "past_f": "orala",
+        "past_n": "oralo",
+        "past_mpl": "orali",
+        "past_fpl": "orale",
+        "past_npl": "orala",
+        "pres_1sg": [
+          "orem",
+          "orjem"
+        ],
+        "pres_2sg": [
+          "oreš",
+          "orješ"
+        ],
+        "pres_3sg": [
+          "ore",
+          "orje"
+        ],
+        "pres_1pl": [
+          "oremo",
+          "orjemo"
+        ],
+        "pres_2pl": [
+          "orete",
+          "orjete"
+        ],
+        "pres_3pl": [
+          "orejo",
+          "oru"
+        ]
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 72–75 + P",
+    "standard": {
+      "lemma": "stajati",
+      "forms": {
+        "past_m": "stajao",
+        "past_f": "stajala",
+        "past_n": "stajalo",
+        "past_mpl": "stajali",
+        "past_fpl": "stajale",
+        "past_npl": "stajala"
+      }
+    },
+    "dialect": {
+      "lemma": "stoti",
+      "forms": {
+        "past_m": "stol",
+        "past_f": "stola",
+        "past_n": "stolo",
+        "past_mpl": "stoli",
+        "past_fpl": "stole",
+        "past_npl": "stola"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 54–55, 61–66 + P",
+    "standard": {
+      "lemma": "skupiti se",
+      "forms": {
+        "past_m": "skupio",
+        "past_f": "skupila",
+        "past_n": "skupilo",
+        "past_mpl": "skupili",
+        "past_fpl": "skupile",
+        "past_npl": "skupila"
+      }
+    },
+    "dialect": {
+      "lemma": "skutiti se",
+      "forms": {
+        "past_m": "skutil",
+        "past_f": "skutila",
+        "past_n": "skutilo",
+        "past_mpl": "skutili",
+        "past_fpl": "skutile",
+        "past_npl": "skutila"
+      }
+    },
+    "reflexive": true
+  },
+  {
+    "type": "verb",
+    "source": "E17 50, 61–62 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "naučiti",
+      "forms": {
+        "past_m": "naučio",
+        "past_f": "naučila",
+        "past_n": "naučilo",
+        "past_mpl": "naučili",
+        "past_fpl": "naučile",
+        "past_npl": "naučila"
+      }
+    },
+    "dialect": {
+      "lemma": "nafčiti",
+      "forms": {
+        "past_m": "nafčil",
+        "past_f": "nafčila",
+        "past_n": "nafčilo",
+        "past_mpl": "nafčili",
+        "past_fpl": "nafčile",
+        "past_npl": "nafčila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 48, 75 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "brati",
+      "forms": {
+        "past_m": "brao",
+        "past_f": "brala",
+        "past_n": "bralo",
+        "past_mpl": "brali",
+        "past_fpl": "brale",
+        "past_npl": "brala",
+        "pres_1sg": "berem",
+        "pres_2sg": "bereš",
+        "pres_3sg": "bere",
+        "pres_1pl": "beremo",
+        "pres_2pl": "berete",
+        "pres_3pl": "beru"
+      }
+    },
+    "dialect": {
+      "lemma": "brati",
+      "forms": {
+        "past_m": "bral",
+        "past_f": "brala",
+        "past_n": "bralo",
+        "past_mpl": "brali",
+        "past_fpl": "brale",
+        "past_npl": "brala",
+        "pres_1sg": "berem",
+        "pres_2sg": "bereš",
+        "pres_3sg": "bere",
+        "pres_1pl": "beremo",
+        "pres_2pl": "berete",
+        "pres_3pl": [
+          "berejo",
+          "bero"
+        ]
+      },
+      "supine": "brat"
+    }
+  },
+  {
+    "type": "adjective",
+    "source": "E17 45–46 + P",
+    "standard": {
+      "lemma": "jedan",
+      "pattern": "standard",
+      "stem": "jedn",
+      "forms": {
+        "m_nom_sg": "jedan",
+        "m_acc_sg": "jedan",
+        "m_acc_sg_live": [
+          "jednog",
+          "jednoga"
+        ],
+        "n_nom_sg": "jedno",
+        "n_acc_sg": "jedno"
+      }
+    },
+    "dialect": {
+      "lemma": "jen",
+      "pattern": "medjimurje",
+      "stem": "jen",
+      "forms": {
+        "m_nom_sg": "jen",
+        "m_acc_sg": "jen"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 48, 50 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "pozvati",
+      "imperative": "pozovi"
+    },
+    "dialect": {
+      "lemma": "pozovati",
+      "imperative": "pozovi",
+      "supine": "pozovat"
+    }
+  },
+  {
+    "type": "verb",
+    "source": "E17 48 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "prepričavati",
+      "present": {
+        "pattern": "a",
+        "stem": "prepričav"
+      },
+      "participle": {
+        "stem": "prepričava",
+        "masculine": "prepričavao"
+      },
+      "imperative": "prepričavaj"
+    },
+    "dialect": {
+      "lemma": "prepovedati",
+      "present": {
+        "pattern": "a",
+        "stem": "prepoved"
+      },
+      "participle": {
+        "stem": "prepoveda",
+        "masculine": "prepovedal"
+      },
+      "imperative": "prepovedaj",
+      "forms": {
+        "pres_3pl": "prepovedajo"
+      }
+    }
   }
 ]

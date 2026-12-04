@@ -16,6 +16,7 @@ Potreban je Node.js za testove i Python 3 za lokalni poslužitelj. Aplikacija se
 
 ```sh
 npm test
+npm run audit
 npm run serve
 ```
 
@@ -26,7 +27,7 @@ Sve se prevodi u pregledniku. Tekst i odabrani primjer ostaju u otvorenoj strani
 ## Prijevod
 
 - Prevoditelj traži najdulji podudarni izraz, zatim bira gramatički oblik ili natuknicu. Padež se bira prema dostupnim oblicima i okolnim riječima. Pridjev, pokazna zamjenica i imenica mogu promijeniti rod zajedno.
-- Uvršteni glagoli imaju pregledane oblike infinitiva, prezenta, imperativa i glagolskoga pridjeva radnog. Prisutnost povratne čestice i pomoćnog glagola može promijeniti izbor. Najpoznatije nepravilnosti bilježe se zasebno.
+- Uvršteni glagoli imaju pregledane oblike infinitiva, prezenta, imperativa i glagolskoga pridjeva radnog. Pravila futura obuhvaćaju zagrebačko `bum`, međimursko `bom` i srpsko `pisaću`. Međimurski profil razlikuje supin u `idem spat` od infinitiva u `moram spati`.
 - Prijevod između dvaju nestandardnih profila prolazi kroz standardni hrvatski. Ostaju sačuvani razmaci i interpunkcija izvan zamijenjenih izraza. U izrazima s drukčijim brojem riječi razmaci unutar izraza slijede izlaz.
 - Gumb **Druga varijanta** prikazuje se kada postoje različiti prijevodi za prepoznati oblik. Prvi odabir je stabilan, a klik prolazi kroz dostupne mogućnosti. Značenja i poznate mjesne oznake vidljive su u pretraživom rječniku uz izbornik jezika.
 
@@ -69,8 +70,8 @@ Rječnički redak ima pet polja.
 | --- | --- |
 | `index.html`, `styles.css`, `js/app.js` | Sučelje, dohvat podataka i prikaz rezultata |
 | `js/profiles.js`, `js/profile-data.js`, `js/url-state.js`, `js/alphabets.js` | Jezični profili, učitavanje podataka, adresa i preslovljavanje |
-| `js/translator.js`, `js/morphology.js` | Frazni i rječnički indeksi, gramatički odabir, pivot i segmenti izlaza |
+| `js/translator.js`, `js/morphology.js`, `js/future.js` | Rječnički indeksi, gramatički odabir, buduća vremena i segmenti izlaza |
 | `data/*.json`, `js/chakavian-grammar.js` | Natuknice, primjeri i paradigme |
-| `tests/*.test.mjs` | Provjere rječnika, dvosmjernih prijevoda, morfologije, pisama i adrese |
+| `tests/*.test.mjs`, `scripts/audit.mjs`, `scripts/coverage.mjs` | Rečenični testovi, provjera imeničkih oblika i frekvencijski presjek |
 
-Mijenjajte rječnik kad se ispravlja natuknica ili fraza. Za predvidive oblike upotrijebite postojeći obrazac i navedite potrebne iznimke. U paradigmi se s obje strane uparuju ista gramatička mjesta, primjerice `gen_sg`, `pres_1sg`, `past_m` i `imp_2sg`. Uz novi obrazac dodajte izvor i rečenicu za provjeru u oba smjera. Nakon izmjene pokrenite `npm test` te provjerite unos, izbor pisma i zamjenu smjera na lokalnoj stranici.
+Mijenjajte rječnik kad se ispravlja natuknica ili fraza. Za predvidive oblike upotrijebite postojeći obrazac i navedite potrebne iznimke. U paradigmi se s obje strane uparuju ista gramatička mjesta, primjerice `gen_sg`, `pres_1sg`, `past_m` i `imp_2sg`. Uz novi obrazac dodajte izvor i rečenicu za provjeru u oba smjera. Nakon izmjene pokrenite `npm test` i `npm run audit` te provjerite unos, izbor pisma i zamjenu smjera na lokalnoj stranici.

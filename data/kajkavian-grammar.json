@@ -985,12 +985,22 @@
     "type": "verb",
     "standard": { "lemma": "zatvoriti",
       "forms": {
-        "past_m": "zatvorio"
+        "past_m": "zatvorio",
+        "past_f": "zatvorila",
+        "past_n": "zatvorilo",
+        "past_mpl": "zatvorili",
+        "past_fpl": "zatvorile",
+        "past_npl": "zatvorila"
       }
     },
     "dialect": { "lemma": "zatvoriti",
       "forms": {
-        "past_m": "zatvoril"
+        "past_m": "zatvoril",
+        "past_f": "zatvorila",
+        "past_n": "zatvorilo",
+        "past_mpl": "zatvorili",
+        "past_fpl": "zatvorile",
+        "past_npl": "zatvorila"
       }
     }
   },
@@ -998,12 +1008,22 @@
     "type": "verb",
     "standard": { "lemma": "nazvati",
       "forms": {
-        "past_m": "nazvao"
+        "past_m": "nazvao",
+        "past_f": "nazvala",
+        "past_n": "nazvalo",
+        "past_mpl": "nazvali",
+        "past_fpl": "nazvale",
+        "past_npl": "nazvala"
       }
     },
     "dialect": { "lemma": "nazvati",
       "forms": {
-        "past_m": "nazval"
+        "past_m": "nazval",
+        "past_f": "nazvala",
+        "past_n": "nazvalo",
+        "past_mpl": "nazvali",
+        "past_fpl": "nazvale",
+        "past_npl": "nazvala"
       }
     }
   },
@@ -1011,12 +1031,22 @@
     "type": "verb",
     "standard": { "lemma": "okrenuti",
       "forms": {
-        "past_m": "okrenuo"
+        "past_m": "okrenuo",
+        "past_f": "okrenula",
+        "past_n": "okrenulo",
+        "past_mpl": "okrenuli",
+        "past_fpl": "okrenule",
+        "past_npl": "okrenula"
       }
     },
     "dialect": { "lemma": "okrenuti",
       "forms": {
-        "past_m": "okrenul"
+        "past_m": "okrenul",
+        "past_f": "okrenula",
+        "past_n": "okrenulo",
+        "past_mpl": "okrenuli",
+        "past_fpl": "okrenule",
+        "past_npl": "okrenula"
       }
     }
   },
@@ -1024,12 +1054,22 @@
     "type": "verb",
     "standard": { "lemma": "dodati",
       "forms": {
-        "past_m": "dodao"
+        "past_m": "dodao",
+        "past_f": "dodala",
+        "past_n": "dodalo",
+        "past_mpl": "dodali",
+        "past_fpl": "dodale",
+        "past_npl": "dodala"
       }
     },
     "dialect": { "lemma": "dodati",
       "forms": {
-        "past_m": "dodal"
+        "past_m": "dodal",
+        "past_f": "dodala",
+        "past_n": "dodalo",
+        "past_mpl": "dodali",
+        "past_fpl": "dodale",
+        "past_npl": "dodala"
       }
     }
   },
@@ -1037,12 +1077,22 @@
     "type": "verb",
     "standard": { "lemma": "skuhati",
       "forms": {
-        "past_m": "skuhao"
+        "past_m": "skuhao",
+        "past_f": "skuhala",
+        "past_n": "skuhalo",
+        "past_mpl": "skuhali",
+        "past_fpl": "skuhale",
+        "past_npl": "skuhala"
       }
     },
     "dialect": { "lemma": "skuhati",
       "forms": {
-        "past_m": "skuhal"
+        "past_m": "skuhal",
+        "past_f": "skuhala",
+        "past_n": "skuhalo",
+        "past_mpl": "skuhali",
+        "past_fpl": "skuhale",
+        "past_npl": "skuhala"
       }
     }
   },
@@ -1050,12 +1100,22 @@
     "type": "verb",
     "standard": { "lemma": "pronaći",
       "forms": {
-        "past_m": "pronašao"
+        "past_m": "pronašao",
+        "past_f": "pronašla",
+        "past_n": "pronašlo",
+        "past_mpl": "pronašli",
+        "past_fpl": "pronašle",
+        "past_npl": "pronašla"
       }
     },
     "dialect": { "lemma": "pronaći",
       "forms": {
-        "past_m": "pronašel"
+        "past_m": "pronašel",
+        "past_f": "pronašla",
+        "past_n": "pronašlo",
+        "past_mpl": "pronašli",
+        "past_fpl": "pronašle",
+        "past_npl": "pronašla"
       }
     }
   },
@@ -1063,12 +1123,22 @@
     "type": "verb",
     "standard": { "lemma": "krenuti",
       "forms": {
-        "past_m": "krenuo"
+        "past_m": "krenuo",
+        "past_f": "krenula",
+        "past_n": "krenulo",
+        "past_mpl": "krenuli",
+        "past_fpl": "krenule",
+        "past_npl": "krenula"
       }
     },
     "dialect": { "lemma": "krenuti",
       "forms": {
-        "past_m": "krenul"
+        "past_m": "krenul",
+        "past_f": "krenula",
+        "past_n": "krenulo",
+        "past_mpl": "krenuli",
+        "past_fpl": "krenule",
+        "past_npl": "krenula"
       }
     }
   },
@@ -1076,12 +1146,22 @@
     "type": "verb",
     "standard": { "lemma": "otvoriti",
       "forms": {
-        "past_m": "otvorio"
+        "past_m": "otvorio",
+        "past_f": "otvorila",
+        "past_n": "otvorilo",
+        "past_mpl": "otvorili",
+        "past_fpl": "otvorile",
+        "past_npl": "otvorila"
       }
     },
     "dialect": { "lemma": "otvoriti",
       "forms": {
-        "past_m": "otvoril"
+        "past_m": "otvoril",
+        "past_f": "otvorila",
+        "past_n": "otvorilo",
+        "past_mpl": "otvorili",
+        "past_fpl": "otvorile",
+        "past_npl": "otvorila"
       }
     }
   },
@@ -1089,12 +1169,22 @@
     "type": "verb",
     "standard": { "lemma": "stići",
       "forms": {
-        "past_m": "stigao"
+        "past_m": "stigao",
+        "past_f": "stigla",
+        "past_n": "stiglo",
+        "past_mpl": "stigli",
+        "past_fpl": "stigle",
+        "past_npl": "stigla"
       }
     },
     "dialect": { "lemma": "stići",
       "forms": {
-        "past_m": "stigel"
+        "past_m": "stigel",
+        "past_f": "stigla",
+        "past_n": "stiglo",
+        "past_mpl": "stigli",
+        "past_fpl": "stigle",
+        "past_npl": "stigla"
       }
     }
   },
@@ -1102,12 +1192,22 @@
     "type": "verb",
     "standard": { "lemma": "shvatiti",
       "forms": {
-        "past_m": "shvatio"
+        "past_m": "shvatio",
+        "past_f": "shvatila",
+        "past_n": "shvatilo",
+        "past_mpl": "shvatili",
+        "past_fpl": "shvatile",
+        "past_npl": "shvatila"
       }
     },
     "dialect": { "lemma": "shvatiti",
       "forms": {
-        "past_m": "shvatil"
+        "past_m": "shvatil",
+        "past_f": "shvatila",
+        "past_n": "shvatilo",
+        "past_mpl": "shvatili",
+        "past_fpl": "shvatile",
+        "past_npl": "shvatila"
       }
     }
   },
@@ -7291,6 +7391,288 @@
         "loc_pl": "morima",
         "ins_pl": "morima"
       }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Pieniążek 2017, str. 49–50; Mala scena 2015 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "pisati",
+      "forms": {
+        "past_m": "pisao",
+        "past_f": "pisala",
+        "past_n": "pisalo",
+        "past_mpl": "pisali",
+        "past_fpl": "pisale",
+        "past_npl": "pisala",
+        "pres_1sg": "pišem",
+        "pres_2sg": "pišeš",
+        "pres_3sg": "piše",
+        "pres_1pl": "pišemo",
+        "pres_2pl": "pišete",
+        "pres_3pl": "pišu"
+      }
+    },
+    "dialect": {
+      "lemma": "pisati",
+      "forms": {
+        "past_m": "pisal",
+        "past_f": "pisala",
+        "past_n": "pisalo",
+        "past_mpl": "pisali",
+        "past_fpl": "pisale",
+        "past_npl": "pisala",
+        "pres_1sg": "pišem",
+        "pres_2sg": "pišeš",
+        "pres_3sg": "piše",
+        "pres_1pl": "pišemo",
+        "pres_2pl": "pišete",
+        "pres_3pl": [
+          "pišeju",
+          "pišu"
+        ]
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Mala scena 2015 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "napisati",
+      "forms": {
+        "past_m": "napisao",
+        "past_f": "napisala",
+        "past_n": "napisalo",
+        "past_mpl": "napisali",
+        "past_fpl": "napisale",
+        "past_npl": "napisala"
+      }
+    },
+    "dialect": {
+      "lemma": "napisati",
+      "forms": {
+        "past_m": "napisal",
+        "past_f": "napisala",
+        "past_n": "napisalo",
+        "past_mpl": "napisali",
+        "past_fpl": "napisale",
+        "past_npl": "napisala"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Mala scena 2015 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "otkriti",
+      "forms": {
+        "past_m": "otkrio",
+        "past_f": "otkrila",
+        "past_n": "otkrilo",
+        "past_mpl": "otkrili",
+        "past_fpl": "otkrile",
+        "past_npl": "otkrila"
+      }
+    },
+    "dialect": {
+      "lemma": "otkriti",
+      "forms": {
+        "past_m": "otkril",
+        "past_f": "otkrila",
+        "past_n": "otkrilo",
+        "past_mpl": "otkrili",
+        "past_fpl": "otkrile",
+        "past_npl": "otkrila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Mala scena 2015 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "složiti",
+      "forms": {
+        "past_m": "složio",
+        "past_f": "složila",
+        "past_n": "složilo",
+        "past_mpl": "složili",
+        "past_fpl": "složile",
+        "past_npl": "složila"
+      }
+    },
+    "dialect": {
+      "lemma": "složiti",
+      "forms": {
+        "past_m": "složil",
+        "past_f": "složila",
+        "past_n": "složilo",
+        "past_mpl": "složili",
+        "past_fpl": "složile",
+        "past_npl": "složila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Pieniążek 2017, str. 31–32 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "završiti",
+      "forms": {
+        "past_m": "završio",
+        "past_f": "završila",
+        "past_n": "završilo",
+        "past_mpl": "završili",
+        "past_fpl": "završile",
+        "past_npl": "završila"
+      }
+    },
+    "dialect": {
+      "lemma": "završiti",
+      "forms": {
+        "past_m": "završil",
+        "past_f": "završila",
+        "past_n": "završilo",
+        "past_mpl": "završili",
+        "past_fpl": "završile",
+        "past_npl": "završila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Pieniążek 2017, str. 49–50 + P",
+    "standard": {
+      "lemma": "baviti se",
+      "forms": {
+        "past_m": "bavio",
+        "past_f": "bavila",
+        "past_n": "bavilo",
+        "past_mpl": "bavili",
+        "past_fpl": "bavile",
+        "past_npl": "bavila"
+      }
+    },
+    "dialect": {
+      "lemma": "baviti se",
+      "forms": {
+        "past_m": "bavil",
+        "past_f": "bavila",
+        "past_n": "bavilo",
+        "past_mpl": "bavili",
+        "past_fpl": "bavile",
+        "past_npl": "bavila"
+      }
+    },
+    "reflexive": true
+  },
+  {
+    "type": "verb",
+    "source": "Pieniążek 2017, str. 39–40 + P",
+    "standard": {
+      "lemma": "dogovoriti se",
+      "forms": {
+        "past_m": "dogovorio",
+        "past_f": "dogovorila",
+        "past_n": "dogovorilo",
+        "past_mpl": "dogovorili",
+        "past_fpl": "dogovorile",
+        "past_npl": "dogovorila"
+      }
+    },
+    "dialect": {
+      "lemma": "zdogovoriti se",
+      "forms": {
+        "past_m": "zdogovoril",
+        "past_f": "zdogovorila",
+        "past_n": "zdogovorilo",
+        "past_mpl": "zdogovorili",
+        "past_fpl": "zdogovorile",
+        "past_npl": "zdogovorila"
+      }
+    },
+    "reflexive": true
+  },
+  {
+    "type": "verb",
+    "source": "Mala scena 2015 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "pobijediti",
+      "forms": {
+        "past_m": "pobijedio",
+        "past_f": "pobijedila",
+        "past_n": "pobijedilo",
+        "past_mpl": "pobijedili",
+        "past_fpl": "pobijedile",
+        "past_npl": "pobijedila"
+      }
+    },
+    "dialect": {
+      "lemma": "pobediti",
+      "forms": {
+        "past_m": "pobedil",
+        "past_f": "pobedila",
+        "past_n": "pobedilo",
+        "past_mpl": "pobedili",
+        "past_fpl": "pobedile",
+        "past_npl": "pobedila"
+      }
+    }
+  },
+  {
+    "type": "verb",
+    "source": "Mala scena 2015 + P",
+    "transitive": true,
+    "standard": {
+      "lemma": "podsjetiti",
+      "forms": {
+        "past_m": "podsjetio",
+        "past_f": "podsjetila",
+        "past_n": "podsjetilo",
+        "past_mpl": "podsjetili",
+        "past_fpl": "podsjetile",
+        "past_npl": "podsjetila"
+      }
+    },
+    "dialect": {
+      "lemma": "podsetiti",
+      "forms": {
+        "past_m": "podsetil",
+        "past_f": "podsetila",
+        "past_n": "podsetilo",
+        "past_mpl": "podsetili",
+        "past_fpl": "podsetile",
+        "past_npl": "podsetila"
+      }
+    }
+  },
+  {
+    "type": "noun",
+    "source": "Pieniążek 2017, str. 32–42; Šojat 1979, str. 128–130 + P",
+    "standard": {
+      "lemma": "kuća",
+      "forms": {
+        "nom_sg": "kuća", "gen_sg": "kuće", "dat_sg": "kući", "acc_sg": "kuću",
+        "voc_sg": "kućo", "loc_sg": "kući", "ins_sg": "kućom",
+        "nom_pl": "kuće", "gen_pl": "kuća", "dat_pl": "kućama", "acc_pl": "kuće",
+        "voc_pl": "kuće", "loc_pl": "kućama", "ins_pl": "kućama"
+      },
+      "gender": "f"
+    },
+    "dialect": {
+      "lemma": "hiža",
+      "forms": {
+        "nom_sg": "hiža", "gen_sg": "hiže", "dat_sg": "hiži", "acc_sg": "hižu",
+        "voc_sg": "hiža", "loc_sg": "hiži", "ins_sg": "hižom",
+        "nom_pl": "hiže", "gen_pl": "hiža", "dat_pl": "hižama", "acc_pl": "hiže",
+        "voc_pl": "hiže", "loc_pl": "hižama", "ins_pl": "hižama"
+      },
+      "gender": "f"
     }
   }
 ]

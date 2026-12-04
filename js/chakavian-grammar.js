@@ -50,6 +50,39 @@ function pronoun(standard, dialect, standardForms, dialectForms) {
 }
 
 export const CHAKAVIAN_GRAMMAR = [
+  noun('tisuća', 'hijada', 'a', 'kvarnerA'),
+  noun('radnik', 'delavac', 'consonant', undefined, {
+    nom_pl: 'radnici', gen_pl: 'radnika', dat_pl: 'radnicima', acc_pl: 'radnike',
+    voc_pl: 'radnici', loc_pl: 'radnicima', ins_pl: 'radnicima',
+  }, {
+    gen_sg: 'delavca', dat_sg: 'delavcu', acc_sg: 'delavca', loc_sg: 'delavci',
+    ins_sg: 'delavcen', nom_pl: 'delavci', gen_pl: 'delavci', acc_pl: 'delavce',
+  }, { gender: 'm', animate: true }),
+  noun('odvjetnik', 'albokat', 'consonant', 'kvarnerConsonant', {
+    nom_pl: 'odvjetnici', gen_pl: 'odvjetnika', dat_pl: 'odvjetnicima', acc_pl: 'odvjetnike',
+    voc_pl: 'odvjetnici', loc_pl: 'odvjetnicima', ins_pl: 'odvjetnicima',
+  }, undefined, { animate: true }),
+  {
+    type: 'noun',
+    standard: {
+      lemma: 'pivo', gender: 'n',
+      forms: {
+        gen_sg: 'piva', dat_sg: 'pivu', acc_sg: 'pivo', loc_sg: 'pivu', ins_sg: 'pivom',
+        nom_pl: 'piva', gen_pl: 'piva', acc_pl: 'piva',
+      },
+    },
+    dialect: { lemma: 'bira', pattern: 'kvarnerA' },
+  },
+  verb(verbSide('željeti', ['i', 'žel'], ['želje', 'želio'], 'želi'),
+    verbSide('želet', ['in', 'žel'], ['žele', 'želel'], 'želi')),
+  verb(verbSide('dijeliti', ['i', 'dijel'], ['dijeli', 'dijelio'], 'dijeli'),
+    verbSide('delit', ['in', 'del'], ['deli', 'delil'], 'deli')),
+  verb(verbSide('bježati', ['i', 'bjež'], ['bježa', 'bježao'], 'bježi'),
+    verbSide('bežat', ['in', 'bež'], ['beža', 'bežal'], 'beži')),
+  verb(verbSide('gorjeti', ['i', 'gor'], ['gorje', 'gorio'], 'gori'),
+    verbSide('goret', ['in', 'gor'], ['gore', 'gorel'], 'gori')),
+  verb(verbSide('braniti', ['i', 'bran'], ['brani', 'branio'], 'brani'),
+    verbSide('branit', ['in', 'bran'], ['brani', 'branil'], 'brani')),
   noun('stol', 'tavola', 'consonant', 'kvarnerA', {
     nom_pl: 'stolovi', gen_pl: 'stolova', dat_pl: 'stolovima', acc_pl: 'stolove',
     voc_pl: 'stolovi', loc_pl: 'stolovima', ins_pl: 'stolovima',
@@ -71,6 +104,8 @@ export const CHAKAVIAN_GRAMMAR = [
     nom_pl: 'ručnici', gen_pl: 'ručnika', dat_pl: 'ručnicima', acc_pl: 'ručnike',
     voc_pl: 'ručnici', loc_pl: 'ručnicima', ins_pl: 'ručnicima',
   }),
+  noun('općina', 'komun', 'a', 'kvarnerConsonant'),
+  noun('dućan', 'butiga', 'consonant', 'kvarnerA'),
   noun('rajčica', 'pamidor', 'a', 'kvarnerConsonant'),
   noun('barka', 'barka', 'a', 'kvarnerA', {
     dat_sg: ['barci', 'barki'], loc_sg: ['barci', 'barki'], gen_pl: 'baraka',
@@ -362,6 +397,11 @@ export const CHAKAVIAN_GRAMMAR = [
     verbSide('poslat', ['en', 'pošalj'], ['posla', 'poslal'], 'pošalji')),
   verb(verbSide('pisati', ['e', 'piš'], ['pisa', 'pisao'], 'piši'),
     verbSide('pisat', ['en', 'piš'], ['pisa', 'pisal'], 'piši')),
+  // Miletić, s. v. "leh", "Črjenkapica", "nać" i "detelina".
+  verb(verbSide('čitati', ['a', 'čit'], ['čita', 'čitao'], 'čitaj'),
+    verbSide('čitat', ['an', 'čit'], ['čita', 'čital'], 'čitaj')),
+  verb(verbSide('naći', ['e', 'nađ'], null, null, { past_f: 'našla' }),
+    verbSide('nać', ['en', 'najd'], null, null, { past_f: 'našla' })),
   verb(verbSide('spavati', ['a', 'spav'], ['spava', 'spavao'], 'spavaj'),
     verbSide('spat', ['in', 'sp'], ['spa', 'spal'], 'spi')),
   verb(verbSide('pjevati', ['a', 'pjev'], ['pjeva', 'pjevao'], 'pjevaj'),
@@ -406,6 +446,13 @@ export const CHAKAVIAN_GRAMMAR = [
   })),
   verb(verbSide('biti', null, ['bi', 'bio'], 'budi', { neg_1sg: 'nisam' }),
     verbSide('bit', null, ['bi', 'bil'], 'budi', { neg_1sg: 'nisan' })),
+  noun('čovjek', 'čovek', 'consonant', 'kvarnerConsonant', {
+    nom_pl: 'ljudi', gen_pl: 'ljudi', dat_pl: 'ljudima', acc_pl: 'ljude',
+    voc_pl: 'ljudi', loc_pl: 'ljudima', ins_pl: 'ljudima',
+  }, {
+    nom_pl: 'judi', gen_pl: 'judi', dat_pl: 'juden', acc_pl: 'jude',
+    voc_pl: 'judi', loc_pl: 'judih', ins_pl: 'judi',
+  }, { animate: true }),
   {
     type: 'verb', auxiliary: true,
     standard: { lemma: '', forms: { pres_1sg: ['sam', 'jesam'] } },

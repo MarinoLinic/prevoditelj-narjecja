@@ -3,6 +3,7 @@ import {
   buildMorphology, canUseAuxiliary, countedGroupOptions, isReflexiveClitic, morphologyOptions, normalizeForm,
 } from './morphology.js';
 import { PROFILES } from './profiles.js';
+import { createFutureFinder } from './future.js';
 
 const TOKEN_RE = /\p{L}[\p{L}\p{M}]*(?:['’\-]\p{L}[\p{L}\p{M}]*)*/gu;
 const JOINING_SPACE = /^[^\S\r\n]+$/u;
@@ -41,18 +42,22 @@ function appendTarget(map, key, target) {
   if (!options.some((other) => normalizeForm(other) === normalizeForm(target))) options.push(target);
 }
 
-function buildIndex(entries, grammar, from, to, random) {
+function buildIndex(id, entries, grammar, from, to, random) {
   const lexical = new Map();
   const particles = new Map();
   const auxiliaries = new Map();
-  let maxPhraseWords = 1;
+  const phrasePrefixes = new Set();
   for (const entry of entries) {
     if (!entry[from] || !entry[to]) continue;
     const source = normalizeForm(entry[from]);
     const standalone = entry.type === 'particle' && normalizeForm(entry.standard) === 'da';
     const options = standalone ? particles : entry.type === 'auxiliary' ? auxiliaries : lexical;
     appendTarget(options, source, entry[to]);
-    maxPhraseWords = Math.max(maxPhraseWords, source.split(' ').length);
+    if (options === lexical && source.includes(' ')) {
+      for (let space = source.indexOf(' '); space !== -1; space = source.indexOf(' ', space + 1)) {
+        phrasePrefixes.add(source.slice(0, space));
+      }
+    }
   }
 
   // Optional seeded ordering supports callers that previously supplied an RNG.
@@ -68,18 +73,20 @@ function buildIndex(entries, grammar, from, to, random) {
   }
 
   const morphology = buildMorphology(grammar, entries, from, to);
-  const two = {
-    feminine: from === 'standard' ? lexical.get('dvije')?.[0] ?? 'dvije' : 'dvije',
-    other: from === 'standard' ? lexical.get('dva')?.[0] ?? 'dva' : 'dva',
+  const future = createFutureFinder(id, from === 'standard', morphology);
+  const numeral = (word) => from === 'standard' ? lexical.get(word)?.[0] ?? word : word;
+  const numerals = {
+    two: { feminine: numeral('dvije'), other: numeral('dva') },
+    both: { feminine: numeral('obje'), other: numeral('oba') },
   };
-  return { lexical, particles, auxiliaries, maxPhraseWords, morphology, two };
+  return { lexical, particles, auxiliaries, phrasePrefixes, morphology, numerals, future };
 }
 
-function findPhrase(parts, start, { maxPhraseWords, lexical }) {
+function findPhrase(parts, start, { phrasePrefixes, lexical }) {
   let key = parts[start].key;
   let longest = null;
   let cursor = start;
-  for (let length = 1; length < maxPhraseWords; length += 1) {
+  while (phrasePrefixes.has(key)) {
     const separator = parts[cursor + 1];
     const word = parts[cursor + 2];
     if (separator?.type !== 'sep' || !JOINING_SPACE.test(separator.text) || word?.type !== 'word') break;
@@ -148,7 +155,7 @@ function convert(parts, lookups, alternativeOffset) {
   const standalone = parts.filter((part) => part.type === 'word').length === 1
     && parts.every((part) => part.type === 'word' || /^[\s\p{P}]*$/u.test(part.text));
   const singleLetterIsInitial = parts.some((part) => part.type === 'word' && part.text !== part.text.toUpperCase());
-  const counted = countedGroupOptions(parts, lookups.morphology, lookups.two);
+  const counted = countedGroupOptions(parts, lookups.morphology, lookups.numerals);
   let index = 0;
   let matched = 0;
   let hasAlternatives = false;
@@ -160,7 +167,7 @@ function convert(parts, lookups, alternativeOffset) {
       continue;
     }
 
-    const phrase = findPhrase(parts, index, lookups);
+    const phrase = findPhrase(parts, index, lookups) ?? lookups.future?.(parts, index);
     const options = uniqueOptions(phrase?.options ?? counted.get(index) ?? wordOptions(parts, index, lookups, standalone));
     if (options.length) {
       const replacement = options[alternativeOffset % options.length];
@@ -224,8 +231,8 @@ export function createTranslator({ chakavian = [], dalmatian = [], grammar = {},
     if (id === 'standard') continue;
     const { entries = [], grammar: paradigms = [], label = PROFILES[id]?.label ?? id } = definition;
     lookup.set(id, {
-      forward: buildIndex(entries, paradigms, 'standard', 'dialect', random),
-      reverse: buildIndex(entries, paradigms, 'dialect', 'standard', random),
+      forward: buildIndex(id, entries, paradigms, 'standard', 'dialect', random),
+      reverse: buildIndex(id, entries, paradigms, 'dialect', 'standard', random),
     });
     const lexicon = profileLexicon(entries);
     lexicons.set(id, lexicon);

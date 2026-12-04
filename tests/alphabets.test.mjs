@@ -91,3 +91,18 @@ test('arebica se prikazuje zdesna nalijevo', () => {
     assert.equal(getAlphabetDirection(id), 'ltr');
   }
 });
+test('preslovljavanje čuva č, ć i đ kad ulaz ima naglaske i spojena dvoslova', () => {
+  assert.equal(transliterate('ǈûbav, ǅȅp i ǋȉva. Čȁša, kȕća i đâk.', 'latin', 'cyrillic'),
+    'Љубав, Џеп и Њива. Чаша, кућа и ђак.');
+  assert.equal(transliterate('Pȑst.', 'latin', 'cyrillic'), 'Прст.');
+});
+
+test('svih 30 slova prolazi kroz svaki par podržanih pisama', () => {
+  for (const source of ALPHABETS) {
+    const encoded = transliterate(ROUND_TRIP_TEXT, 'latin', source);
+    for (const target of ALPHABETS) {
+      const converted = transliterate(encoded, source, target);
+      assert.equal(toLatin(converted, target), ROUND_TRIP_TEXT, `${source} → ${target}`);
+    }
+  }
+});
