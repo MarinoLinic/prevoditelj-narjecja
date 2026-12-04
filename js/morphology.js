@@ -138,7 +138,9 @@ const PRONOUN_CLITICS = new Set(['ga', 'ju', 'me', 'te', 'nas', 'vas', 'ih', 'ji
 const OBJECT_CLITICS = new Set([...PRONOUN_CLITICS, 'se', 'je']);
 const FUTURE_CLITICS = new Set(['ću', 'ćeš', 'će', 'ćemo', 'ćete']);
 const COPULAS = new Set(['sam', 'san', 'sem', 'si', 'je', 'smo', 'ste', 'su', 'so', 'siju', 'jesu', 'nije', 'neje', 'nisu', 'neso']);
+const PLURAL_COPULAS = new Set(['smo', 'ste', 'su', 'so', 'siju', 'jesu', 'nismo', 'niste', 'nisu', 'neso']);
 const COPULAR_PARTICIPLES = new Set(['bio', 'bil', 'bija', 'bila', 'bilo', 'bili', 'bile']);
+const PLURAL_COPULAR_PARTICIPLES = { m: 'bili', f: 'bile', n: 'bila' };
 const TWO_FORMS = new Set(['dva', 'dvo', 'dvije', 'dve', 'dvi']);
 const BOTH_FORMS = new Set(['oba', 'obje', 'obedvo', 'obedve', 'obedvi']);
 const FEMININE_DUAL_FORMS = new Set(['dvije', 'dve', 'dvi', 'obje', 'obedve', 'obedvi']);
@@ -341,6 +343,35 @@ function countedAdjectiveOptions(morphology, parts, index, noun) {
   });
 }
 
+function countGender(gender, pluralCount) {
+  return gender === 'f' || pluralCount ? gender : 'n';
+}
+
+function countedPredicateOptions(parts, index, morphology, noun, replacements) {
+  if (!PLURAL_COPULAS.has(adjacentWord(parts, index, 1)) || !adjacentWord(parts, index + 2, 1)) return;
+  const { sourceGender, targetGender, sourcePluralCount, targetPluralCount } = noun;
+  const from = countGender(sourceGender, sourcePluralCount);
+  const to = countGender(targetGender, targetPluralCount);
+  if (from === to) return;
+
+  const predicate = index + 4;
+  const hasCopularParticiple = COPULAR_PARTICIPLES.has(parts[predicate].key);
+  if (hasCopularParticiple && !adjacentWord(parts, predicate, 1)) return;
+  const participles = candidatesAt(parts, predicate, morphology).filter(({ slot }) => slot === 'past_' + from + 'pl');
+  const past = participles.flatMap(({ targetForms }) => list(targetForms['past_' + to + 'pl']));
+  if (!past.length && parts[predicate].key === PLURAL_COPULAR_PARTICIPLES[from]) {
+    past.push(PLURAL_COPULAR_PARTICIPLES[to]);
+  }
+  if (past.length) replacements.set(predicate, past);
+
+  const adjective = hasCopularParticiple ? predicate + 2 : predicate;
+  if (adjacentWord(parts, adjective, 1)
+    && candidatesAt(parts, adjective + 2, morphology).some(({ type }) => type === 'noun')) return;
+  const modifiers = candidatesAt(parts, adjective, morphology).filter(({ slot }) => slot === from + '_nom_pl');
+  const options = modifiers.flatMap(({ targetForms }) => list(targetForms[to + '_nom_pl']));
+  if (options.length) replacements.set(adjective, options);
+}
+
 // The common count construction after 2–4 needs its own agreement.
 // https://gramatika.hr/pravilo/brojevi/32/
 // A reviewed exceptional noun can supply a count form (e.g. "tri dni").
@@ -363,6 +394,7 @@ export function countedGroupOptions(parts, morphology, numerals) {
           const targetSlot = noun.targetGender === 'f' ? 'nom_pl' : 'gen_sg';
           replacements.set(next, list(noun.targetForms.count ?? noun.targetForms[targetSlot]));
           modifiers.forEach((modifier, i) => replacements.set(modifier, preferredFirst(agreement[i], parts[modifier].key)));
+          countedPredicateOptions(parts, next, morphology, noun, replacements);
         }
         break;
       }

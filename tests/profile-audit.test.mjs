@@ -30,6 +30,7 @@ test('Split razlikuje imenice, prezentske i infinitivne istoobličnice', () => {
     'Nisan našla libar. On je čita libar. Ona čita libar.');
   pair('dalmatian', 'Prozor je bio otvoren.', 'Ponistra je bila otvorena.');
   pair('dalmatian', 'Vidim jedan mali prozor.', 'Vidin jednu malu ponistru.');
+  pair('dalmatian', 'Dva prozora su bila otvorena.', 'Dvi ponistre su bile otvorene.');
 });
 
 test('Zadar čuva kratku množinu, broj dva i česte lokalne oblike', () => {
@@ -38,6 +39,8 @@ test('Zadar čuva kratku množinu, broj dva i česte lokalne oblike', () => {
   pair('zadar', 'Pčele i ptice. Pčelom i pticom.', 'Čele i tice. Čelon i ticon.');
   pair('zadar', 'Prozor je bio otvoren. Prozor je bijel.', 'Ponistra je bila otvorena. Ponistra je bila.');
   pair('zadar', 'Jedan novi prozor.', 'Jedna nova ponistra.');
+  pair('zadar', 'Dva prozora su bila otvorena.', 'Dvi ponistre su bile otvorene.');
+  pair('zadar', 'Dva prozora su otvorena.', 'Dvi ponistre su otvorene.');
 });
 
 test('Zagreb razlikuje izjavnu prošlost od upitne budućnosti', () => {
@@ -61,4 +64,5 @@ test('ekavski srpski prenosi oblike i rod preko različitih padeža i rečenica'
   pair('serbian', 'Stolac koji je u kući je velik.', 'Stolica koja je u kući je velika.');
   pair('serbian', 'Onaj stolac koji je kupio je velik.', 'Ona stolica koju je kupio je velika.');
   pair('serbian', 'Kupila sam jedan mali stolac.', 'Kupila sam jednu malu stolicu.');
+  pair('serbian', 'Dva mala stolca su bila velika.', 'Dve male stolice su bile velike.');
 });
